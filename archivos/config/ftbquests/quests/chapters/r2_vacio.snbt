@@ -1,0 +1,69 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "r2_vacio"
+	group: "6DB530D6E24B9A34"
+	icon: "minecraft:ender_eye"
+	id: "6669F1F3D2399DBA"
+	order_index: 9
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&oAbierto desde el primer día. Casi nadie regresa.&r"
+				""
+				"Voidscape no tiene llave: tiene peligro. Ve cuando estés preparado."
+			]
+			icon: "minecraft:ender_eye"
+			id: "32A4FF5CBF379088"
+			shape: "gear"
+			subtitle: "Capítulo secundario"
+			tasks: [{
+				id: "69704B01EBE5C116"
+				type: "checkmark"
+			}]
+			title: "&8El Vacío"
+			x: 0d
+			y: 0d
+		}
+		{
+			dependencies: ["32A4FF5CBF379088"]
+			description: [
+				"Cómo se entra y qué te espera."
+				""
+				"&8Las entradas de objetos de este tema se están escribiendo.&r"
+			]
+			icon: "minecraft:ender_pearl"
+			id: "31C1749373AC1F9C"
+			shape: "circle"
+			subtitle: "Voidscape"
+			tasks: [{
+				id: "1575B23D36621BD2"
+				type: "checkmark"
+			}]
+			title: "Cruzar al Vacío"
+			x: 2.5d
+			y: 0d
+		}
+		{
+			dependencies: ["32A4FF5CBF379088"]
+			description: [
+				"Su progresión interna."
+				""
+				"&8Las entradas de objetos de este tema se están escribiendo.&r"
+			]
+			icon: "minecraft:obsidian"
+			id: "0DA352C983547CD7"
+			shape: "circle"
+			subtitle: "Voidscape"
+			tasks: [{
+				id: "17A459DE67F98014"
+				type: "checkmark"
+			}]
+			title: "Sobrevivir en el Vacío"
+			x: 5d
+			y: 0d
+		}
+	]
+	title: "&8&lEl Vacío"
+}

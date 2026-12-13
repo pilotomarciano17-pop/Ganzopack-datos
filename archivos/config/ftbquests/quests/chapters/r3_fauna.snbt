@@ -1,0 +1,105 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "r3_fauna"
+	group: "6DB530D6E24B9A34"
+	icon: "minecraft:saddle"
+	id: "4EEBE89B29B5520F"
+	order_index: 10
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&oEl mundo está lleno de vida que no pide permiso para existir.&r"
+			]
+			icon: "minecraft:saddle"
+			id: "74156CF4DF1FCA16"
+			shape: "gear"
+			subtitle: "Capítulo secundario"
+			tasks: [{
+				id: "2667F3EC266A4559"
+				type: "checkmark"
+			}]
+			title: "&aFauna y monturas"
+			x: 0d
+			y: 0d
+		}
+		{
+			dependencies: ["74156CF4DF1FCA16"]
+			description: [
+				"Crianza, linajes y equipo de chocobos."
+				""
+				"&8Las entradas de objetos de este tema se están escribiendo.&r"
+			]
+			icon: "chococraft:gysahl_green"
+			id: "2D8D4FABB75DFFE1"
+			shape: "circle"
+			subtitle: "ChocoCraft"
+			tasks: [{
+				id: "15545C59305A4078"
+				type: "checkmark"
+			}]
+			title: "Criar chocobos"
+			x: 2.5d
+			y: 0d
+		}
+		{
+			dependencies: ["74156CF4DF1FCA16"]
+			description: [
+				"Animales salvajes y criaturas pacíficas."
+				""
+				"&8Las entradas de objetos de este tema se están escribiendo.&r"
+			]
+			icon: "minecraft:egg"
+			id: "3221089BB0A6B33C"
+			shape: "circle"
+			subtitle: "Naturalist · Ecologics · Friends & Foes"
+			tasks: [{
+				id: "2FD963D94EAE97FC"
+				type: "checkmark"
+			}]
+			title: "Bestias del mundo"
+			x: 5d
+			y: 0d
+		}
+		{
+			dependencies: ["74156CF4DF1FCA16"]
+			description: [
+				"Peces, cañas y tesoros del agua."
+				""
+				"&8Las entradas de objetos de este tema se están escribiendo.&r"
+			]
+			icon: "minecraft:fishing_rod"
+			id: "584311E79DCD5C52"
+			shape: "circle"
+			subtitle: "Aquaculture 2"
+			tasks: [{
+				id: "29C0895A895F05B5"
+				type: "checkmark"
+			}]
+			title: "La pesca"
+			x: 7.5d
+			y: 0d
+		}
+		{
+			dependencies: ["74156CF4DF1FCA16"]
+			description: [
+				"Patos, bichos y otras rarezas."
+				""
+				"&8Las entradas de objetos de este tema se están escribiendo.&r"
+			]
+			icon: "minecraft:feather"
+			id: "7C7F5C018E6286EE"
+			shape: "circle"
+			subtitle: "Duckling · Vote 2023"
+			tasks: [{
+				id: "6D4E86672C178A95"
+				type: "checkmark"
+			}]
+			title: "Criaturas menores"
+			x: 10d
+			y: 0d
+		}
+	]
+	title: "&a&lFauna y monturas"
+}

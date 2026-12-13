@@ -1,0 +1,118 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "00_prologo"
+	group: "0FA594ACD2325A28"
+	icon: "irons_spellbooks:ruined_book"
+	id: "0DBC6B406F2CBB6E"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&oEste libro no es un manual: es una memoria.&r"
+				""
+				"Aquí se escribe lo que recuperas del mundo antiguo. Cada capítulo es una etapa de tu viaje; cada entrada, algo que has aprendido."
+				""
+				"&bOrbes de espíritu&r: los descubrimientos importantes te los entregan. Son la ofrenda que acepta la diosa Aelyra."
+				""
+				"&8Marca esta entrada para empezar.&r"
+			]
+			icon: "irons_spellbooks:ruined_book"
+			id: "378632C675FC6BCE"
+			shape: "gear"
+			subtitle: "Lee el prólogo"
+			tasks: [{
+				id: "2D8A0A55C26942CB"
+				type: "checkmark"
+			}]
+			title: "&6El códice de los Descendientes"
+			x: 0d
+			y: 0d
+		}
+		{
+			dependencies: ["378632C675FC6BCE"]
+			description: [
+				"&oAntes del silencio, el mundo tenía constructores.&r"
+				""
+				"Una civilización levantó caminos de piedra, forjas de precisión y máquinas que nadie sabe ya encender. Combinaban lo que crece, lo que se reza y lo que se estudia."
+				""
+				"Un día, sus voces se apagaron. Quedaron ruinas, objetos que nadie entiende... y sus herederos."
+			]
+			icon: "bosses_of_mass_destruction:ancient_anima"
+			id: "562BD228156812EF"
+			shape: "circle"
+			subtitle: "Prólogo"
+			tasks: [{
+				id: "376BE3FDC6184451"
+				type: "checkmark"
+			}]
+			title: "Los antiguos habitantes"
+			x: 2.5d
+			y: 0d
+		}
+		{
+			dependencies: ["562BD228156812EF"]
+			description: [
+				"Los antiguos dominaban tres esencias:"
+				"- &aNatural&r: la tierra, las bestias, lo que vive y crece."
+				"- &bDivina&r: el favor de los dioses, el viento, los dones."
+				"- &dArcana&r: el conocimiento, la magia, la máquina."
+				""
+				"Hoy, donde ellos callaron, reinan tres señores: uno en la superficie, otro bajo el fuego y otro más allá del vacío. Sus nombres los irás descubriendo."
+			]
+			icon: "minecraft:nether_star"
+			id: "0129C5C252E1A7D3"
+			shape: "circle"
+			subtitle: "Prólogo"
+			tasks: [{
+				id: "28D65C9C2573DB24"
+				type: "checkmark"
+			}]
+			title: "Las tres fuerzas"
+			x: 5d
+			y: 0d
+		}
+		{
+			dependencies: ["0129C5C252E1A7D3"]
+			description: [
+				"&oNo sois dioses. Tampoco elegidos de ninguna profecía.&r"
+				""
+				"Los &6Descendientes del Ganzo&r tienen un don sencillo y raro: pueden &frecuperar&r lo que los antiguos sabían. Leer sus planos, empuñar sus armas, despertar sus máquinas, entender a sus bestias."
+				""
+				"Lo que hagáis con ese conocimiento es cosa vuestra."
+			]
+			icon: "relics:holy_locket"
+			id: "3AA0A204558626B2"
+			shape: "circle"
+			subtitle: "Prólogo"
+			tasks: [{
+				id: "48BED82D4FA97924"
+				type: "checkmark"
+			}]
+			title: "Los Descendientes del Ganzo"
+			x: 7.5d
+			y: 0d
+		}
+		{
+			dependencies: ["3AA0A204558626B2"]
+			description: [
+				"- &bAelyra&r, diosa de los vientos y los caminos. Protege a los viajeros y a los Descendientes. Sus estatuas aceptan &bOrbes de espíritu&r."
+				"- &5El Cornudo&r, su sombra. Donde ella da, él cobra. Sus estatuas tienen cuernos."
+				"- Hay otros nombres que solo se pronuncian en voz baja. Algunos hombres quisieron ser más que mortales rezándoles."
+			]
+			icon: "irons_spellbooks:divine_pearl"
+			id: "2C0FB46C946379F8"
+			shape: "circle"
+			subtitle: "Prólogo"
+			tasks: [{
+				id: "232AAC02AD7FDE5B"
+				type: "checkmark"
+			}]
+			title: "Las divinidades"
+			x: 10d
+			y: 0d
+		}
+	]
+	title: "&7&lPrólogo · El mundo antes del silencio"
+}

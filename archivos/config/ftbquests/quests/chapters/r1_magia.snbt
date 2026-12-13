@@ -1,0 +1,126 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "r1_magia"
+	group: "6DB530D6E24B9A34"
+	icon: "irons_spellbooks:diamond_spell_book"
+	id: "27E7F0261F9F5C26"
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&oLa magia no es buena ni mala. Lo es quien la usa y lo que paga por ella.&r"
+				""
+				"Escuelas arcanas, espíritus con los que se negocia y saberes que es mejor no tocar."
+			]
+			icon: "irons_spellbooks:diamond_spell_book"
+			id: "290570CD4DB3ED33"
+			shape: "gear"
+			subtitle: "Capítulo secundario"
+			tasks: [{
+				id: "38C3E11C3FE6D5B6"
+				type: "checkmark"
+			}]
+			title: "&dMagia y ocultismo"
+			x: 0d
+			y: 0d
+		}
+		{
+			dependencies: ["290570CD4DB3ED33"]
+			description: [
+				"Libros de hechizos, pergaminos y escuelas de magia."
+				""
+				"&8Las entradas de objetos de este tema se están escribiendo.&r"
+			]
+			icon: "irons_spellbooks:diamond_spell_book"
+			id: "04799A1AD9AE0474"
+			shape: "circle"
+			subtitle: "Iron's Spells 'n Spellbooks"
+			tasks: [{
+				id: "2B45D80709F3573F"
+				type: "checkmark"
+			}]
+			title: "Las escuelas arcanas"
+			x: 2.5d
+			y: 0d
+		}
+		{
+			dependencies: ["290570CD4DB3ED33"]
+			description: [
+				"Invocar no es dominar: es pactar."
+				""
+				"&8Las entradas de objetos de este tema se están escribiendo.&r"
+			]
+			icon: "occultism:soul_gem"
+			id: "34AE134D863A0EBB"
+			shape: "circle"
+			subtitle: "Occultism"
+			tasks: [{
+				id: "121237AF0A12F37E"
+				type: "checkmark"
+			}]
+			title: "Negociar con espíritus"
+			x: 5d
+			y: 0d
+		}
+		{
+			dependencies: ["290570CD4DB3ED33"]
+			description: [
+				"La magia de las brujas y sus calderos."
+				""
+				"&8Las entradas de objetos de este tema se están escribiendo.&r"
+			]
+			icon: "minecraft:cauldron"
+			id: "3A8C8BBED498A6F9"
+			shape: "circle"
+			subtitle: "Hexalia"
+			tasks: [{
+				id: "7DCE72A2DD7DE797"
+				type: "checkmark"
+			}]
+			title: "Hexalia"
+			x: 7.5d
+			y: 0d
+		}
+		{
+			dependencies: ["290570CD4DB3ED33"]
+			description: [
+				"Lo que se aprendió con sangre."
+				""
+				"&8Las entradas de objetos de este tema se están escribiendo.&r"
+			]
+			icon: "evilcraft:vengeance_essence"
+			id: "1A0EF99A93DCEBC9"
+			shape: "circle"
+			subtitle: "EvilCraft"
+			tasks: [{
+				id: "54D01528D1E92812"
+				type: "checkmark"
+			}]
+			title: "El saber prohibido"
+			x: 10d
+			y: 0d
+		}
+		{
+			dependencies: ["290570CD4DB3ED33"]
+			description: [
+				"Grabar poder en el acero."
+				""
+				"&8Las entradas de objetos de este tema se están escribiendo.&r"
+			]
+			icon: "minecraft:enchanting_table"
+			id: "5A641BD80AB9EDBE"
+			shape: "circle"
+			subtitle: "Easy Magic · Easy Anvils"
+			tasks: [{
+				id: "6BFD7023FB7FEB41"
+				type: "checkmark"
+			}]
+			title: "Encantamientos"
+			x: 12.5d
+			y: 0d
+		}
+	]
+	title: "&d&lMagia y ocultismo"
+}

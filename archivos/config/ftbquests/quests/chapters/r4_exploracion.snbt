@@ -1,0 +1,105 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "r4_exploracion"
+	group: "6DB530D6E24B9A34"
+	icon: "minecraft:filled_map"
+	id: "45A0B292240A9843"
+	order_index: 11
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&oCada ruina es una frase de un libro que nadie terminó de leer.&r"
+			]
+			icon: "minecraft:filled_map"
+			id: "790EAE8014CAE484"
+			shape: "gear"
+			subtitle: "Capítulo secundario"
+			tasks: [{
+				id: "2381484273BD6C7F"
+				type: "checkmark"
+			}]
+			title: "&2Exploración"
+			x: 0d
+			y: 0d
+		}
+		{
+			dependencies: ["790EAE8014CAE484"]
+			description: [
+				"Viajar por el mundo conectado."
+				""
+				"&8Las entradas de objetos de este tema se están escribiendo.&r"
+			]
+			icon: "waystones:waystone"
+			id: "1B3ECC5BC4E1803D"
+			shape: "circle"
+			subtitle: "Waystones"
+			tasks: [{
+				id: "37340550618B95C7"
+				type: "checkmark"
+			}]
+			title: "Caminos de Aelyra"
+			x: 2.5d
+			y: 0d
+		}
+		{
+			dependencies: ["790EAE8014CAE484"]
+			description: [
+				"Biomas nuevos y lo que crece en ellos."
+				""
+				"&8Las entradas de objetos de este tema se están escribiendo.&r"
+			]
+			icon: "minecraft:oak_sapling"
+			id: "4547B4BE576A9648"
+			shape: "circle"
+			subtitle: "Regions Unexplored"
+			tasks: [{
+				id: "7D14C2E7B841FEC7"
+				type: "checkmark"
+			}]
+			title: "Tierras inexploradas"
+			x: 5d
+			y: 0d
+		}
+		{
+			dependencies: ["790EAE8014CAE484"]
+			description: [
+				"Pueblos que flotan."
+				""
+				"&8Las entradas de objetos de este tema se están escribiendo.&r"
+			]
+			icon: "minecraft:feather"
+			id: "5D9094BD1A475B8D"
+			shape: "circle"
+			subtitle: "Sky Villages"
+			tasks: [{
+				id: "383DF66EE579A5F5"
+				type: "checkmark"
+			}]
+			title: "Aldeas del cielo"
+			x: 7.5d
+			y: 0d
+		}
+		{
+			dependencies: ["790EAE8014CAE484"]
+			description: [
+				"Estructuras del mundo y su botín."
+				""
+				"&8Las entradas de objetos de este tema se están escribiendo.&r"
+			]
+			icon: "minecraft:chest"
+			id: "0353DDFCC35C1F9C"
+			shape: "circle"
+			subtitle: "YUNG's · Valhelsia · Lootr"
+			tasks: [{
+				id: "1ED9FA426D54D71B"
+				type: "checkmark"
+			}]
+			title: "Ruinas y mazmorras"
+			x: 10d
+			y: 0d
+		}
+	]
+	title: "&2&lExploración"
+}

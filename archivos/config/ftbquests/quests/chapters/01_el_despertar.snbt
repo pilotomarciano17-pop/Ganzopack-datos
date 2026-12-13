@@ -1,0 +1,578 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "01_el_despertar"
+	group: "0FA594ACD2325A28"
+	icon: "paraglider:paraglider"
+	id: "4DA92F8F6546FD5B"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&oDespiertas con una sola certeza: por tus venas corre la sangre del Ganzo.&r"
+				""
+				"Este capítulo te enseña a sobrevivir y a viajar: la diosa de los vientos, sus caminos de piedra, tus primeras monturas, tus primeras armas y la primera chispa de la ingeniería antigua."
+				""
+				"&7Los viajeros hablan de que el Nether lleva siglos sellado. Nadie sabe bien por qué.&r"
+				""
+				"&8Marca esta entrada para empezar.&r"
+			]
+			icon: "minecraft:compass"
+			id: "6743D40E95450204"
+			shape: "gear"
+			subtitle: "Capítulo I"
+			tasks: [{
+				id: "4526D86F7B49F72F"
+				type: "checkmark"
+			}]
+			title: "&6El Despertar"
+			x: 0d
+			y: 0d
+		}
+		{
+			dependencies: ["6743D40E95450204"]
+			description: [
+				"&oNadie recuerda el nombre de su templo, pero todos los caminos llevan su firma: el viento.&r"
+				""
+				"&bAelyra&r es la diosa de los vientos, los cielos y los caminos. Su presencia se siente en las &festatuas de la Diosa&r que aparecen en las estructuras que añade &bParaglider&r."
+				""
+				"&6Sus bendiciones:&r &cCorazones&r y &avigor&r a cambio de &bOrbes de espíritu&r."
+				""
+				"&7No todas las estatuas son suyas. Si ves una con cuernos, aléjate... o escucha su precio.&r"
+			]
+			icon: "legendary_monsters:eye_of_air"
+			id: "753E68872BA1ED68"
+			shape: "circle"
+			subtitle: "Paraglider"
+			tasks: [{
+				id: "03CE1458EB0556A6"
+				type: "checkmark"
+			}]
+			title: "&bAelyra y sus bendiciones"
+			x: -3d
+			y: -3d
+		}
+		{
+			dependencies: ["753E68872BA1ED68"]
+			description: [
+				"&eSpirit Orb&r (en el juego: &fSímbolo de valía&r). Mod: Paraglider."
+				""
+				"&6¿Qué es?&r La ofrenda que acepta Aelyra. Es la moneda de sus dones."
+				"&6Cómo se consigue:&r"
+				"- Completando entradas de este códice."
+				"- En algunos cofres de estructuras: templos del desierto y la jungla, tesoros enterrados, ruinas submarinas, fortalezas, y más adelante fortalezas del Nether y bastiones (en algunos, con probabilidad)."
+				"- Al romper generadores de monstruos."
+				""
+				"&7Recompensa: 1 Orbe de espíritu.&r"
+			]
+			icon: "paraglider:spirit_orb"
+			id: "54915E186283A198"
+			rewards: [{
+				count: 1
+				id: "649F0E75A370F014"
+				item: "paraglider:spirit_orb"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Spirit Orb (paraglider:spirit_orb)"
+			tasks: [{
+				id: "4AB831FAF2E4C5BB"
+				item: "paraglider:spirit_orb"
+				type: "item"
+			}]
+			title: "El símbolo de valía"
+			x: -5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["54915E186283A198"]
+			description: [
+				"&eHeart Container&r (Contenedor de corazón). Mod: Paraglider."
+				""
+				"&6Cómo se consigue:&r con &bOrbes de espíritu&r en la mano, haz clic derecho en una estatua de la Diosa. Clic derecho sin orbes = la Diosa te dice los precios."
+				"&6Uso:&r úsalo para ganar &c1 corazón&r de vida máxima, hasta &f20 veces&r."
+				"&6Precio:&r empieza en 4 orbes y cada compra cuesta un poco más (4, 6, 9, 13, 18, 24...). Los orbes se cobran de todo tu inventario."
+				""
+				"&7Recompensa: 1 Orbe de espíritu.&r"
+			]
+			icon: "paraglider:heart_container"
+			id: "2389B892398EE844"
+			rewards: [{
+				count: 1
+				id: "79008AEC36FAFF41"
+				item: "paraglider:spirit_orb"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Heart Container (paraglider:heart_container)"
+			tasks: [{
+				id: "56AF8F46D7994025"
+				item: "paraglider:heart_container"
+				type: "item"
+			}]
+			title: "Un corazón más"
+			x: -6d
+			y: -6d
+		}
+		{
+			dependencies: ["54915E186283A198"]
+			description: [
+				"&eStamina Vessel&r (Vasija de vigor). Mod: Paraglider."
+				""
+				"&6Cómo se consigue:&r con orbes en la mano, &fagáchate&r y haz clic derecho en una estatua de la Diosa."
+				"&6Uso:&r úsala para aumentar tu &avigor&r máximo, hasta &f10 veces&r."
+				"&6Precio:&r misma escala que los corazones, pero con &fcontador propio&r: comprar corazones no encarece el vigor ni al revés. Tú decides qué priorizar."
+				""
+				"&7Recompensa: 1 Orbe de espíritu.&r"
+			]
+			icon: "paraglider:stamina_vessel"
+			id: "7FE7A5C46DC4C9D7"
+			rewards: [{
+				count: 1
+				id: "3B8AA0F3028C393C"
+				item: "paraglider:spirit_orb"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Stamina Vessel (paraglider:stamina_vessel)"
+			tasks: [{
+				id: "4798E0F33DAE7E89"
+				item: "paraglider:stamina_vessel"
+				type: "item"
+			}]
+			title: "Más aliento"
+			x: -4d
+			y: -6d
+		}
+		{
+			dependencies: ["2389B892398EE844", "7FE7A5C46DC4C9D7"]
+			description: [
+				"&oDonde Aelyra da, el Cornudo cobra.&r"
+				""
+				"La &5Estatua con cuernos&r (&o\"Maldita\"&r) no es de la Diosa. Hace tratos a la inversa:"
+				"- Le entregas un &ccorazón&r o una &avasija&r que ya consumiste y te devuelve su &fesencia&r + 5 esmeraldas."
+				"- Con una &fesencia&r + 6 esmeraldas te da un corazón &fo&r una vasija."
+				""
+				"&6En la práctica:&r te permite &fcambiar&r un corazón por vigor o al revés, pagando esmeraldas."
+				"&8El Anti-Vessel (Anticontenedor), objeto épico, \"recupera todos los contenedores consumidos\". Dónde aparece: pendiente de verificar.&r"
+			]
+			icon: "paraglider:horned_statue"
+			id: "6364B6D8E6BB09CF"
+			shape: "diamond"
+			subtitle: "Horned Statue (paraglider:horned_statue)"
+			tasks: [{
+				id: "0716D6D759AC5187"
+				type: "checkmark"
+			}]
+			title: "&5El Cornudo"
+			x: -5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["6743D40E95450204"]
+			description: [
+				"&oLos antiguos no volaban: se dejaban llevar.&r"
+				""
+				"Los primeros viajeros aprendieron a leer el viento de Aelyra y a tejer velas que lo atrapaban. Planear no es volar: es confiar en que el aire te sostendrá un poco más."
+			]
+			icon: "paraglider:paraglider"
+			id: "531C88DC0A251B4F"
+			shape: "circle"
+			subtitle: "Paraglider"
+			tasks: [{
+				id: "495FBED9F7B9B32A"
+				type: "checkmark"
+			}]
+			title: "&bEl origen del Paraglider"
+			x: 0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["531C88DC0A251B4F"]
+			description: [
+				"&eParaglider&r (Paravela). Mod: Paraglider."
+				""
+				"&6¿Qué es?&r Una vela para planear: llévala en la mano y déjate caer desde lo alto."
+				"&6Receta:&r palos y cuero (palo-cuero-palo / cuero-palo-cuero / palo-hueco-palo)."
+				"&6Vigor:&r planear gasta &avigor&r. En este mundo, correr y nadar &fno&r lo gastan. Más vasijas de vigor = vuelos más largos."
+				"&6Corrientes:&r hay corrientes de aire que te elevan; el juego las muestra con partículas de viento."
+				"&6Variante:&r la &fDeku Leaf&r (Hoja Deku) es una versión estética, combinando la paravela con hojas."
+				""
+				"&7Recompensa: 2 Orbes de espíritu.&r"
+			]
+			icon: "paraglider:paraglider"
+			id: "59075F6E47F391E4"
+			rewards: [{
+				count: 2
+				id: "4B7D2C1875D00870"
+				item: "paraglider:spirit_orb"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Paraglider (paraglider:paraglider)"
+			tasks: [{
+				id: "01F5E712C71012E3"
+				item: "paraglider:paraglider"
+				type: "item"
+			}]
+			title: "Las alas del viento"
+			x: 0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["6743D40E95450204"]
+			description: [
+				"&oLos antiguos grabaron en piedra el nombre de cada lugar, y el viento de Aelyra aprendió a llevar a quien lo pronunciara.&r"
+				""
+				"Las &dWaystones&r son pilares que recuerdan caminos. Aparecen por el mundo (aproximadamente cada 25 chunks) y en algunas aldeas."
+				""
+				"&6Cómo se usan:&r haz clic derecho en una Waystone para &factivarla&r. Desde cualquier Waystone activada puedes viajar a las demás que hayas activado."
+				"&6Coste:&r con la configuración actual del servidor, viajar &fno cuesta experiencia&r."
+			]
+			icon: "waystones:waystone"
+			id: "5AEEA2532C901FA7"
+			shape: "circle"
+			subtitle: "Waystones"
+			tasks: [{
+				id: "14B80382ECED1C1B"
+				type: "checkmark"
+			}]
+			title: "&dLas Waystones"
+			x: 3.5d
+			y: -2d
+		}
+		{
+			dependencies: ["5AEEA2532C901FA7"]
+			description: [
+				"&eWarp Dust&r. Mod: Waystones."
+				""
+				"&6Receta:&r 1 perla de ender + 1 fragmento de amatista = 4 polvos."
+				"&6Para qué sirve:&r para la &fWarp Plate&r y sus fragmentos sintonizados."
+				""
+				"&7Recompensa: 1 Orbe de espíritu.&r"
+			]
+			icon: "waystones:warp_dust"
+			id: "41B452EB82A304F7"
+			rewards: [{
+				count: 1
+				id: "5A2CE39274E12092"
+				item: "paraglider:spirit_orb"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Warp Dust (waystones:warp_dust)"
+			tasks: [{
+				id: "130A5641614709BE"
+				item: "waystones:warp_dust"
+				type: "item"
+			}]
+			title: "Polvo de viaje"
+			x: 5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["5AEEA2532C901FA7"]
+			description: [
+				"&eWarp Stone&r. Mod: Waystones."
+				""
+				"&6Receta:&r 4 fragmentos de amatista en las esquinas, 4 perlas de ender en los lados y 1 esmeralda en el centro."
+				"&6Uso:&r mantén el clic derecho para cargarla y viaja a &fcualquier Waystone que hayas activado&r, estés donde estés."
+				"&6Límites:&r tiene durabilidad (100) y un &fenfriamiento de 30 s&r que va con el jugador."
+				"&6Además:&r es el corazón de las Waystones, Sharestones y Portstones que fabriques."
+				""
+				"&7Recompensa: 2 Orbes de espíritu.&r"
+			]
+			icon: "waystones:warp_stone"
+			id: "08216D3A7584EAAA"
+			rewards: [{
+				count: 2
+				id: "13814384DF720758"
+				item: "paraglider:spirit_orb"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Warp Stone (waystones:warp_stone)"
+			tasks: [{
+				id: "52312704B0A9BFBC"
+				item: "waystones:warp_stone"
+				type: "item"
+			}]
+			title: "La piedra que recuerda"
+			x: 6d
+			y: -2d
+		}
+		{
+			dependencies: ["08216D3A7584EAAA"]
+			description: [
+				"&eWaystone&r. Mod: Waystones."
+				""
+				"&6Receta:&r 3 ladrillos de piedra arriba y a los lados de una &fWarp Stone&r, sobre 3 de obsidiana."
+				"&6Variantes&r (misma función, otro aspecto): cubierta de musgo (ladrillos musgosos, o Waystone + 3 enredaderas), de arena (arenisca cincelada), de pizarra profunda, de piedra negra y del End (ladrillos de piedra del End)."
+				"&6Uso:&r colócala en tu base para tener siempre un destino al que volver."
+				""
+				"&7Recompensa: 1 Orbe de espíritu.&r"
+			]
+			icon: "waystones:waystone"
+			id: "5CC54C9D44B7046F"
+			rewards: [{
+				count: 1
+				id: "7FE4744022FBD781"
+				item: "paraglider:spirit_orb"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Waystone (waystones:waystone)"
+			tasks: [{
+				id: "7D91FAA9421CF0FD"
+				item: "waystones:waystone"
+				type: "item"
+			}]
+			title: "Tu propio pilar"
+			x: 7.5d
+			y: -2d
+		}
+		{
+			dependencies: ["5AEEA2532C901FA7"]
+			description: [
+				"&eWarp Scroll&r (Warp en Pergamino). Mod: Waystones."
+				""
+				"&6Receta (3):&r pepitas de oro, tinte morado, perla de ender y 3 papeles."
+				"&6Uso:&r de &fun solo uso&r. Mantén el clic derecho y elige cualquier Waystone activada."
+				""
+				"&7Recompensa: 1 Orbe de espíritu.&r"
+			]
+			icon: "waystones:warp_scroll"
+			id: "5D25F3FFD9F5A182"
+			rewards: [{
+				count: 1
+				id: "66B995F42C4C8245"
+				item: "paraglider:spirit_orb"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Warp Scroll (waystones:warp_scroll)"
+			tasks: [{
+				id: "368D96A87BD18110"
+				item: "waystones:warp_scroll"
+				type: "item"
+			}]
+			title: "Pergamino de viaje"
+			x: 6d
+			y: -0.5d
+		}
+		{
+			dependencies: ["5AEEA2532C901FA7"]
+			description: [
+				"&eReturn Scroll&r (Pergamino para volver). Mod: Waystones."
+				""
+				"&6Receta (3):&r 2 pepitas de oro + 1 tinte morado sobre 3 papeles."
+				"&6Uso:&r de un solo uso; te devuelve a la &fWaystone activada más cercana&r. &8(Según la documentación oficial de versiones nuevas; pendiente de confirmar en esta.)&r"
+				""
+				"&7Recompensa: 1 Orbe de espíritu.&r"
+			]
+			icon: "waystones:return_scroll"
+			id: "12BF635402532552"
+			rewards: [{
+				count: 1
+				id: "41DB30327BDD7379"
+				item: "paraglider:spirit_orb"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Return Scroll (waystones:return_scroll)"
+			tasks: [{
+				id: "3489D0EF2DD240B0"
+				item: "waystones:return_scroll"
+				type: "item"
+			}]
+			title: "Pergamino de regreso"
+			x: 5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["5D25F3FFD9F5A182"]
+			description: [
+				"&eBound Scroll&r (Pergamino atado). Mod: Waystones."
+				""
+				"&6Receta (3):&r 3 tintes morados, pepitas de oro, perla de ender y 3 papeles."
+				"&6Uso:&r úsalo en una Waystone para &fatarlo&r a ella; después te lleva siempre a ese lugar. Su descripción muestra a dónde está atado. &8(Pasos exactos según la documentación de versiones nuevas; pendiente de confirmar.)&r"
+				""
+				"&7Recompensa: 1 Orbe de espíritu.&r"
+			]
+			icon: "waystones:bound_scroll"
+			id: "0804BBBD661C6801"
+			rewards: [{
+				count: 1
+				id: "0DF416027D88FE62"
+				item: "paraglider:spirit_orb"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Bound Scroll (waystones:bound_scroll)"
+			tasks: [{
+				id: "1A5267B6F82C3C6B"
+				item: "waystones:bound_scroll"
+				type: "item"
+			}]
+			title: "Pergamino atado"
+			x: 7.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["5CC54C9D44B7046F"]
+			description: [
+				"&eSharestone&r. Mod: Waystones."
+				""
+				"&6Receta:&r 3 ladrillos de piedra, 1 Warp Stone y 3 obsidianas."
+				"&6Uso:&r te lleva a cualquier otra Sharestone &fdel mismo color&r. Ideal para conectar las bases del grupo."
+				"&6Colores:&r tíñela con cualquiera de los 16 tintes (receta sin forma). Con polvo de hueso vuelve a ser incolora."
+				""
+				"&7Recompensa: 1 Orbe de espíritu.&r"
+			]
+			icon: "waystones:sharestone"
+			id: "7EA2118146A24C15"
+			rewards: [{
+				count: 1
+				id: "7B139BCDCC958827"
+				item: "paraglider:spirit_orb"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Sharestone (waystones:sharestone)"
+			tasks: [{
+				id: "4CD21F6F6F86F919"
+				item: "waystones:sharestone"
+				type: "item"
+			}]
+			title: "Piedras hermanas"
+			x: 9d
+			y: -3d
+		}
+		{
+			dependencies: ["5CC54C9D44B7046F", "41B452EB82A304F7"]
+			description: [
+				"&eWarp Plate&r. Mod: Waystones."
+				""
+				"&6Receta:&r ladrillos de piedra en las esquinas, Warp Dust en los lados y pedernal en el centro."
+				"&6Fragmentos:&r"
+				"- &fAttuned Shard&r: pon 1 pedernal + 4 Warp Dust en la placa. Lleva el fragmento a &fotra&r placa para unirlas."
+				"- &fCrumbling Attuned Shard&r: 1 perla de ender + 4 amatistas = 4 fragmentos que &fse gastan&r en el siguiente viaje."
+				"&6Uso:&r quédate de pie sobre la placa un momento para viajar a la placa conectada."
+				""
+				"&7Recompensa: 1 Orbe de espíritu.&r"
+			]
+			icon: "waystones:warp_plate"
+			id: "2F1BC9ECE8789A38"
+			rewards: [{
+				count: 1
+				id: "4C6CC1226517D429"
+				item: "paraglider:spirit_orb"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Warp Plate (waystones:warp_plate)"
+			tasks: [{
+				id: "3C05C280057BDD3D"
+				item: "waystones:warp_plate"
+				type: "item"
+			}]
+			title: "La placa de los atajos"
+			x: 9d
+			y: -1d
+		}
+		{
+			dependencies: ["7EA2118146A24C15", "2F1BC9ECE8789A38"]
+			description: [
+				"&ePortstone&r. Mod: Waystones."
+				""
+				"&6Receta:&r ladrillos de piedra, 1 Warp Stone y 3 andesitas pulidas."
+				"&6Uso:&r punto de &fsalida&r: desde ella viajas a tus Waystones, pero &fnadie puede viajar hasta ella&r."
+				""
+				"&7Recompensa: 1 Orbe de espíritu.&r"
+			]
+			icon: "waystones:portstone"
+			id: "7BF6A771795CA7C5"
+			rewards: [{
+				count: 1
+				id: "6C03B4973F4666AF"
+				item: "paraglider:spirit_orb"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Portstone (waystones:portstone)"
+			tasks: [{
+				id: "0ED5DC8DF208FCD6"
+				item: "waystones:portstone"
+				type: "item"
+			}]
+			title: "Solo de ida"
+			x: 10.5d
+			y: -2d
+		}
+		{
+			dependencies: ["6743D40E95450204"]
+			description: [
+				"&oAntes que los caballos, los caminos eran de los chocobos.&r"
+				""
+				"Compañeros de viajeros, comerciantes y exploradores: aves grandes, rápidas y fieles que se ganan con &averdura Gysahl&r."
+				""
+				"&8Las entradas de objetos de este tema se están escribiendo.&r"
+			]
+			icon: "chococraft:gysahl_green"
+			id: "56EF27354BE2C3D8"
+			shape: "circle"
+			subtitle: "ChocoCraft"
+			tasks: [{
+				id: "3F6BF71B3429E1CB"
+				type: "checkmark"
+			}]
+			title: "&eLos chocobos"
+			x: -3d
+			y: 3d
+		}
+		{
+			dependencies: ["6743D40E95450204"]
+			description: [
+				"&oUn Descendiente sin acero es solo un viajero con suerte.&r"
+				""
+				"Las armas de los antiguos tenían formas que hoy parecen extrañas: espadas largas, guadañas, sais, katanas. Las armaduras tenían propósitos, no solo metal. Y el combate era movimiento: rodar a tiempo salva vidas."
+				""
+				"&8Las entradas de objetos de este tema se están escribiendo.&r"
+			]
+			icon: "minecraft:iron_sword"
+			id: "6A50CE134CB08A1B"
+			shape: "circle"
+			subtitle: "Simply Swords · Immersive Armors · Combat Roll"
+			tasks: [{
+				id: "774410F59EB6A92D"
+				type: "checkmark"
+			}]
+			title: "&cLas primeras armas y armaduras"
+			x: 0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["6743D40E95450204"]
+			description: [
+				"&oUna rueda que gira junto al río. Así empezó todo.&r"
+				""
+				"La ingeniería antigua no usaba magia: usaba &fmovimiento&r. Agua, viento y engranajes que transmiten la fuerza de una máquina a otra. Los Descendientes son los primeros en siglos capaces de reconstruirla."
+				""
+				"&8Las entradas de objetos de este tema se están escribiendo.&r"
+			]
+			icon: "create:cogwheel"
+			id: "68643FDF73B113C3"
+			shape: "circle"
+			subtitle: "Create"
+			tasks: [{
+				id: "3BAF135846BA883B"
+				type: "checkmark"
+			}]
+			title: "&6Los primeros conocimientos de Create"
+			x: 3.5d
+			y: 3d
+		}
+	]
+	title: "&6&lI · El Despertar"
+}

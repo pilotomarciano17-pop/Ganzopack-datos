@@ -1,0 +1,154 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "06_el_fin"
+	group: "0FA594ACD2325A28"
+	icon: "minecraft:dragon_egg"
+	id: "320F76BFE098A337"
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&oMás allá del vacío espera el último soberano.&r"
+			]
+			icon: "minecraft:end_stone"
+			id: "3DDC9540AC7E8340"
+			shape: "gear"
+			subtitle: "Capítulo VI"
+			tasks: [{
+				id: "129813A80D15E715"
+				type: "checkmark"
+			}]
+			title: "&5El Fin"
+			x: 0d
+			y: 0d
+		}
+		{
+			dependencies: ["3DDC9540AC7E8340"]
+			description: [
+				"&8Esta página aún está en blanco. Se escribirá cuando llegues hasta aquí.&r"
+			]
+			icon: "minecraft:elytra"
+			id: "129C0EB2C1D3B5F7"
+			shape: "circle"
+			subtitle: "Lore"
+			tasks: [{
+				id: "23882777030D3755"
+				type: "checkmark"
+			}]
+			title: "Los antiguos exploradores del End"
+			x: 2.5d
+			y: 0d
+		}
+		{
+			dependencies: ["129C0EB2C1D3B5F7"]
+			description: [
+				"&8Esta página aún está en blanco. Se escribirá cuando llegues hasta aquí.&r"
+			]
+			icon: "minecraft:dragon_breath"
+			id: "4B115BBBD7A14D74"
+			shape: "circle"
+			subtitle: "Lore"
+			tasks: [{
+				id: "661083FA37D9E8B8"
+				type: "checkmark"
+			}]
+			title: "El origen del Ender Dragon"
+			x: 5d
+			y: 0d
+		}
+		{
+			dependencies: ["4B115BBBD7A14D74"]
+			description: [
+				"&8Esta página aún está en blanco. Se escribirá cuando llegues hasta aquí.&r"
+			]
+			icon: "endrem:cryptic_eye"
+			id: "40EFEC9A69063347"
+			shape: "circle"
+			subtitle: "End Remastered"
+			tasks: [{
+				id: "321AD1C2BAA4741F"
+				type: "checkmark"
+			}]
+			title: "El significado de los ojos"
+			x: 7.5d
+			y: 0d
+		}
+		{
+			dependencies: ["40EFEC9A69063347"]
+			description: [
+				"&8Esta página aún está en blanco. Se escribirá cuando llegues hasta aquí.&r"
+			]
+			icon: "minecraft:shulker_shell"
+			id: "2F7B7933C2D6CC5D"
+			shape: "circle"
+			subtitle: "End's Phantasm · Cataclysm"
+			tasks: [{
+				id: "11B062937B3A7FF8"
+				type: "checkmark"
+			}]
+			title: "Los guardianes del End"
+			x: 10d
+			y: 0d
+		}
+		{
+			dependencies: ["2F7B7933C2D6CC5D"]
+			description: [
+				"&oEl señor del End.&r"
+				""
+				"Derrota al &5Ender Dragon&r."
+				""
+				"&7Recompensa: 30 Orbes de espíritu.&r"
+			]
+			icon: "minecraft:dragon_head"
+			id: "7F618BE16240DBCE"
+			rewards: [{
+				count: 30
+				id: "0036C9CA4E7211F1"
+				item: "paraglider:spirit_orb"
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "Derrota al Ender Dragon"
+			tasks: [{
+				id: "4EEFACF619BE7912"
+				entity: "minecraft:ender_dragon"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&5La derrota del Dragón"
+			x: 12.5d
+			y: 0d
+		}
+		{
+			dependencies: ["7F618BE16240DBCE"]
+			description: [
+				"&oLo que queda después del final.&r"
+				""
+				"Consigue un &5Cursium Ingot&r (L_Ender's Cataclysm)."
+				""
+				"&7Recompensa: 10 Orbes de espíritu.&r"
+			]
+			icon: "cataclysm:cursium_ingot"
+			id: "53756D505A8D73AE"
+			rewards: [{
+				count: 10
+				id: "2242AF4A90B01665"
+				item: "paraglider:spirit_orb"
+				type: "item"
+			}]
+			shape: "octagon"
+			subtitle: "Cursium Ingot (cataclysm:cursium_ingot)"
+			tasks: [{
+				id: "3C7A60B72F1DD71C"
+				item: "cataclysm:cursium_ingot"
+				type: "item"
+			}]
+			title: "&5La llegada a Cursium"
+			x: 15d
+			y: 0d
+		}
+	]
+	title: "&5&lVI · El Fin"
+}

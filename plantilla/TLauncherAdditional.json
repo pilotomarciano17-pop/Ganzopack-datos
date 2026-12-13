@@ -1,0 +1,107 @@
+{
+  "activateSkinCapeForUserVersion": false,
+  "additionalFiles": [
+    {
+      "path": "libraries/net/minecraft/client/1.20.1-20230612.114412/client-1.20.1-20230612.114412-slim.jar",
+      "sha1": "de86b035d2da0f78940796bb95c39a932ed84834",
+      "size": 12592249,
+      "url": "http://res.tlauncher.org/unb/libraries/cache/net/minecraft/client/1.20.1-20230612.114412/client-1.20.1-20230612.114412-slim.jar"
+    },
+    {
+      "path": "libraries/net/minecraft/client/1.20.1-20230612.114412/client-1.20.1-20230612.114412-mappings.txt",
+      "sha1": "6c48521eed01fe2e8ecdadbd5ae348415f3c47da",
+      "size": 8001795,
+      "url": "http://res.tlauncher.org/unb/libraries/cache/net/minecraft/client/1.20.1-20230612.114412/client-1.20.1-20230612.114412-mappings.txt"
+    },
+    {
+      "path": "libraries/net/minecraft/client/1.20.1-20230612.114412/client-1.20.1-20230612.114412-srg.jar",
+      "sha1": "3c8aa19b710a3a68f721210eb69b74594d13e218",
+      "size": 18842082,
+      "url": "http://res.tlauncher.org/unb/libraries/cache/net/minecraft/client/1.20.1-20230612.114412/client-1.20.1-20230612.114412-srg.jar"
+    },
+    {
+      "path": "libraries/net/minecraft/client/1.20.1-20230612.114412/client-1.20.1-20230612.114412-extra.jar",
+      "sha1": "8c5a95cbce940cfdb304376ae9fea47968d02587",
+      "size": 10436626,
+      "url": "http://res.tlauncher.org/unb/libraries/cache/net/minecraft/client/1.20.1-20230612.114412/client-1.20.1-20230612.114412-extra.jar"
+    },
+    {
+      "path": "libraries/net/minecraftforge/forge/1.20.1-47.4.28/forge-1.20.1-47.4.28-client.jar",
+      "sha1": "6b7afd53defb7b518a53a39f4ac8bffe6545fa0b",
+      "size": 4848997,
+      "url": "http://res.tlauncher.org/unb/libraries/cache/net/minecraftforge/forge/1.20.1-47.4.28/forge-1.20.1-47.4.28-client.jar"
+    },
+    {
+      "path": "libraries/net/minecraftforge/forge/1.20.1-47.4.28/forge-1.20.1-47.4.28-universal.jar",
+      "sha1": "1c2208dc1db2a61ddb6d5dcbe8eae4fd44629e9d",
+      "size": 2517355,
+      "url": "http://res.tlauncher.org/unb/libraries/cache/net/minecraftforge/forge/1.20.1-47.4.28/forge-1.20.1-47.4.28-universal.jar"
+    },
+    {
+      "path": "libraries/net/minecraftforge/fmlcore/1.20.1-47.4.28/fmlcore-1.20.1-47.4.28.jar",
+      "sha1": "99808794b6f9f27ca527ad9db1203409fb8552f8",
+      "size": 118908,
+      "url": "http://res.tlauncher.org/unb/libraries/cache/net/minecraftforge/fmlcore/1.20.1-47.4.28/fmlcore-1.20.1-47.4.28.jar"
+    },
+    {
+      "path": "libraries/net/minecraftforge/javafmllanguage/1.20.1-47.4.28/javafmllanguage-1.20.1-47.4.28.jar",
+      "sha1": "2f0765ea31561e9dfaf8eb8b54ac0548cd857559",
+      "size": 16850,
+      "url": "http://res.tlauncher.org/unb/libraries/cache/net/minecraftforge/javafmllanguage/1.20.1-47.4.28/javafmllanguage-1.20.1-47.4.28.jar"
+    },
+    {
+      "path": "libraries/net/minecraftforge/mclanguage/1.20.1-47.4.28/mclanguage-1.20.1-47.4.28.jar",
+      "sha1": "4d3efb7da0466927cc5b1e4487c3d3c33ba842d0",
+      "size": 4994,
+      "url": "http://res.tlauncher.org/unb/libraries/cache/net/minecraftforge/mclanguage/1.20.1-47.4.28/mclanguage-1.20.1-47.4.28.jar"
+    },
+    {
+      "path": "libraries/net/minecraftforge/lowcodelanguage/1.20.1-47.4.28/lowcodelanguage-1.20.1-47.4.28.jar",
+      "sha1": "4e54a5f415a61888bd9c5d61b140ae5f86bf665f",
+      "size": 7394,
+      "url": "http://res.tlauncher.org/unb/libraries/cache/net/minecraftforge/lowcodelanguage/1.20.1-47.4.28/lowcodelanguage-1.20.1-47.4.28.jar"
+    }
+  ],
+  "jar": "1.20.1",
+  "modpack": {
+    "available": false,
+    "favorite": false,
+    "id": -4510621067500,
+    "memory": 0,
+    "modpackMemory": false,
+    "name": "Vanilla Plus",
+    "notExists": false,
+    "parser": false,
+    "populateStatus": false,
+    "totalComments": 0,
+    "userInstall": false,
+    "version": {
+      "available": false,
+      "gameVersionDTO": {
+        "id": 46,
+        "name": "1.20.1"
+      },
+      "id": -4510621082101,
+      "maps": [],
+      "minecraftVersionName": {
+        "id": 4403,
+        "name": "47.4.28"
+      },
+      "minecraftVersionTypes": [
+        {
+          "id": 1,
+          "name": "forge"
+        }
+      ],
+      "mods": [],
+      "name": "1.0",
+      "remove": false,
+      "resourcePacks": [],
+      "shaderpacks": []
+    }
+  },
+  "skinVersion": true,
+  "skipHashsumValidation": false,
+  "source": "local_version_repo",
+  "tlauncherVersion": 0
+}

@@ -1,0 +1,32 @@
+{
+  "formato": 1,
+  "canal": "pruebas",
+  "publicado": "2026-12-13 02:34",
+  "app_minima": "0.1.0",
+  "perfiles": {
+    "estandar": {
+      "version": "0.1.2-prueba",
+      "manifiesto": "../manifiestos/estandar-0.1.2-prueba.json",
+      "sha256": "ca1e233646b1308e34e74d0e44860b4e644d9025060308449c40b94bde3ef7da",
+      "tamano_total": 659560867
+    },
+    "lite": {
+      "version": "0.1.2-prueba",
+      "manifiesto": "../manifiestos/lite-0.1.2-prueba.json",
+      "sha256": "fc039ffde0704fadec2829e50cab3062724bd2d0550633ff99e4e9ec79d52c05",
+      "tamano_total": 582551533
+    }
+  },
+  "notas": "Primera version de prueba publicada",
+  "plantilla": {
+    "TLauncherAdditional.json": {
+      "ruta": "../plantilla/TLauncherAdditional.json",
+      "sha256": "d8499b390e91c42d05234c207cced39e40d8e3d530b13203be1ea24fd957664b"
+    },
+    "version.json": {
+      "ruta": "../plantilla/version.json",
+      "sha256": "cc24494129705625f84297928b729dfc5ecf9df6540f12fbd960a541c438d0d8"
+    }
+  },
+  "firma": "062dfe947ab85dc5a2e1ac2d2aedbbfa0ef5cc8f96712ca81160ea59286c4dd04c6d684fd8e7e1316e0d0a750b6faad53c055a02d2700cc7dbb5c33bf471200d"
+}

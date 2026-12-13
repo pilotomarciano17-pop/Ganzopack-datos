@@ -1,0 +1,136 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "02_hierro_y_engranajes"
+	group: "0FA594ACD2325A28"
+	icon: "create:precision_mechanism"
+	id: "5A002920DCF1EEBB"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&oEl mundo conserva más de lo que parece: solo hay que saber dónde mirar.&r"
+				""
+				"Ingeniería, reliquias y los primeros guardianes que los antiguos dejaron atrás."
+			]
+			icon: "create:precision_mechanism"
+			id: "0C7CE14EBFA4D03F"
+			shape: "gear"
+			subtitle: "Capítulo II"
+			tasks: [{
+				id: "6448EF3CBD474BE2"
+				type: "checkmark"
+			}]
+			title: "&fHierro y Engranajes"
+			x: 0d
+			y: 0d
+		}
+		{
+			dependencies: ["0C7CE14EBFA4D03F"]
+			description: [
+				"Quiénes construyeron las máquinas, y por qué las abandonaron."
+				""
+				"&8Esta página aún está en blanco. Se escribirá cuando llegues hasta aquí.&r"
+			]
+			icon: "create:wrench"
+			id: "53A88148F73D492E"
+			shape: "circle"
+			subtitle: "Lore"
+			tasks: [{
+				id: "10920449DA282CB7"
+				type: "checkmark"
+			}]
+			title: "Los antiguos ingenieros"
+			x: 2.5d
+			y: 0d
+		}
+		{
+			dependencies: ["53A88148F73D492E"]
+			description: [
+				"Procesar, mover, automatizar: la tecnología antigua vuelve a funcionar."
+				""
+				"&8Esta página aún está en blanco. Se escribirá cuando llegues hasta aquí.&r"
+			]
+			icon: "create:mechanical_press"
+			id: "6684E24ED798B383"
+			shape: "circle"
+			subtitle: "Create · Crafts & Additions"
+			tasks: [{
+				id: "67DE9824F8DD859A"
+				type: "checkmark"
+			}]
+			title: "Create y la recuperación de la tecnología"
+			x: 5d
+			y: 0d
+		}
+		{
+			dependencies: ["6684E24ED798B383"]
+			description: [
+				"Objetos extraordinarios que sobrevivieron a sus dueños."
+				""
+				"&8Esta página aún está en blanco. Se escribirá cuando llegues hasta aquí.&r"
+			]
+			icon: "simplyswords:righteous_relic"
+			id: "336CB24F9C886D87"
+			shape: "circle"
+			subtitle: "Artifacts · Relics"
+			tasks: [{
+				id: "0A002FDC0AF361F8"
+				type: "checkmark"
+			}]
+			title: "El origen de las reliquias"
+			x: 7.5d
+			y: 0d
+		}
+		{
+			dependencies: ["336CB24F9C886D87"]
+			description: [
+				"No todo lo que dejaron los antiguos fue amable."
+				""
+				"&8Esta página aún está en blanco. Se escribirá cuando llegues hasta aquí.&r"
+			]
+			icon: "mowziesmobs:wrought_helmet"
+			id: "39D86C0637D758DB"
+			shape: "circle"
+			subtitle: "Mowzie's Mobs · Majrusz"
+			tasks: [{
+				id: "5B9ECB7F347C0890"
+				type: "checkmark"
+			}]
+			title: "Los primeros guardianes"
+			x: 10d
+			y: 0d
+		}
+		{
+			dependencies: ["39D86C0637D758DB"]
+			description: [
+				"&oUn guardián de hierro que no recuerda qué guarda.&r"
+				""
+				"Derrota al &fFerrous Wroughtnaut&r (Mowzie's Mobs)."
+				""
+				"&7Recompensa: 10 Orbes de espíritu.&r"
+			]
+			icon: "mowziesmobs:wrought_axe"
+			id: "4E121BACBD0E42A8"
+			rewards: [{
+				count: 10
+				id: "5A1CE0E3EFCF0285"
+				item: "paraglider:spirit_orb"
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "Derrota al Ferrous Wroughtnaut"
+			tasks: [{
+				id: "24384E1CF2A807FD"
+				entity: "mowziesmobs:ferrous_wroughtnaut"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&fLa historia del Ferrous Wroughtnaut"
+			x: 12.5d
+			y: 0d
+		}
+	]
+	title: "&f&lII · Hierro y Engranajes"
+}

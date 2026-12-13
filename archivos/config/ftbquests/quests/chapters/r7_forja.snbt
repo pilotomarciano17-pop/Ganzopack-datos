@@ -1,0 +1,107 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "r7_forja"
+	group: "6DB530D6E24B9A34"
+	icon: "create:mechanical_crafter"
+	id: "5C7F76B0D2980AB0"
+	order_index: 14
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&oLos antiguos artesanos no fabricaban: reconstruían con precisión.&r"
+				""
+				"Con el &fEnsamblador Mecánico&r de Create y el &fMecanismo de Precisión&r se pueden reconstruir artefactos, reliquias y armas únicas."
+			]
+			icon: "create:mechanical_crafter"
+			id: "737C8D71064ECE54"
+			shape: "gear"
+			subtitle: "Capítulo secundario"
+			tasks: [{
+				id: "38C996B65627DCED"
+				type: "checkmark"
+			}]
+			title: "&6La Forja de Create"
+			x: 0d
+			y: 0d
+		}
+		{
+			dependencies: ["737C8D71064ECE54"]
+			description: [
+				"La pieza que piden todas las recetas de la Forja."
+				""
+				"&8Las entradas de objetos de este tema se están escribiendo.&r"
+			]
+			icon: "create:precision_mechanism"
+			id: "10A9CA5692708300"
+			shape: "circle"
+			subtitle: "Create"
+			tasks: [{
+				id: "3D3D82614416FE42"
+				type: "checkmark"
+			}]
+			title: "El Mecanismo de Precisión"
+			x: 2.5d
+			y: 0d
+		}
+		{
+			dependencies: ["737C8D71064ECE54"]
+			description: [
+				"43 artefactos con receta en la Forja."
+				""
+				"&8Las entradas de objetos de este tema se están escribiendo.&r"
+			]
+			icon: "artifacts:power_glove"
+			id: "18E5B459B8701188"
+			shape: "circle"
+			subtitle: "Artifacts"
+			tasks: [{
+				id: "6665923EF322DC02"
+				type: "checkmark"
+			}]
+			title: "Reconstruir artefactos"
+			x: 5d
+			y: 0d
+		}
+		{
+			dependencies: ["737C8D71064ECE54"]
+			description: [
+				"7 reliquias con receta en la Forja."
+				""
+				"&8Las entradas de objetos de este tema se están escribiendo.&r"
+			]
+			icon: "relics:magic_mirror"
+			id: "359DF9F7D79A0F00"
+			shape: "circle"
+			subtitle: "Relics"
+			tasks: [{
+				id: "5A73A0DD2EA24977"
+				type: "checkmark"
+			}]
+			title: "Reconstruir reliquias"
+			x: 7.5d
+			y: 0d
+		}
+		{
+			dependencies: ["737C8D71064ECE54"]
+			description: [
+				"Emberblade, Stormbringer, Frostfall, Soulkeeper y Mjolnir."
+				""
+				"&8Las entradas de objetos de este tema se están escribiendo.&r"
+			]
+			icon: "simplyswords:emberblade"
+			id: "38FB8C6366631535"
+			shape: "circle"
+			subtitle: "Simply Swords"
+			tasks: [{
+				id: "207D853527DAC0AF"
+				type: "checkmark"
+			}]
+			title: "Las armas únicas"
+			x: 10d
+			y: 0d
+		}
+	]
+	title: "&6&lLa Forja de Create"
+}
