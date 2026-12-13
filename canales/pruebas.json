@@ -1,23 +1,23 @@
 {
   "formato": 1,
   "canal": "pruebas",
-  "publicado": "2026-12-13 03:51",
-  "app_minima": "0.1.0",
+  "publicado": "2026-12-13 04:28",
+  "app_minima": "0.2.0",
   "perfiles": {
     "estandar": {
-      "version": "0.1.3-prueba",
-      "manifiesto": "../manifiestos/estandar-0.1.3-prueba.json",
-      "sha256": "b123cc151dc89ceabb20e92b32824228c19747d43bbfb9e33b56a8de6fd8f823",
-      "tamano_total": 660452116
+      "version": "0.2.0-prueba",
+      "manifiesto": "../manifiestos/estandar-0.2.0-prueba.json",
+      "sha256": "d15cc3a86d6f7f56d53c23fb57bc4e1ed0bf0b9a3a17f4fd0748695557557b4a",
+      "tamano_total": 673193035
     },
     "lite": {
-      "version": "0.1.3-prueba",
-      "manifiesto": "../manifiestos/lite-0.1.3-prueba.json",
-      "sha256": "46da384c3dbb7686af70b69e3854b122bb6a6890ec755a1b2505c5f332c5cdde",
-      "tamano_total": 583442782
+      "version": "0.2.0-prueba",
+      "manifiesto": "../manifiestos/lite-0.2.0-prueba.json",
+      "sha256": "ff1bec82d3626fda4a59e2c984f94e443f58fd8115a39a13a91a8cb0795e71f7",
+      "tamano_total": 599033848
     }
   },
-  "notas": "Nuevo: Gnumus Settlement",
+  "notas": "Controles, paquetes de texturas, shader Photon y lista de servidores de Vanilla Plus. Lite: todo disponible pero desactivado. Requiere GanzoPack 0.2.0.",
   "plantilla": {
     "TLauncherAdditional.json": {
       "ruta": "../plantilla/TLauncherAdditional.json",
@@ -28,5 +28,5 @@
       "sha256": "cc24494129705625f84297928b729dfc5ecf9df6540f12fbd960a541c438d0d8"
     }
   },
-  "firma": "eef2155c6d503ce930f0048639a6e495a8527fe9d88fa12014aff48092ab015ab206eddfd50ad20a6b8ed7ff025b7ad780d7b7f9cc25658133008251cb215d0a"
+  "firma": "e1ba7b083b808f4d2e7523b3b19064de3d6d9b5c56433b0add0e1c01e91dc0fb86887e56f9b470398a6d2ff4c1dedf366af0c291137c0bd9d9419f6562c9ce0a"
 }
