@@ -1,23 +1,23 @@
 {
   "formato": 1,
   "canal": "pruebas",
-  "publicado": "2026-12-14 17:25",
+  "publicado": "2026-12-14 19:49",
   "app_minima": "0.2.0",
   "perfiles": {
     "estandar": {
-      "version": "0.2.1-prueba",
-      "manifiesto": "../manifiestos/estandar-0.2.1-prueba.json",
-      "sha256": "b8b0d0916a315e71dabb3f167ea004d09937ac2c6653c31bf0277c2ad5c3d7b6",
-      "tamano_total": 673193035
+      "version": "0.2.2-prueba",
+      "manifiesto": "../manifiestos/estandar-0.2.2-prueba.json",
+      "sha256": "b6be480badd243ff6dbdd976d79fbd515cd6da742189488ac9d792cebb630418",
+      "tamano_total": 673194301
     },
     "lite": {
-      "version": "0.2.1-prueba",
-      "manifiesto": "../manifiestos/lite-0.2.1-prueba.json",
-      "sha256": "701ec5c80ddd8c1cd81845bab83460f06f3e511fe555475f446ec68e2696292e",
-      "tamano_total": 600463706
+      "version": "0.2.2-prueba",
+      "manifiesto": "../manifiestos/lite-0.2.2-prueba.json",
+      "sha256": "3dea2fda1ca337f30f183128d3e155355c66e27386d4e42f21c238b378ba4578",
+      "tamano_total": 600464972
     }
   },
-  "notas": "Lite: paquetes de texturas activos y Xaero's World Map (tecla M).",
+  "notas": "Cámara: sin vista frontal (Better Third Person).",
   "plantilla": {
     "TLauncherAdditional.json": {
       "ruta": "../plantilla/TLauncherAdditional.json",
@@ -28,5 +28,5 @@
       "sha256": "cc24494129705625f84297928b729dfc5ecf9df6540f12fbd960a541c438d0d8"
     }
   },
-  "firma": "3dfea008e76394a3a5e9a470d2ce2c33fba1a4dbcba7f0173f5fefd0c19761e9ccef7b7494d1f7f5ef5c049f85854203bbe3b013ad23271b8b3d15640de2f904"
+  "firma": "834d04b7056cdc99e0ba8141c71736f3ccef0dce8499d1eb1de87561e3be30f28aeaef689a3816aa423eeb3953dd45fb787e195edac55219526679376b9c4501"
 }
