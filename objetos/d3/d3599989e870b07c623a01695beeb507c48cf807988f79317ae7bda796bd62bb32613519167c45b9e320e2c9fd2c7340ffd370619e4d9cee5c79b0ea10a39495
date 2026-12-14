@@ -1,0 +1,275 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "r5_facciones"
+	group: "6DB530D6E24B9A34"
+	icon: "minecraft:bell"
+	id: "7B6D49E073DE171E"
+	order_index: 12
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&oNo estás solo en este mundo. Otros ya tienen sus bandos.&r"
+			]
+			icon: "minecraft:bell"
+			id: "635F59C7B2A6EF57"
+			shape: "gear"
+			subtitle: "Capítulo secundario"
+			tasks: [{
+				id: "7E7DB3A0582B8146"
+				type: "checkmark"
+			}]
+			title: "&6Facciones"
+			x: 0d
+			y: 0d
+		}
+		{
+			dependencies: ["635F59C7B2A6EF57"]
+			description: [
+				"Ver las entradas de MCA debajo."
+				""
+				"&8Las entradas de objetos de este tema se están escribiendo.&r"
+			]
+			icon: "mca:blueprint"
+			id: "0E5304E92D403405"
+			shape: "circle"
+			subtitle: "Minecraft Comes Alive"
+			tasks: [{
+				id: "4266B3C828F47B4F"
+				type: "checkmark"
+			}]
+			title: "La memoria de las aldeas"
+			x: 2.5d
+			y: 0d
+		}
+		{
+			dependencies: ["635F59C7B2A6EF57"]
+			description: [
+				"Comerciantes poco habituales."
+				""
+				"&8Las entradas de objetos de este tema se están escribiendo.&r"
+			]
+			icon: "minecraft:emerald"
+			id: "32B4115199F1BFC8"
+			shape: "circle"
+			subtitle: "Goblin Traders"
+			tasks: [{
+				id: "3746019EEA42477F"
+				type: "checkmark"
+			}]
+			title: "Mercaderes"
+			x: 5d
+			y: 0d
+		}
+		{
+			dependencies: ["635F59C7B2A6EF57"]
+			description: [
+				"Quienes defienden a los aldeanos."
+				""
+				"&8Las entradas de objetos de este tema se están escribiendo.&r"
+			]
+			icon: "minecraft:shield"
+			id: "0A4FF555B8BF92A8"
+			shape: "circle"
+			subtitle: "Guard Villagers"
+			tasks: [{
+				id: "4234B17964764487"
+				type: "checkmark"
+			}]
+			title: "Las guardias de las aldeas"
+			x: 7.5d
+			y: 0d
+		}
+		{
+			dependencies: ["635F59C7B2A6EF57"]
+			description: [
+				"Facciones y restos de otros aventureros."
+				""
+				"&8Las entradas de objetos de este tema se están escribiendo.&r"
+			]
+			icon: "minecraft:iron_helmet"
+			id: "58DF56A3520A724C"
+			shape: "circle"
+			subtitle: "Realm RPG"
+			tasks: [{
+				id: "2877A0641B6F73C8"
+				type: "checkmark"
+			}]
+			title: "Aventureros caídos"
+			x: 10d
+			y: 0d
+		}
+		{
+			dependencies: ["0E5304E92D403405"]
+			description: [
+				"Alcanza &c50 corazones&r de aprecio con un aldeano de MCA."
+				""
+				"&6¿Cómo?&r Habla con él a menudo y hazle regalos que le gusten."
+				"&8En este mundo, aproximadamente la mitad de los aldeanos son de MCA y la otra mitad, normales.&r"
+				""
+				"&7Recompensa: 1 Orbe de espíritu.&r"
+			]
+			icon: "minecraft:poppy"
+			id: "7FD53FA574E1CEA6"
+			rewards: [{
+				count: 1
+				id: "3D18BC56D39AE8E3"
+				item: "paraglider:spirit_orb"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Logro: alcanza 50 corazones"
+			tasks: [{
+				id: "70EBE9C11D688129"
+				advancement: "mca:friend"
+				criterion: ""
+				type: "advancement"
+			}]
+			title: "Un amigo en la aldea"
+			x: 1.5d
+			y: -2d
+		}
+		{
+			dependencies: ["0E5304E92D403405"]
+			description: [
+				"&eBouquet&r (Ramo). Mod: MCA Reborn."
+				""
+				"&6¿Qué es?&r Según el propio juego, &o\"un buen regalo para empezar una relación\"&r."
+				"&6Receta:&r 5 flores pequeñas en forma de U."
+				"&6Uso:&r dáselo a un aldeano de MCA como regalo."
+				""
+				"&7Recompensa: 1 Orbe de espíritu.&r"
+			]
+			icon: "mca:bouquet"
+			id: "360C596F85467BDA"
+			rewards: [{
+				count: 1
+				id: "35FE92DF414F13BA"
+				item: "paraglider:spirit_orb"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Bouquet (mca:bouquet)"
+			tasks: [{
+				id: "33307E58727D959C"
+				item: "mca:bouquet"
+				type: "item"
+			}]
+			title: "Un ramo para empezar"
+			x: 3.5d
+			y: -2d
+		}
+		{
+			dependencies: ["0E5304E92D403405"]
+			description: [
+				"&eBlueprint&r (Plano). Mod: MCA Reborn."
+				""
+				"&6¿Para qué sirve?&r Haz clic derecho con él dentro de una aldea para &fgestionarla&r: ver sus edificios, añadir casas o habitaciones y dejar que los aldeanos registren edificios solos."
+				"&6Receta:&r 8 papeles alrededor de 1 tinte azul."
+				""
+				"&7Recompensa: 1 Orbe de espíritu.&r"
+			]
+			icon: "mca:blueprint"
+			id: "00A14D6BE6860BB9"
+			rewards: [{
+				count: 1
+				id: "44C0B9B1E1A83FE0"
+				item: "paraglider:spirit_orb"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Blueprint (mca:blueprint)"
+			tasks: [{
+				id: "4201FF4CE1573A36"
+				item: "mca:blueprint"
+				type: "item"
+			}]
+			title: "El plano de la aldea"
+			x: 1.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["0E5304E92D403405"]
+			description: [
+				"&eRose Gold Ingot&r (Lingote de oro rosa). Mod: MCA Reborn."
+				""
+				"&6Cómo se hace:&r 3 oro en bruto + 1 cobre en bruto = 4 &fpolvo de oro rosa&r. Funde el polvo para obtener el lingote."
+				"&6Para qué sirve:&r anillos de oro rosa, el &fRastreador de aldeanos&r y el &fRegistro civil&r."
+				""
+				"&7Recompensa: 1 Orbe de espíritu.&r"
+			]
+			icon: "mca:rose_gold_ingot"
+			id: "6455D02A1B34F2B8"
+			rewards: [{
+				count: 1
+				id: "40D2E7B789980B08"
+				item: "paraglider:spirit_orb"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Rose Gold Ingot (mca:rose_gold_ingot)"
+			tasks: [{
+				id: "7A762D9F598AED0D"
+				item: "mca:rose_gold_ingot"
+				type: "item"
+			}]
+			title: "Oro rosa"
+			x: 3.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["0E5304E92D403405"]
+			description: [
+				"&eWedding Ring&r (Anillo de boda). Mod: MCA Reborn."
+				""
+				"&6Uso:&r te permite casarte con alguien si cumples el requisito de corazones."
+				"&6Receta:&r 8 lingotes de oro en anillo."
+				"&6Relacionados:&r Engagement Ring (7 oro + 1 diamante), versiones de oro rosa, Matchmaker's Ring (8 hierro, uso pendiente de verificar) y Divorce Papers."
+				""
+				"&7Recompensa: 1 Orbe de espíritu.&r"
+			]
+			icon: "mca:wedding_ring"
+			id: "62C31A7141960DC5"
+			rewards: [{
+				count: 1
+				id: "13385AA09E8F6255"
+				item: "paraglider:spirit_orb"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "Wedding Ring (mca:wedding_ring)"
+			tasks: [{
+				id: "0F4D72CC9A6DD520"
+				item: "mca:wedding_ring"
+				type: "item"
+			}]
+			title: "Promesas de anillo"
+			x: 1.5d
+			y: -5d
+		}
+		{
+			dependencies: ["0E5304E92D403405"]
+			description: [
+				"- &fWhistle&r (Silbato): llama a tu familia a donde estás."
+				"- &fNeedle and Thread&r: cambia tu ropa. &fComb&r: cambia tu peinado."
+				"- &fVillager Tracker&r: localiza aldeanos por su nombre."
+				"- &fCivil Registry&r y &fFamily Tree&r: registros de la aldea y de las familias."
+				"- &fStaff of Life&r: revive a un aldeano muerto usándolo en su lápida (10 usos). Estrella del Nether + vara del End + &fScythe&r."
+				"- Pociones de feminidad y masculinidad, libros de consejos, bebés, cunas y lápidas."
+			]
+			icon: "mca:whistle"
+			id: "2A4CDCDE7F9A9678"
+			shape: "circle"
+			subtitle: "Catálogo: otros objetos de MCA"
+			tasks: [{
+				id: "124A6F941265AD80"
+				type: "checkmark"
+			}]
+			title: "Herramientas de la aldea"
+			x: 3.5d
+			y: -5d
+		}
+	]
+	title: "&6&lFacciones"
+}

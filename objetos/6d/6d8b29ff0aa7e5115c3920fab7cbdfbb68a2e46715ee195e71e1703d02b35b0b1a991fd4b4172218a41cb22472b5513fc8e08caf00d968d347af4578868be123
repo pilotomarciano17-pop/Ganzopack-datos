@@ -1,0 +1,164 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "03_nacidos_del_caos"
+	group: "0FA594ACD2325A28"
+	icon: "born_in_chaos_v1:death_totem"
+	id: "0CD4489B43C1ED6B"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&oAlgunas criaturas no nacieron: fueron hechas.&r"
+				""
+				"Las noches se vuelven peligrosas. Detrás de la corrupción hay un nombre, un ritual y un sello."
+			]
+			icon: "born_in_chaos_v1:death_totem"
+			id: "524AE0AA89482CC9"
+			shape: "gear"
+			subtitle: "Capítulo III"
+			tasks: [{
+				id: "0F67C5843AF9CA17"
+				type: "checkmark"
+			}]
+			title: "&4Nacidos del Caos"
+			x: 0d
+			y: 0d
+		}
+		{
+			dependencies: ["524AE0AA89482CC9"]
+			description: [
+				"Un hombre que quiso vencer a la muerte."
+				""
+				"&8Esta página aún está en blanco. Se escribirá cuando llegues hasta aquí.&r"
+			]
+			icon: "mca:book_cult_ancient"
+			id: "5A5244628E8414B1"
+			shape: "circle"
+			subtitle: "Lore"
+			tasks: [{
+				id: "6AEBCBA4D837ED3E"
+				type: "checkmark"
+			}]
+			title: "El sacerdote Kan"
+			x: 2.5d
+			y: 0d
+		}
+		{
+			dependencies: ["5A5244628E8414B1"]
+			description: [
+				"Quienes rezan para romper las cadenas de la mortalidad."
+				""
+				"&8Esta página aún está en blanco. Se escribirá cuando llegues hasta aquí.&r"
+			]
+			icon: "netherman:faith_essence"
+			id: "1CC33E81061AA03F"
+			shape: "circle"
+			subtitle: "Cult of Azazel"
+			tasks: [{
+				id: "30B6A5065CAF6A23"
+				type: "checkmark"
+			}]
+			title: "El Culto de Azazel"
+			x: 5d
+			y: 0d
+		}
+		{
+			dependencies: ["1CC33E81061AA03F"]
+			description: [
+				"Sangre, fuego y almas en un mismo recipiente."
+				""
+				"&8Esta página aún está en blanco. Se escribirá cuando llegues hasta aquí.&r"
+			]
+			icon: "minecraft:brewing_stand"
+			id: "680B8C2AF5275120"
+			shape: "circle"
+			subtitle: "Lore"
+			tasks: [{
+				id: "55F6576BCB21320E"
+				type: "checkmark"
+			}]
+			title: "Los experimentos prohibidos"
+			x: 7.5d
+			y: 0d
+		}
+		{
+			dependencies: ["680B8C2AF5275120"]
+			description: [
+				"Lo que el ritual dejó suelto en el mundo."
+				""
+				"&8Esta página aún está en blanco. Se escribirá cuando llegues hasta aquí.&r"
+			]
+			icon: "minecraft:rotten_flesh"
+			id: "7158D7E3165866A8"
+			shape: "circle"
+			subtitle: "Born in Chaos · EEEAB's Mobs"
+			tasks: [{
+				id: "67B0075AB6AB4F40"
+				type: "checkmark"
+			}]
+			title: "La corrupción de las criaturas"
+			x: 10d
+			y: 0d
+		}
+		{
+			dependencies: ["7158D7E3165866A8"]
+			description: [
+				"&oPredica en nombre de alguien que ya no existe.&r"
+				""
+				"Derrota al &4Missionary&r (Born in Chaos)."
+				""
+				"&7Recompensa: 5 Orbes de espíritu.&r"
+			]
+			icon: "born_in_chaos_v1:missionary_hat_helmet"
+			id: "5C16D0647C1957BE"
+			rewards: [{
+				count: 5
+				id: "4011A5D79BC3D4A0"
+				item: "paraglider:spirit_orb"
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "Derrota al Missionary"
+			tasks: [{
+				id: "74A40BD7C21D9756"
+				entity: "born_in_chaos_v1:missionary_raider"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&4El Missionary"
+			x: 12.5d
+			y: 0d
+		}
+		{
+			dependencies: ["5C16D0647C1957BE"]
+			description: [
+				"&o\"Para entrar al infierno hay que haber engañado a la muerte.\"&r"
+				""
+				"Consigue un &4Death Totem&r (Born in Chaos)."
+				""
+				"&7Recompensa: 10 Orbes de espíritu.&r"
+			]
+			icon: "born_in_chaos_v1:death_totem"
+			id: "20DB944A433E9358"
+			rewards: [{
+				count: 10
+				id: "0CD5CA8AC6DBFEAF"
+				item: "paraglider:spirit_orb"
+				type: "item"
+			}]
+			shape: "octagon"
+			subtitle: "Death Totem (born_in_chaos_v1:death_totem)"
+			tasks: [{
+				id: "2F02D394DE917894"
+				item: "born_in_chaos_v1:death_totem"
+				type: "item"
+			}]
+			title: "&4La creación del Death Totem"
+			x: 15d
+			y: 0d
+		}
+	]
+	title: "&4&lIII · Nacidos del Caos"
+}

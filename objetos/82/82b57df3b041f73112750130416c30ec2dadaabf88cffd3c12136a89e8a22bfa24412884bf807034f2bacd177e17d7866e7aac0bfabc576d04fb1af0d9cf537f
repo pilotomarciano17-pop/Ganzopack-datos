@@ -1,0 +1,143 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "04_el_infierno"
+	group: "0FA594ACD2325A28"
+	icon: "cataclysm:ignitium_ingot"
+	id: "342B5F51CB258C00"
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&oAl otro lado del sello, el fuego recuerda.&r"
+			]
+			icon: "minecraft:netherrack"
+			id: "4800A78FDC721DED"
+			shape: "gear"
+			subtitle: "Capítulo IV"
+			tasks: [{
+				id: "64DE1147593D0414"
+				type: "checkmark"
+			}]
+			title: "&cEl Infierno"
+			x: 0d
+			y: 0d
+		}
+		{
+			dependencies: ["4800A78FDC721DED"]
+			description: [
+				"&8Esta página aún está en blanco. Se escribirá cuando llegues hasta aquí.&r"
+			]
+			icon: "minecraft:crying_obsidian"
+			id: "4732FEC3ECD901BA"
+			shape: "circle"
+			subtitle: "Lore"
+			tasks: [{
+				id: "3499C4B97C284F45"
+				type: "checkmark"
+			}]
+			title: "La historia del sellado"
+			x: 2.5d
+			y: 0d
+		}
+		{
+			dependencies: ["4732FEC3ECD901BA"]
+			description: [
+				"&8Esta página aún está en blanco. Se escribirá cuando llegues hasta aquí.&r"
+			]
+			icon: "minecraft:blaze_powder"
+			id: "2041350F0B545908"
+			shape: "circle"
+			subtitle: "Lore"
+			tasks: [{
+				id: "53E9696EA812AC11"
+				type: "checkmark"
+			}]
+			title: "La verdadera naturaleza de Ignis"
+			x: 5d
+			y: 0d
+		}
+		{
+			dependencies: ["2041350F0B545908"]
+			description: [
+				"&8Esta página aún está en blanco. Se escribirá cuando llegues hasta aquí.&r"
+			]
+			icon: "minecraft:piglin_head"
+			id: "43AA8E90BB5513AB"
+			shape: "circle"
+			subtitle: "Jaden's Nether Expansion · Cult of Azazel"
+			tasks: [{
+				id: "1727D41586871D54"
+				type: "checkmark"
+			}]
+			title: "Las facciones del Nether"
+			x: 7.5d
+			y: 0d
+		}
+		{
+			dependencies: ["43AA8E90BB5513AB"]
+			description: [
+				"&8Esta página aún está en blanco. Se escribirá cuando llegues hasta aquí.&r"
+			]
+			icon: "minecraft:redstone"
+			id: "2B1B607C8FD13D67"
+			shape: "circle"
+			subtitle: "EvilCraft"
+			tasks: [{
+				id: "7C29D3939F8A0CF1"
+				type: "checkmark"
+			}]
+			title: "EvilCraft y la magia de sangre"
+			x: 10d
+			y: 0d
+		}
+		{
+			dependencies: ["2B1B607C8FD13D67"]
+			description: [
+				"&8Esta página aún está en blanco. Se escribirá cuando llegues hasta aquí.&r"
+			]
+			icon: "minecraft:netherite_scrap"
+			id: "042BCC2AEED7C284"
+			shape: "circle"
+			subtitle: "Lore"
+			tasks: [{
+				id: "2B69B046B2A9D0A9"
+				type: "checkmark"
+			}]
+			title: "Los materiales infernales"
+			x: 12.5d
+			y: 0d
+		}
+		{
+			dependencies: ["042BCC2AEED7C284"]
+			description: [
+				"&oEl señor del fuego.&r"
+				""
+				"Derrota a &cIgnis&r (L_Ender's Cataclysm)."
+				""
+				"&7Recompensa: 20 Orbes de espíritu.&r"
+			]
+			icon: "cataclysm:ignitium_ingot"
+			id: "18D1407D27460FE1"
+			rewards: [{
+				count: 20
+				id: "4CA77F0D76A54FED"
+				item: "paraglider:spirit_orb"
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "Derrota a Ignis"
+			tasks: [{
+				id: "255BD86FCEB2C60E"
+				entity: "cataclysm:ignis"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&cLa derrota de Ignis"
+			x: 15d
+			y: 0d
+		}
+	]
+	title: "&c&lIV · El Infierno"
+}

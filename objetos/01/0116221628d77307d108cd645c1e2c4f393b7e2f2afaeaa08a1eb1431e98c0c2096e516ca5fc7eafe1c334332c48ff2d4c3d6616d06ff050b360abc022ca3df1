@@ -1,0 +1,126 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "05_leyendas"
+	group: "0FA594ACD2325A28"
+	icon: "cataclysm:essence_of_the_storm"
+	id: "323A2F9A6C0A2502"
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&oLas historias que cuentan los viejos no eran exageraciones.&r"
+			]
+			icon: "minecraft:trident"
+			id: "3CC8CD6C26040F32"
+			shape: "gear"
+			subtitle: "Capítulo V"
+			tasks: [{
+				id: "0D5CF5B2CFF5606F"
+				type: "checkmark"
+			}]
+			title: "&9Leyendas"
+			x: 0d
+			y: 0d
+		}
+		{
+			dependencies: ["3CC8CD6C26040F32"]
+			description: [
+				"&8Esta página aún está en blanco. Se escribirá cuando llegues hasta aquí.&r"
+			]
+			icon: "minecraft:prismarine_shard"
+			id: "7395DB0A28A3C3F2"
+			shape: "circle"
+			subtitle: "Lore"
+			tasks: [{
+				id: "0DEEEE7C4CDFB28D"
+				type: "checkmark"
+			}]
+			title: "Scylla y los dominios de la superficie"
+			x: 2.5d
+			y: 0d
+		}
+		{
+			dependencies: ["7395DB0A28A3C3F2"]
+			description: [
+				"&8Esta página aún está en blanco. Se escribirá cuando llegues hasta aquí.&r"
+			]
+			icon: "minecraft:dragon_head"
+			id: "467CDA353AC58A84"
+			shape: "circle"
+			subtitle: "Legendary Monsters · Bosses of Mass Destruction"
+			tasks: [{
+				id: "054C8200A40A6AA5"
+				type: "checkmark"
+			}]
+			title: "Las criaturas legendarias"
+			x: 5d
+			y: 0d
+		}
+		{
+			dependencies: ["467CDA353AC58A84"]
+			description: [
+				"&8Esta página aún está en blanco. Se escribirá cuando llegues hasta aquí.&r"
+			]
+			icon: "relics:magic_mirror"
+			id: "1FF4DA6B544968B3"
+			shape: "circle"
+			subtitle: "Artifacts · Relics"
+			tasks: [{
+				id: "39B84DE7CC0AAA24"
+				type: "checkmark"
+			}]
+			title: "Los artefactos y sus propietarios"
+			x: 7.5d
+			y: 0d
+		}
+		{
+			dependencies: ["1FF4DA6B544968B3"]
+			description: [
+				"&8Esta página aún está en blanco. Se escribirá cuando llegues hasta aquí.&r"
+			]
+			icon: "endrem:old_eye"
+			id: "7AA3F5E4B6168109"
+			shape: "circle"
+			subtitle: "End Remastered"
+			tasks: [{
+				id: "182740AC12E03B52"
+				type: "checkmark"
+			}]
+			title: "Los ojos de End Remastered"
+			x: 10d
+			y: 0d
+		}
+		{
+			dependencies: ["7AA3F5E4B6168109"]
+			description: [
+				"&oLa señora de la superficie.&r"
+				""
+				"Derrota a &9Scylla&r (L_Ender's Cataclysm)."
+				""
+				"&7Recompensa: 25 Orbes de espíritu.&r"
+			]
+			icon: "cataclysm:essence_of_the_storm"
+			id: "31B0D998495BEF06"
+			rewards: [{
+				count: 25
+				id: "0D5CD2CD66E049F8"
+				item: "paraglider:spirit_orb"
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "Derrota a Scylla"
+			tasks: [{
+				id: "1F4A16BF2F7C645F"
+				entity: "cataclysm:scylla"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&9La derrota de Scylla"
+			x: 12.5d
+			y: 0d
+		}
+	]
+	title: "&9&lV · Leyendas"
+}

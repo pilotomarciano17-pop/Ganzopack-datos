@@ -1,19 +1,19 @@
 {
   "formato": 1,
   "canal": "estable",
-  "publicado": "2026-12-14 17:52",
-  "app_minima": "0.2.0",
+  "publicado": "2026-12-14 19:55",
+  "app_minima": "0.2.1",
   "perfiles": {
     "estandar": {
       "version": "0.2.1-prueba",
       "manifiesto": "../manifiestos/estandar-0.2.1-prueba.json",
-      "sha256": "b8b0d0916a315e71dabb3f167ea004d09937ac2c6653c31bf0277c2ad5c3d7b6",
+      "sha256": "b0dec438c01a4260ecd3500dc87e7c1e1c903a31d3f771788107115399a8a884",
       "tamano_total": 673193035
     },
     "lite": {
       "version": "0.2.1-prueba",
       "manifiesto": "../manifiestos/lite-0.2.1-prueba.json",
-      "sha256": "701ec5c80ddd8c1cd81845bab83460f06f3e511fe555475f446ec68e2696292e",
+      "sha256": "824c83df7a7c452d543a2f94073e72235ced0d2092bbc7c2d91b5680f92292c0",
       "tamano_total": 600463706
     }
   },
@@ -28,5 +28,5 @@
       "sha256": "cc24494129705625f84297928b729dfc5ecf9df6540f12fbd960a541c438d0d8"
     }
   },
-  "firma": "48ae17f7f0ea16c5134b7057248f4f129c6f813f4b82c088815a58a9353f42a10ab5bd85b06f41a3a8e6c36d89fb860386e9905c576df458b00daffc8c80460f"
+  "firma": "c72e37f73188d53bba639f60e7e49426393974d55bfc7c48134d13afeb1c882e94856a78def77b08e3d4aabdddbe24a289c5ef02d069e72d3cd8800f2493ef0d"
 }

@@ -1,0 +1,86 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "r6_cocina"
+	group: "6DB530D6E24B9A34"
+	icon: "farmersdelight:cooking_pot"
+	id: "162CB676D5625B81"
+	order_index: 13
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&oUn Descendiente con hambre no recupera nada.&r"
+			]
+			icon: "farmersdelight:cooking_pot"
+			id: "4118ADA03381287D"
+			shape: "gear"
+			subtitle: "Capítulo secundario"
+			tasks: [{
+				id: "63C5F8765B0BAB8A"
+				type: "checkmark"
+			}]
+			title: "&eCocina"
+			x: 0d
+			y: 0d
+		}
+		{
+			dependencies: ["4118ADA03381287D"]
+			description: [
+				"Cuchillos, ollas, tablas y recetas."
+				""
+				"&8Las entradas de objetos de este tema se están escribiendo.&r"
+			]
+			icon: "farmersdelight:cooking_pot"
+			id: "567213F0596656C8"
+			shape: "circle"
+			subtitle: "Farmer's Delight"
+			tasks: [{
+				id: "1D2AB47D1BBFA580"
+				type: "checkmark"
+			}]
+			title: "La cocina del campo"
+			x: 2.5d
+			y: 0d
+		}
+		{
+			dependencies: ["4118ADA03381287D"]
+			description: [
+				"Recetas con ingredientes infernales."
+				""
+				"&8Las entradas de objetos de este tema se están escribiendo.&r"
+			]
+			icon: "minecraft:crimson_fungus"
+			id: "7732B6A2625A4F3C"
+			shape: "circle"
+			subtitle: "Jaden's Nether Expansion Delight"
+			tasks: [{
+				id: "0C88E8FF4B047A13"
+				type: "checkmark"
+			}]
+			title: "Cocina del Nether"
+			x: 5d
+			y: 0d
+		}
+		{
+			dependencies: ["4118ADA03381287D"]
+			description: [
+				"Pescado y marisco."
+				""
+				"&8Las entradas de objetos de este tema se están escribiendo.&r"
+			]
+			icon: "minecraft:cod"
+			id: "354F17F8DC273139"
+			shape: "circle"
+			subtitle: "Aquaculture 2"
+			tasks: [{
+				id: "34B8FA23F4B31229"
+				type: "checkmark"
+			}]
+			title: "Del mar a la mesa"
+			x: 7.5d
+			y: 0d
+		}
+	]
+	title: "&e&lCocina"
+}

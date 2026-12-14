@@ -1,0 +1,99 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "07_epilogo_dragones"
+	group: "0FA594ACD2325A28"
+	icon: "dragonmounts:dragon_egg"
+	id: "4A0293504C509A7D"
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&oLos dragones no se extinguieron. Se escondieron.&r"
+				""
+				"Contenido avanzado, después de la historia principal."
+			]
+			icon: "dragonmounts:dragon_egg"
+			id: "2830B4173A899920"
+			shape: "gear"
+			subtitle: "Epílogo"
+			tasks: [{
+				id: "35239D881A83E2E7"
+				type: "checkmark"
+			}]
+			title: "&eEl legado de los dragones"
+			x: 0d
+			y: 0d
+		}
+		{
+			dependencies: ["2830B4173A899920"]
+			description: [
+				"&8Esta página aún está en blanco. Se escribirá cuando llegues hasta aquí.&r"
+			]
+			icon: "minecraft:dragon_head"
+			id: "5CFD13F77E2C4AF2"
+			shape: "circle"
+			subtitle: "Dragon Mounts: Legacy"
+			tasks: [{
+				id: "0CCDACD8FD7CF06F"
+				type: "checkmark"
+			}]
+			title: "Los ocho linajes"
+			x: 2.5d
+			y: 0d
+		}
+		{
+			dependencies: ["5CFD13F77E2C4AF2"]
+			description: [
+				"&8Esta página aún está en blanco. Se escribirá cuando llegues hasta aquí.&r"
+			]
+			icon: "dragonmounts:dragon_egg"
+			id: "782B04B8D07D525D"
+			shape: "circle"
+			subtitle: "Dragon Mounts: Legacy"
+			tasks: [{
+				id: "5872F72859EC83D6"
+				type: "checkmark"
+			}]
+			title: "Los huevos perdidos"
+			x: 5d
+			y: 0d
+		}
+		{
+			dependencies: ["782B04B8D07D525D"]
+			description: [
+				"&8Esta página aún está en blanco. Se escribirá cuando llegues hasta aquí.&r"
+			]
+			icon: "minecraft:campfire"
+			id: "7B421C3D98AD1D18"
+			shape: "circle"
+			subtitle: "Dragon Mounts: Legacy"
+			tasks: [{
+				id: "6A276C66F3967DDD"
+				type: "checkmark"
+			}]
+			title: "La incubación"
+			x: 7.5d
+			y: 0d
+		}
+		{
+			dependencies: ["7B421C3D98AD1D18"]
+			description: [
+				"&8Esta página aún está en blanco. Se escribirá cuando llegues hasta aquí.&r"
+			]
+			icon: "minecraft:saddle"
+			id: "13E37001294D0651"
+			shape: "circle"
+			subtitle: "Dragon Mounts: Legacy"
+			tasks: [{
+				id: "4B4F54A2FDC71BF2"
+				type: "checkmark"
+			}]
+			title: "La crianza y domesticación"
+			x: 10d
+			y: 0d
+		}
+	]
+	title: "&e&lEpílogo · El legado de los dragones"
+}
