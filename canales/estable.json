@@ -1,23 +1,23 @@
 {
   "formato": 1,
   "canal": "estable",
-  "publicado": "2026-12-13 03:28",
-  "app_minima": "0.1.0",
+  "publicado": "2026-12-14 17:52",
+  "app_minima": "0.2.0",
   "perfiles": {
     "estandar": {
-      "version": "0.1.2-prueba",
-      "manifiesto": "../manifiestos/estandar-0.1.2-prueba.json",
-      "sha256": "ca1e233646b1308e34e74d0e44860b4e644d9025060308449c40b94bde3ef7da",
-      "tamano_total": 659560867
+      "version": "0.2.1-prueba",
+      "manifiesto": "../manifiestos/estandar-0.2.1-prueba.json",
+      "sha256": "b8b0d0916a315e71dabb3f167ea004d09937ac2c6653c31bf0277c2ad5c3d7b6",
+      "tamano_total": 673193035
     },
     "lite": {
-      "version": "0.1.2-prueba",
-      "manifiesto": "../manifiestos/lite-0.1.2-prueba.json",
-      "sha256": "fc039ffde0704fadec2829e50cab3062724bd2d0550633ff99e4e9ec79d52c05",
-      "tamano_total": 582551533
+      "version": "0.2.1-prueba",
+      "manifiesto": "../manifiestos/lite-0.2.1-prueba.json",
+      "sha256": "701ec5c80ddd8c1cd81845bab83460f06f3e511fe555475f446ec68e2696292e",
+      "tamano_total": 600463706
     }
   },
-  "notas": "Primera version para todos",
+  "notas": "Controles, paquetes de texturas, shader Photon, lista de servidores, World Map en Lite y Gnumus Settlement. Requiere GanzoPack 0.2.0.",
   "plantilla": {
     "TLauncherAdditional.json": {
       "ruta": "../plantilla/TLauncherAdditional.json",
@@ -28,5 +28,5 @@
       "sha256": "cc24494129705625f84297928b729dfc5ecf9df6540f12fbd960a541c438d0d8"
     }
   },
-  "firma": "a264085e310a22d63aade9e1d561e5abafb4e71852324c8beeb09188d1c44ea4f3693c8cac8dc45dfc599cecfbfbf2a00fefb9a995fd796187463d1e7a16ce00"
+  "firma": "48ae17f7f0ea16c5134b7057248f4f129c6f813f4b82c088815a58a9353f42a10ab5bd85b06f41a3a8e6c36d89fb860386e9905c576df458b00daffc8c80460f"
 }
