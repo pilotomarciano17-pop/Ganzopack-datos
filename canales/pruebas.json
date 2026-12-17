@@ -1,23 +1,23 @@
 {
   "formato": 1,
   "canal": "pruebas",
-  "publicado": "2026-12-17 01:34",
+  "publicado": "2026-12-17 03:00",
   "app_minima": "0.2.1",
   "perfiles": {
     "estandar": {
-      "version": "0.3.1-prueba",
-      "manifiesto": "../manifiestos/estandar-0.3.1-prueba.json",
-      "sha256": "91dc58e9103528f18f7915301a8af34f9a82c44d0b9375094de27c38cb1bcd02",
-      "tamano_total": 683696126
+      "version": "0.3.2-prueba",
+      "manifiesto": "../manifiestos/estandar-0.3.2-prueba.json",
+      "sha256": "af72e71982367bc26a89052dffac472f678952f76ec1388cac568408f24d7f70",
+      "tamano_total": 683696125
     },
     "lite": {
-      "version": "0.3.1-prueba",
-      "manifiesto": "../manifiestos/lite-0.3.1-prueba.json",
-      "sha256": "ea28eeffd5826457b2f9599052457e3ff5aaf1a5421d65ee791e1c165b92faf2",
-      "tamano_total": 610966797
+      "version": "0.3.2-prueba",
+      "manifiesto": "../manifiestos/lite-0.3.2-prueba.json",
+      "sha256": "4c5a6b6a913c53aa19d6a4214ec24984f12d5086b2b4909cc337f8b4c3b3316b",
+      "tamano_total": 610966794
     }
   },
-  "notas": "Todo lo de la 0.3.0 y, en instalaciones nuevas, Inventory HUD muestra siempre espada, escudo y armadura.",
+  "notas": "Teclas nuevas en instalaciones nuevas: coma = grupos de voz, punto = mostrar compañeros en el mundo.",
   "plantilla": {
     "TLauncherAdditional.json": {
       "ruta": "../plantilla/TLauncherAdditional.json",
@@ -28,5 +28,5 @@
       "sha256": "cc24494129705625f84297928b729dfc5ecf9df6540f12fbd960a541c438d0d8"
     }
   },
-  "firma": "3d97fada2edd6dc368cb2066aa1b46c27fb8cfa54d5754f51d856b81034b60afa8bfde66d21461fc9128ba21ea1ee27264e85ebeb7ce1ae33f3e150392ec440d"
+  "firma": "7234a78ea733e070b8af8e8902a74f61c220d8a0a9c04128fb8877784dec9e6c38915d7b654145c9a8521ad66f6d8a19e3abee52f1e9a7d377b831fb57c5e60b"
 }
