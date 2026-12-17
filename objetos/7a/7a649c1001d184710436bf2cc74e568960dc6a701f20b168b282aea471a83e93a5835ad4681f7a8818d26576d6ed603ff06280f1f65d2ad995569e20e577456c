@@ -1,0 +1,75 @@
+// priority: 0
+// GanzoCraft 3 — El sello de Kan sobre el Nether
+//
+// Historia: hace 120 años Kan selló el Nether atando el sello a su Death Totem.
+// Mientras el sello siga cerrado, nada ni nadie puede viajar al Nether
+// (portales, piedras de viaje u otros mods de teletransporte).
+//
+// Cómo se rompe: un jugador entra en un portal del Nether con un Death Totem
+// (born_in_chaos_v1:death_totem) en la mano principal o en la otra mano.
+// El totem se consume y el sello se rompe PARA TODO EL SERVIDOR, con aviso en el chat.
+//
+// El estado se guarda en los datos del servidor (persistentData.ganzoSelloNetherRoto).
+// Comandos de administrador (nivel 2): /ganzo_sello estado | abrir | cerrar  (en server_scripts/sello_nether_comando.js)
+
+const GANZO_LLAVE_SELLO = 'born_in_chaos_v1:death_totem'
+const ganzoAvisoSello = {}
+
+// Avisos: se prueban varias formas porque en los scripts de arranque los objetos de Minecraft
+// llegan "en crudo" y no todos los métodos existen con su nombre (16/12: getStringUUID cerraba el juego).
+function ganzoAvisar(jugador, texto) {
+  try { jugador.displayClientMessage(texto, false); return } catch (e) { }
+  try { jugador.tell(texto) } catch (e) { console.error('sello_nether: no pude avisar al jugador: ' + e) }
+}
+function ganzoAvisarTodos(server, texto) {
+  try { server.getPlayerList().broadcastSystemMessage(texto, false); return } catch (e) { }
+  try { server.tell(texto) } catch (e) { console.error('sello_nether: no pude avisar a todos: ' + e) }
+}
+
+// Rhino (el motor de KubeJS) falla con "redeclaration of var" si se usa const/let
+// en este evento (16/12). Por eso todas las variables se declaran una sola vez, arriba de la función.
+function ganzoSelloNether(event) {
+  var entidad = null
+  var server = null
+  var datos = null
+  var nombre = ''
+  var mano = null
+  var ahora = 0
+  if (String(event.getDimension().location()) !== 'minecraft:the_nether') return
+  entidad = event.getEntity()
+  server = entidad.getServer()
+  if (!server) return
+  datos = server.persistentData
+  if (datos.getBoolean('ganzoSelloNetherRoto')) return
+  if (entidad.isPlayer()) {
+    nombre = String(entidad.getName().getString())
+    if (String(entidad.getMainHandItem().getId()) === GANZO_LLAVE_SELLO) mano = entidad.getMainHandItem()
+    else if (String(entidad.getOffhandItem().getId()) === GANZO_LLAVE_SELLO) mano = entidad.getOffhandItem()
+    if (mano) {
+      mano.shrink(1)
+      datos.putBoolean('ganzoSelloNetherRoto', true)
+      datos.putString('ganzoSelloNetherRotoPor', nombre)
+      ganzoAvisarTodos(server, Text.gold('El sello de Kan se ha roto. ').append(Text.yellow(nombre +
+        ' ofreció un Death Totem y el Nether vuelve a estar abierto para todos.')))
+      return
+    }
+    // Aviso como mucho una vez cada 5 segundos por jugador
+    ahora = Date.now()
+    if (!ganzoAvisoSello[nombre] || ahora - ganzoAvisoSello[nombre] > 5000) {
+      ganzoAvisoSello[nombre] = ahora
+      ganzoAvisar(entidad, Text.red('Un sello antiguo bloquea el paso. ').append(Text.gray(
+        'Dicen que Kan lo ató a su Death Totem... quizá ofrecer uno en el portal lo rompa.')))
+    }
+  }
+  event.setCanceled(true)
+}
+
+ForgeEvents.onEvent('net.minecraftforge.event.entity.EntityTravelToDimensionEvent', event => {
+  // Pase lo que pase, un error aquí NUNCA debe cerrar el juego: si algo falla, el sello sigue cerrado.
+  try {
+    ganzoSelloNether(event)
+  } catch (e) {
+    console.error('sello_nether: error, el paso queda bloqueado: ' + e)
+    try { event.setCanceled(true) } catch (e2) { }
+  }
+})

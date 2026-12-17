@@ -1,0 +1,10 @@
+// priority: 0
+// GanzoCraft 3 — Molde del Ganzo: plantilla de herrería para mejorar armaduras que no tienen plantilla propia
+// (ver server_scripts/progresion_armaduras.js). El id sigue siendo kubejs:molde_evolucion.
+// Textura: la del molde de ignitio de Cataclysm (elegida por el administrador).
+StartupEvents.registry('item', event => {
+  event.create('molde_evolucion')
+    .displayName('Molde del Ganzo')
+    .texture('cataclysm:item/ignitium_upgrade_smithing_template')
+    .tooltip('Mesa de herrería: mejora una pieza de armadura al siguiente nivel')
+})

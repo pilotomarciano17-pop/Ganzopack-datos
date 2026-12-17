@@ -1,0 +1,18 @@
+{
+  PresetMetadata:{author:"GanzoCraft 3",category:"GanzoCraft 3",created:1797472782064L,description:"GanzoCraft 3 — Kenia, la última dregora. Versión del Santuario (aparece tras aceptar ayudarla).",entityTypeId:"easy_npc:humanoid",modified:1797472782064L,name:"Kenia",variantType:"ALEX",version:"1.0.0"},
+  data:{
+    ActionData:{ActionEventSet:{ON_INTERACTION:[{Type:"OPEN_DEFAULT_DIALOG"}]}},
+    CustomName:'{"color": "#C0392B", "text": "Kenia"}',
+    CustomNameVisible:1b,
+    DialogData:{DialogDataSet:[{Buttons:[{Actions:[{Type:"CLOSE_DIALOG"}],Label:"santuario_b0",Name:"Seguiré buscando."}],Label:"santuario",Name:"Kenia",Priority:0,Texts:[{Text:"Aquí al menos nadie me mira raro.\\n\\nSigo pensando en la llave. Si el totem de Kan es el sello, lo que queda de él tiene que guardarlo. ¿Has oído hablar de unas catacumbas?"}]}],Type:"STANDARD"},
+    EasyNPCVersion:3,
+    EntityAttribute:{CanCloseDoor:1b,CanFloat:1b,CanOpenDoor:1b,CanPassDoor:1b,IsInvulnerable:1b},
+    Invulnerable:1b,
+    ObjectiveData:{ObjectiveDataSet:[{Type:"LOOK_AT_RESET"},{Type:"LOOK_AT_PLAYER"},{SpeedModifier:0.5d,Type:"RANDOM_STROLL_AROUND_HOME"}]},
+    PersistenceRequired:1b,
+    PresetUUID:[I;1080226251,-1794290614,-1682830580,-210768626],
+    SkinData:{Type:"DEFAULT"},
+    VariantType:"ALEX",
+    id:"easy_npc:humanoid"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  PresetMetadata:{author:"GanzoCraft 3",category:"GanzoCraft 3",created:1797472782064L,description:"GanzoCraft 3 — Guardiana de una estatua de Aelyra.",entityTypeId:"easy_npc:humanoid",modified:1797472782064L,name:"Guardiana de Aelyra",variantType:"ALEX",version:"1.0.0"},
+  data:{
+    ActionData:{ActionEventSet:{ON_INTERACTION:[{Type:"OPEN_DEFAULT_DIALOG"}]}},
+    CustomName:'{"color": "#9FD8E8", "text": "Guardiana de Aelyra"}',
+    CustomNameVisible:1b,
+    DialogData:{DialogDataSet:[{Buttons:[{Actions:[{Cmd:"bendicion",Type:"OPEN_NAMED_DIALOG"}],Label:"saludo_b0",Name:"¿Cómo pido una bendición?"},{Actions:[{Cmd:"piedras",Type:"OPEN_NAMED_DIALOG"}],Label:"saludo_b1",Name:"¿Qué son las piedras de viaje?"},{Actions:[{Type:"CLOSE_DIALOG"}],Label:"saludo_b2",Name:"Adiós"}],Label:"saludo",Name:"Guardiana",Priority:0,Texts:[{Text:"Muchos creen que el Paraglider es solo una herramienta para volar. Se equivocan. Es un símbolo de libertad: Aelyra no te da alas para que dejes de caminar, sino para enseñarte que hay otros caminos.\\n\\nLas pequeñas esferas que encuentras en tus viajes son ofrendas de los antiguos desafíos. Llévalas ante una estatua y recibirás una bendición."}]},{Buttons:[{Actions:[{Cmd:"saludo",Type:"OPEN_NAMED_DIALOG"}],Label:"bendicion_b0",Name:"Volver"}],Label:"bendicion",Name:"Bendición",Priority:-1,Texts:[{Text:"Ten los orbes en la mano y habla con la estatua. Aelyra te pedirá un precio, y cada bendición costará más que la anterior.\\n\\nElige bien: un corazón más fuerte o más resistencia. Recuerda que más resistencia no te hace invencible. El camino sigue siendo peligroso."}]},{Buttons:[{Actions:[{Cmd:"saludo",Type:"OPEN_NAMED_DIALOG"}],Label:"piedras_b0",Name:"Volver"}],Label:"piedras",Name:"Piedras de viaje",Priority:-1,Texts:[{Text:"Son los caminos de Aelyra. Quien las despierta puede volver a ellas desde cualquier lugar.\\n\\nSi encuentras una, tócala. Nunca sabes cuándo necesitarás regresar."}]}],Type:"STANDARD"},
+    EasyNPCVersion:3,
+    EntityAttribute:{CanCloseDoor:1b,CanFloat:1b,CanOpenDoor:1b,CanPassDoor:1b,IsInvulnerable:1b},
+    Invulnerable:1b,
+    ObjectiveData:{ObjectiveDataSet:[{Type:"LOOK_AT_RESET"},{Type:"LOOK_AT_PLAYER"}]},
+    PersistenceRequired:1b,
+    PresetUUID:[I;-1134711756,298732736,-2145608756,488042523],
+    SkinData:{Type:"DEFAULT"},
+    VariantType:"ALEX",
+    id:"easy_npc:humanoid",
+    ModelData:{Pose:"CUSTOM",Rotation:{LeftArm:[-2.6f,0.0f,-0.4f,0.0f],RightArm:[-2.6f,0.0f,0.4f,0.0f]}}
+  }
+}

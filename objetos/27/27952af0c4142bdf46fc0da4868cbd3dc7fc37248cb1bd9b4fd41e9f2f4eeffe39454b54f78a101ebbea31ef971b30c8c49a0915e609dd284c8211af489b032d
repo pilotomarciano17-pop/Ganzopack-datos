@@ -1,0 +1,18 @@
+{
+  PresetMetadata:{author:"GanzoCraft 3",category:"GanzoCraft 3",created:1797472782064L,description:"GanzoCraft 3 — Kenia, la última dregora. Versión junto al portal sellado. Ponle su skin propia.",entityTypeId:"easy_npc:humanoid",modified:1797472782064L,name:"Kenia",variantType:"ALEX",version:"1.0.0"},
+  data:{
+    ActionData:{ActionEventSet:{ON_INTERACTION:[{Type:"OPEN_DEFAULT_DIALOG"}]}},
+    CustomName:'{"color": "#C0392B", "text": "Kenia"}',
+    CustomNameVisible:1b,
+    DialogData:{DialogDataSet:[{Buttons:[{Actions:[{Cmd:"kan",Type:"OPEN_NAMED_DIALOG"}],Label:"primera_b0",Name:"¿Quién selló el Nether?"},{Actions:[{Cmd:"set:ganzo_kenia:1",Type:"SCOREBOARD"},{Cmd:"aliada",Type:"OPEN_NAMED_DIALOG"}],Label:"primera_b1",Name:"Te ayudaré."},{Actions:[{Type:"CLOSE_DIALOG"}],Label:"primera_b2",Name:"Ahora no."}],Label:"primera",Name:"Kenia",Priority:0,Texts:[{Text:"¿Tú... no huyes al verme? Qué raro.\\n\\nLlevo ciento veinte años atrapada en este mundo. Era muy pequeña cuando el sello se cerró y me dejó fuera, lejos de mi familia y de mi hogar.\\n\\nDesde entonces busco la llave para volver. Nadie quiere ayudarme. Creo que es por mi aspecto... o porque los que guardan el camino son demasiado fuertes. ¿Me ayudarías?"}]},{Buttons:[{Actions:[{Cmd:"primera",Type:"OPEN_NAMED_DIALOG"}],Label:"kan_b0",Name:"Volver"}],Label:"kan",Name:"Kan",Priority:-1,Texts:[{Text:"Un sacerdote llamado Kan. Aquí lo recordaban como un héroe. Dicen que lo hizo para proteger este mundo de Azazel...\\n\\nAtó el sello a su propio Death Totem, para que nadie pudiera romperlo. Pero después buscó en la sangre cosas que nadie debía buscar."}]},{Buttons:[{Actions:[{Type:"CLOSE_DIALOG"}],Label:"aliada_b0",Name:"Nos vemos allí."}],Conditions:[{Name:"ganzo_kenia",Operation:"GREATER_THAN_OR_EQUALS",Type:"SCOREBOARD",Value:1}],Label:"aliada",Name:"Aliada",Priority:10,Texts:[{Text:"¿De verdad? ...Gracias.\\n\\nSi el sello está atado al totem de Kan, la llave tiene que estar donde terminó él. Búscame en el Santuario: allí estaré a salvo mientras buscamos."}]}],Type:"STANDARD"},
+    EasyNPCVersion:3,
+    EntityAttribute:{CanCloseDoor:1b,CanFloat:1b,CanOpenDoor:1b,CanPassDoor:1b,IsInvulnerable:1b},
+    Invulnerable:1b,
+    ObjectiveData:{ObjectiveDataSet:[{Type:"LOOK_AT_RESET"},{Type:"LOOK_AT_PLAYER"}]},
+    PersistenceRequired:1b,
+    PresetUUID:[I;-1588525129,-243907108,-1568449646,1523215642],
+    SkinData:{Type:"DEFAULT"},
+    VariantType:"ALEX",
+    id:"easy_npc:humanoid"
+  }
+}

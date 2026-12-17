@@ -1,0 +1,33 @@
+// priority: 0
+// GanzoCraft 3 — Comando de administrador para el sello del Nether (ver startup_scripts/sello_nether.js)
+//   /ganzo_sello estado   -> dice si el sello está roto y quién lo rompió
+//   /ganzo_sello abrir    -> rompe el sello sin gastar totem (pruebas)
+//   /ganzo_sello cerrar   -> vuelve a sellar el Nether (pruebas)
+
+ServerEvents.commandRegistry(event => {
+  const { commands: Commands } = event
+  const estado = ctx => {
+    const d = ctx.source.server.persistentData
+    const roto = d.getBoolean('ganzoSelloNetherRoto')
+    ctx.source.sendSystemMessage(Text.of(roto
+      ? 'Sello del Nether: ROTO (por ' + (d.getString('ganzoSelloNetherRotoPor') || 'un administrador') + ')'
+      : 'Sello del Nether: CERRADO'))
+    return 1
+  }
+  event.register(Commands.literal('ganzo_sello')
+    .requires(src => src.hasPermission(2))
+    .executes(estado)
+    .then(Commands.literal('estado').executes(estado))
+    .then(Commands.literal('abrir').executes(ctx => {
+      const d = ctx.source.server.persistentData
+      d.putBoolean('ganzoSelloNetherRoto', true)
+      d.putString('ganzoSelloNetherRotoPor', 'un administrador')
+      return estado(ctx)
+    }))
+    .then(Commands.literal('cerrar').executes(ctx => {
+      const d = ctx.source.server.persistentData
+      d.putBoolean('ganzoSelloNetherRoto', false)
+      d.remove('ganzoSelloNetherRotoPor')
+      return estado(ctx)
+    })))
+})

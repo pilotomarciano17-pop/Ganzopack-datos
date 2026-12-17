@@ -1,0 +1,8 @@
+#This file stores configuration options for Iris, such as the currently active shaderpack
+#Wed Dec 16 23:34:38 AST 2026
+colorSpace=SRGB
+disableUpdateMessage=false
+enableDebugOptions=false
+maxShadowRenderDistance=32
+shaderPack=ComplementaryReimagined_r5.7.1 + EuphoriaPatches_1.8.6
+enableShaders=false

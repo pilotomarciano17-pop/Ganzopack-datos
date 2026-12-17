@@ -1,23 +1,23 @@
 {
   "formato": 1,
   "canal": "pruebas",
-  "publicado": "2026-12-14 19:55",
+  "publicado": "2026-12-17 00:03",
   "app_minima": "0.2.1",
   "perfiles": {
     "estandar": {
-      "version": "0.2.2-prueba",
-      "manifiesto": "../manifiestos/estandar-0.2.2-prueba.json",
-      "sha256": "a00223641b4cfae5f95a80ef9de07bb9be845fd80fbce24445e1683f72a053dd",
-      "tamano_total": 673194301
+      "version": "0.3.0-prueba",
+      "manifiesto": "../manifiestos/estandar-0.3.0-prueba.json",
+      "sha256": "c12f4d665bd03a7b32401e4e19aedfed410c9cb2d09088233c85b8928c6ca91f",
+      "tamano_total": 683681023
     },
     "lite": {
-      "version": "0.2.2-prueba",
-      "manifiesto": "../manifiestos/lite-0.2.2-prueba.json",
-      "sha256": "40b75328fe4a13d9395ffd270f00aba2dc414c0647c8d83a28ccf8b5a148097f",
-      "tamano_total": 600464972
+      "version": "0.3.0-prueba",
+      "manifiesto": "../manifiestos/lite-0.3.0-prueba.json",
+      "sha256": "82e6e64af43925be44e83edf31bbadf4f0528621ae50231084fa2f0403c09198",
+      "tamano_total": 610951693
     }
   },
-  "notas": "Cámara: sin vista frontal (Better Third Person).",
+  "notas": "Molde del Ganzo y progresión de armaduras, sello del Nether (Death Totem), Tobin el intendente, entrada de MCA con la historia, y mods nuevos: Diet, Domestication Innovation, TrashSlot, Fantasy's Furniture, Blur e Inventory Profiles Next.",
   "plantilla": {
     "TLauncherAdditional.json": {
       "ruta": "../plantilla/TLauncherAdditional.json",
@@ -28,5 +28,5 @@
       "sha256": "cc24494129705625f84297928b729dfc5ecf9df6540f12fbd960a541c438d0d8"
     }
   },
-  "firma": "71d74ed7ae5f257347ddb62d140a36feeac9dd48a6d36478ca4b827668546a3592d1640944983fbaeee999c763eef942e47edf26d535db6ad59edcb4d24e2e00"
+  "firma": "49d965ab935e8579ad7da6f74a8cc0602805cfbc5a52ea760adc9f981c39e2ac65f90587d9ca4930528dd9334214cf07d5b573eccf949913b8155ce257041006"
 }
