@@ -1,23 +1,23 @@
 {
   "formato": 1,
   "canal": "pruebas",
-  "publicado": "2026-12-17 00:03",
+  "publicado": "2026-12-17 01:34",
   "app_minima": "0.2.1",
   "perfiles": {
     "estandar": {
-      "version": "0.3.0-prueba",
-      "manifiesto": "../manifiestos/estandar-0.3.0-prueba.json",
-      "sha256": "c12f4d665bd03a7b32401e4e19aedfed410c9cb2d09088233c85b8928c6ca91f",
-      "tamano_total": 683681023
+      "version": "0.3.1-prueba",
+      "manifiesto": "../manifiestos/estandar-0.3.1-prueba.json",
+      "sha256": "91dc58e9103528f18f7915301a8af34f9a82c44d0b9375094de27c38cb1bcd02",
+      "tamano_total": 683696126
     },
     "lite": {
-      "version": "0.3.0-prueba",
-      "manifiesto": "../manifiestos/lite-0.3.0-prueba.json",
-      "sha256": "82e6e64af43925be44e83edf31bbadf4f0528621ae50231084fa2f0403c09198",
-      "tamano_total": 610951693
+      "version": "0.3.1-prueba",
+      "manifiesto": "../manifiestos/lite-0.3.1-prueba.json",
+      "sha256": "ea28eeffd5826457b2f9599052457e3ff5aaf1a5421d65ee791e1c165b92faf2",
+      "tamano_total": 610966797
     }
   },
-  "notas": "Molde del Ganzo y progresión de armaduras, sello del Nether (Death Totem), Tobin el intendente, entrada de MCA con la historia, y mods nuevos: Diet, Domestication Innovation, TrashSlot, Fantasy's Furniture, Blur e Inventory Profiles Next.",
+  "notas": "Todo lo de la 0.3.0 y, en instalaciones nuevas, Inventory HUD muestra siempre espada, escudo y armadura.",
   "plantilla": {
     "TLauncherAdditional.json": {
       "ruta": "../plantilla/TLauncherAdditional.json",
@@ -28,5 +28,5 @@
       "sha256": "cc24494129705625f84297928b729dfc5ecf9df6540f12fbd960a541c438d0d8"
     }
   },
-  "firma": "49d965ab935e8579ad7da6f74a8cc0602805cfbc5a52ea760adc9f981c39e2ac65f90587d9ca4930528dd9334214cf07d5b573eccf949913b8155ce257041006"
+  "firma": "3d97fada2edd6dc368cb2066aa1b46c27fb8cfa54d5754f51d856b81034b60afa8bfde66d21461fc9128ba21ea1ee27264e85ebeb7ce1ae33f3e150392ec440d"
 }
