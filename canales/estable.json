@@ -1,23 +1,23 @@
 {
   "formato": 1,
   "canal": "estable",
-  "publicado": "2026-12-14 19:55",
+  "publicado": "2026-12-17 02:17",
   "app_minima": "0.2.1",
   "perfiles": {
     "estandar": {
-      "version": "0.2.1-prueba",
-      "manifiesto": "../manifiestos/estandar-0.2.1-prueba.json",
-      "sha256": "b0dec438c01a4260ecd3500dc87e7c1e1c903a31d3f771788107115399a8a884",
-      "tamano_total": 673193035
+      "version": "0.3.1-prueba",
+      "manifiesto": "../manifiestos/estandar-0.3.1-prueba.json",
+      "sha256": "91dc58e9103528f18f7915301a8af34f9a82c44d0b9375094de27c38cb1bcd02",
+      "tamano_total": 683696126
     },
     "lite": {
-      "version": "0.2.1-prueba",
-      "manifiesto": "../manifiestos/lite-0.2.1-prueba.json",
-      "sha256": "824c83df7a7c452d543a2f94073e72235ced0d2092bbc7c2d91b5680f92292c0",
-      "tamano_total": 600463706
+      "version": "0.3.1-prueba",
+      "manifiesto": "../manifiestos/lite-0.3.1-prueba.json",
+      "sha256": "ea28eeffd5826457b2f9599052457e3ff5aaf1a5421d65ee791e1c165b92faf2",
+      "tamano_total": 610966797
     }
   },
-  "notas": "Controles, paquetes de texturas, shader Photon, lista de servidores, World Map en Lite y Gnumus Settlement. Requiere GanzoPack 0.2.0.",
+  "notas": "Molde del Ganzo y progresión de armaduras, sello del Nether (se rompe con un Death Totem), Tobin el intendente, nueva entrada con la historia, Inventory HUD con armas, y mods nuevos: Diet, Domestication Innovation, TrashSlot, Fantasy's Furniture, Blur e Inventory Profiles Next.",
   "plantilla": {
     "TLauncherAdditional.json": {
       "ruta": "../plantilla/TLauncherAdditional.json",
@@ -28,5 +28,5 @@
       "sha256": "cc24494129705625f84297928b729dfc5ecf9df6540f12fbd960a541c438d0d8"
     }
   },
-  "firma": "c72e37f73188d53bba639f60e7e49426393974d55bfc7c48134d13afeb1c882e94856a78def77b08e3d4aabdddbe24a289c5ef02d069e72d3cd8800f2493ef0d"
+  "firma": "4992d2a158e75c9bddeb029d047c1b7ce35d7bd6c6f86b235ed350089085ee0a5b0f6a54ee1f7a70e2548f502b4b04f2cabcecb4f209930d783957e5c62f390e"
 }
