@@ -1,0 +1,10 @@
+{
+  "formato": 1,
+  "canal": "estable",
+  "version": "0.3.0",
+  "archivo": "../app/estable/GanzoPack-0.3.0.exe",
+  "sha256": "a532c59faf270de2bac56a1fc0fcba1fcf7550ef1dfe2f654fdfc5a1615b9199",
+  "tamano": 6826496,
+  "notas": "GanzoPack se actualiza solo al abrirlo.",
+  "firma": "fd46d7778604b516c52e9fd732f10ed59987a156dd131c24e613c9aed0ca276f6c606ea8cb7bc7650186cfcd912468bf6920835f783819af76f6e805b39d150b"
+}
