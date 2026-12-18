@@ -1,23 +1,23 @@
 {
   "formato": 1,
   "canal": "pruebas",
-  "publicado": "2026-12-17 03:00",
+  "publicado": "2026-12-18 17:36",
   "app_minima": "0.2.1",
   "perfiles": {
     "estandar": {
-      "version": "0.3.2-prueba",
-      "manifiesto": "../manifiestos/estandar-0.3.2-prueba.json",
-      "sha256": "af72e71982367bc26a89052dffac472f678952f76ec1388cac568408f24d7f70",
-      "tamano_total": 683696125
+      "version": "0.3.3-prueba",
+      "manifiesto": "../manifiestos/estandar-0.3.3-prueba.json",
+      "sha256": "902d17c7443dd4885fde174fd4b4662f6fbe7c225644b72f371bbdfc1e88f779",
+      "tamano_total": 810011043
     },
     "lite": {
-      "version": "0.3.2-prueba",
-      "manifiesto": "../manifiestos/lite-0.3.2-prueba.json",
-      "sha256": "4c5a6b6a913c53aa19d6a4214ec24984f12d5086b2b4909cc337f8b4c3b3316b",
-      "tamano_total": 610966794
+      "version": "0.3.3-prueba",
+      "manifiesto": "../manifiestos/lite-0.3.3-prueba.json",
+      "sha256": "504c38b1fef79bb2a05570c15744ac735f400740614515724909771af9f68e55",
+      "tamano_total": 737281330
     }
   },
-  "notas": "Teclas nuevas en instalaciones nuevas: coma = grupos de voz, punto = mostrar compañeros en el mundo.",
+  "notas": "Ahora vienen los 45 paquetes de texturas de Vanilla Plus en las dos versiones (antes eran 8).\nEstándar: activos los mismos que usa el administrador.\nLite: todos disponibles pero apagados; actívalos en Opciones > Paquetes de recursos si tu PC aguanta.",
   "plantilla": {
     "TLauncherAdditional.json": {
       "ruta": "../plantilla/TLauncherAdditional.json",
@@ -28,5 +28,5 @@
       "sha256": "cc24494129705625f84297928b729dfc5ecf9df6540f12fbd960a541c438d0d8"
     }
   },
-  "firma": "7234a78ea733e070b8af8e8902a74f61c220d8a0a9c04128fb8877784dec9e6c38915d7b654145c9a8521ad66f6d8a19e3abee52f1e9a7d377b831fb57c5e60b"
+  "firma": "3dca348a3f2038220613092cb2220584905b736d36619a9b5219f4704eaa2e6b0d36c13ffe4e69875d40ff593462735289b119d650481df2dda18c672f93730a"
 }
