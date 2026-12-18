@@ -1,10 +1,10 @@
 {
   "formato": 1,
   "canal": "pruebas",
-  "version": "0.3.0",
-  "archivo": "../app/pruebas/GanzoPack-0.3.0.exe",
-  "sha256": "bff7f27b8cd72a58b3cc6e1688e3194f4289fb6f794a978d71b2c645fe292fdb",
-  "tamano": 6826496,
-  "notas": "GanzoPack se actualiza solo al abrirlo.",
-  "firma": "ff55158d31fefb493019e4bf06054a9d60cfc7d132efb89ed7d5b1ca4ccc2de3bf07d21a91f93bf4f1a4e67c4cac58ec7bdf6c69da05d5fed964ac7bfaa9630c"
+  "version": "0.3.1",
+  "archivo": "../app/pruebas/GanzoPack-0.3.1.exe",
+  "sha256": "edc8fb0b38647aa31ff540c41c9c10d896a773e85fb70008f12b501c2536d93f",
+  "tamano": 6935040,
+  "notas": "Nuevo logo del ganso.\nAviso amarillo al encender el PC cuando hay una actualización (se puede apagar en Ajustes).\nAl abrir GanzoPack se explican las novedades de cada versión.\nCompatible con TLauncher y con el launcher oficial.",
+  "firma": "ca96b9e5ae927982caa074e94bc16b465fae6d705698ac84fa1ad36c10f800e0ad85a7ac2e22fc65acf9fe5e6392aaf085971a5c89145d72dcac6b88cd1da70f"
 }
