@@ -1,0 +1,10 @@
+{
+  "formato": 1,
+  "canal": "pruebas",
+  "version": "0.3.0",
+  "archivo": "../app/pruebas/GanzoPack-0.3.0.exe",
+  "sha256": "bff7f27b8cd72a58b3cc6e1688e3194f4289fb6f794a978d71b2c645fe292fdb",
+  "tamano": 6826496,
+  "notas": "GanzoPack se actualiza solo al abrirlo.",
+  "firma": "ff55158d31fefb493019e4bf06054a9d60cfc7d132efb89ed7d5b1ca4ccc2de3bf07d21a91f93bf4f1a4e67c4cac58ec7bdf6c69da05d5fed964ac7bfaa9630c"
+}
