@@ -1,20 +1,20 @@
 {
   "formato": 1,
   "canal": "pruebas",
-  "publicado": "2026-12-18 17:36",
+  "publicado": "2026-12-18 17:53",
   "app_minima": "0.2.1",
   "perfiles": {
     "estandar": {
-      "version": "0.3.3-prueba",
-      "manifiesto": "../manifiestos/estandar-0.3.3-prueba.json",
-      "sha256": "902d17c7443dd4885fde174fd4b4662f6fbe7c225644b72f371bbdfc1e88f779",
-      "tamano_total": 810011043
+      "version": "0.3.4-prueba",
+      "manifiesto": "../manifiestos/estandar-0.3.4-prueba.json",
+      "sha256": "5a09995e4f363ec4b473c219a569276675e8b3efaf276049c4a05746b0ce09c8",
+      "tamano_total": 810012052
     },
     "lite": {
-      "version": "0.3.3-prueba",
-      "manifiesto": "../manifiestos/lite-0.3.3-prueba.json",
-      "sha256": "504c38b1fef79bb2a05570c15744ac735f400740614515724909771af9f68e55",
-      "tamano_total": 737281330
+      "version": "0.3.4-prueba",
+      "manifiesto": "../manifiestos/lite-0.3.4-prueba.json",
+      "sha256": "322bb09f7ea3507e16e43da7e8570f7823c66dbcb0ac6f55f6551c87ab3a077b",
+      "tamano_total": 737281587
     }
   },
   "notas": "Ahora vienen los 45 paquetes de texturas de Vanilla Plus en las dos versiones (antes eran 8).\nEstándar: activos los mismos que usa el administrador.\nLite: todos disponibles pero apagados; actívalos en Opciones > Paquetes de recursos si tu PC aguanta.",
@@ -28,5 +28,5 @@
       "sha256": "cc24494129705625f84297928b729dfc5ecf9df6540f12fbd960a541c438d0d8"
     }
   },
-  "firma": "3dca348a3f2038220613092cb2220584905b736d36619a9b5219f4704eaa2e6b0d36c13ffe4e69875d40ff593462735289b119d650481df2dda18c672f93730a"
+  "firma": "ba1de903f6c5ed4722e668f7efc5caff9b26e6b93c4cd040aabde0a79c3cf7c17a63a01d4bc5df2fb65d6495b9380087ce917b0826074fed3aa59f152c7b480f"
 }
