@@ -1,23 +1,23 @@
 {
   "formato": 1,
   "canal": "pruebas",
-  "publicado": "2026-12-18 17:53",
+  "publicado": "2026-12-18 18:03",
   "app_minima": "0.2.1",
   "perfiles": {
     "estandar": {
-      "version": "0.3.4-prueba",
-      "manifiesto": "../manifiestos/estandar-0.3.4-prueba.json",
-      "sha256": "5a09995e4f363ec4b473c219a569276675e8b3efaf276049c4a05746b0ce09c8",
-      "tamano_total": 810012052
+      "version": "0.3.5-prueba",
+      "manifiesto": "../manifiestos/estandar-0.3.5-prueba.json",
+      "sha256": "cf24a78592a34e07bebc2e538e6db835613029c429e5f6785d751abacf87d065",
+      "tamano_total": 810165929
     },
     "lite": {
-      "version": "0.3.4-prueba",
-      "manifiesto": "../manifiestos/lite-0.3.4-prueba.json",
-      "sha256": "322bb09f7ea3507e16e43da7e8570f7823c66dbcb0ac6f55f6551c87ab3a077b",
-      "tamano_total": 737281587
+      "version": "0.3.5-prueba",
+      "manifiesto": "../manifiestos/lite-0.3.5-prueba.json",
+      "sha256": "e55b6f16e59c6c4341085c74b4d1b2bfcbf6796ae60643bd2d3fbcc1479bb3d4",
+      "tamano_total": 737435464
     }
   },
-  "notas": "Ahora vienen los 45 paquetes de texturas de Vanilla Plus en las dos versiones (antes eran 8).\nEstándar: activos los mismos que usa el administrador.\nLite: todos disponibles pero apagados; actívalos en Opciones > Paquetes de recursos si tu PC aguanta.",
+  "notas": "Nuevo mod: CustomSkinLoader. Ahora se ven las skins de todos los jugadores, tanto premium como de TLauncher.\nVienen los 45 paquetes de texturas de Vanilla Plus en las dos versiones (antes eran 8).\nEstándar: activos los mismos que usa el administrador. Lite: todos disponibles pero apagados.",
   "plantilla": {
     "TLauncherAdditional.json": {
       "ruta": "../plantilla/TLauncherAdditional.json",
@@ -28,5 +28,5 @@
       "sha256": "cc24494129705625f84297928b729dfc5ecf9df6540f12fbd960a541c438d0d8"
     }
   },
-  "firma": "ba1de903f6c5ed4722e668f7efc5caff9b26e6b93c4cd040aabde0a79c3cf7c17a63a01d4bc5df2fb65d6495b9380087ce917b0826074fed3aa59f152c7b480f"
+  "firma": "d00c292dce91ddeef6a9ad07cee2bfe75717ef8317c3878afd3d0d52eed0ae99347face7821bbf1f93b6b8626b7cb0d6bce5a718976b4375a9dd5d23a0391206"
 }
