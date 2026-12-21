@@ -1,23 +1,23 @@
 {
   "formato": 1,
   "canal": "pruebas",
-  "publicado": "2026-12-18 18:03",
+  "publicado": "2026-12-21 16:44",
   "app_minima": "0.2.1",
   "perfiles": {
     "estandar": {
-      "version": "0.3.5-prueba",
-      "manifiesto": "../manifiestos/estandar-0.3.5-prueba.json",
-      "sha256": "cf24a78592a34e07bebc2e538e6db835613029c429e5f6785d751abacf87d065",
-      "tamano_total": 810165929
+      "version": "0.3.6-prueba",
+      "manifiesto": "../manifiestos/estandar-0.3.6-prueba.json",
+      "sha256": "a79f85768ef9d7b4d2d55fb6cb41ab4e32fc40b704b7b1337fb8aa25c5426140",
+      "tamano_total": 810237027
     },
     "lite": {
-      "version": "0.3.5-prueba",
-      "manifiesto": "../manifiestos/lite-0.3.5-prueba.json",
-      "sha256": "e55b6f16e59c6c4341085c74b4d1b2bfcbf6796ae60643bd2d3fbcc1479bb3d4",
-      "tamano_total": 737435464
+      "version": "0.3.6-prueba",
+      "manifiesto": "../manifiestos/lite-0.3.6-prueba.json",
+      "sha256": "ef4aa029d82cc612bc33d2daccb36ee197bd9cdac394952512cb1fe3d31affab",
+      "tamano_total": 737506562
     }
   },
-  "notas": "Nuevo mod: CustomSkinLoader. Ahora se ven las skins de todos los jugadores, tanto premium como de TLauncher.\nVienen los 45 paquetes de texturas de Vanilla Plus en las dos versiones (antes eran 8).\nEstándar: activos los mismos que usa el administrador. Lite: todos disponibles pero apagados.",
+  "notas": "CustomSkinLoader actualizado a la 15.2: se ven las skins de todos los jugadores, premium y TLauncher.\nVienen los 45 paquetes de texturas de Vanilla Plus en las dos versiones (antes eran 8).\nEstándar: activos los mismos que usa el administrador. Lite: todos disponibles pero apagados.",
   "plantilla": {
     "TLauncherAdditional.json": {
       "ruta": "../plantilla/TLauncherAdditional.json",
@@ -28,5 +28,5 @@
       "sha256": "cc24494129705625f84297928b729dfc5ecf9df6540f12fbd960a541c438d0d8"
     }
   },
-  "firma": "d00c292dce91ddeef6a9ad07cee2bfe75717ef8317c3878afd3d0d52eed0ae99347face7821bbf1f93b6b8626b7cb0d6bce5a718976b4375a9dd5d23a0391206"
+  "firma": "9c55bdb3e5773ec6df7728cbd1d7c6506ee8c6a72f2d961ba43845f907b34e4b80cd7d0c50a0e8517910050ab0e622b5034e601cfcbb91ef0ee7a441ba6cb90f"
 }
