@@ -1,23 +1,23 @@
 {
   "formato": 1,
   "canal": "pruebas",
-  "publicado": "2026-12-21 16:44",
+  "publicado": "2026-12-21 18:23",
   "app_minima": "0.2.1",
   "perfiles": {
     "estandar": {
-      "version": "0.3.6-prueba",
-      "manifiesto": "../manifiestos/estandar-0.3.6-prueba.json",
-      "sha256": "a79f85768ef9d7b4d2d55fb6cb41ab4e32fc40b704b7b1337fb8aa25c5426140",
-      "tamano_total": 810237027
+      "version": "0.3.7-prueba",
+      "manifiesto": "../manifiestos/estandar-0.3.7-prueba.json",
+      "sha256": "e31b8b87972853d0b5f11c1035de43e38ef7716eb55b1353648409292e23370e",
+      "tamano_total": 810237028
     },
     "lite": {
-      "version": "0.3.6-prueba",
-      "manifiesto": "../manifiestos/lite-0.3.6-prueba.json",
-      "sha256": "ef4aa029d82cc612bc33d2daccb36ee197bd9cdac394952512cb1fe3d31affab",
-      "tamano_total": 737506562
+      "version": "0.3.7-prueba",
+      "manifiesto": "../manifiestos/lite-0.3.7-prueba.json",
+      "sha256": "5065db749fa098d153f597bdde96a6f675bad39f9bd55d3f7ca8fab3fef2be01",
+      "tamano_total": 737506563
     }
   },
-  "notas": "CustomSkinLoader actualizado a la 15.2: se ven las skins de todos los jugadores, premium y TLauncher.\nVienen los 45 paquetes de texturas de Vanilla Plus en las dos versiones (antes eran 8).\nEstándar: activos los mismos que usa el administrador. Lite: todos disponibles pero apagados.",
+  "notas": "Minecraft Comes Alive: si te haces pequeño o alto, la cámara en primera persona queda a la altura normal. El tamaño del personaje no cambia.\nIncluye lo de la 0.3.6: CustomSkinLoader 15.2 y los 45 paquetes de texturas.",
   "plantilla": {
     "TLauncherAdditional.json": {
       "ruta": "../plantilla/TLauncherAdditional.json",
@@ -28,5 +28,5 @@
       "sha256": "cc24494129705625f84297928b729dfc5ecf9df6540f12fbd960a541c438d0d8"
     }
   },
-  "firma": "9c55bdb3e5773ec6df7728cbd1d7c6506ee8c6a72f2d961ba43845f907b34e4b80cd7d0c50a0e8517910050ab0e622b5034e601cfcbb91ef0ee7a441ba6cb90f"
+  "firma": "387555f00deb0aa4f94bb04b23201b6864b169750a059e384bd476b36035d19ed3e461b87ad676ad89852507c43cb8d867eeb3204510aaeb3e1f8bb372305c01"
 }
