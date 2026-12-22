@@ -1,0 +1,94 @@
+// priority: 0
+// GanzoCraft 3 — Forja de las armas únicas de Simply Swords que no tenían receta (22/12/2026)
+//
+// Complementa create_reliquias.js (que ya hace Emberblade, Stormbringer, Frostfall, Soulkeeper y Mjolnir).
+// Mismas reglas: Ensamblador Mecánico de Create + Mecanismo de Precisión + materiales del tema del arma.
+//
+// A = pieza principal (jefe o criatura rara) · B y C = materiales del tema · N = netherita · P = mecanismo
+//
+// SIN receta a propósito, porque evolucionan de otra en la Runic Forge (o con el Warden):
+//   Righteous/Tainted Relic -> Sunfire/Harbinger (de Dormant Relic) · Magiscythe (de Decaying Relic)
+//   Waking/Awakened Lichblade (de Slumbering) · The Devourer (de Watcher) · Ionbound Stormscale (de Stormscale)
+
+ServerEvents.recipes(event => {
+  const FORMAS = {
+    espada:   ['   A ', '  BAB', ' BCB ', 'NPB  ', 'NN   '],
+    mandoble: ['  AB ', ' BACB', ' BCAB', '  PB ', ' NN  '],
+    lanza:    ['   BA', '  CAB', '  PC ', ' N   ', 'N    '],
+    daga:     ['  A', 'BCB', 'NP '],
+    guadana:  [' BAAB', 'B C  ', '  P  ', ' N   ', 'N    '],
+    guja:     [' BA  ', 'BCA  ', ' NPN ', '  ACB', '  AB '],
+    arco:     [' NB  ', 'N  C ', 'A P C', 'N  C ', ' NB  ']
+  }
+
+  function forja(arma, forma, a, b, c) {
+    event.custom({
+      type: 'create:mechanical_crafting',
+      acceptMirrored: false,
+      pattern: FORMAS[forma],
+      key: {
+        A: { item: a }, B: { item: b }, C: { item: c },
+        N: { item: 'minecraft:netherite_ingot' },
+        P: { item: 'create:precision_mechanism' }
+      },
+      result: { item: 'simplyswords:' + arma, count: 1 }
+    }).id('kubejs:forja/' + arma)
+  }
+
+  // ---- Fuego
+  forja('brimstone_claymore', 'mandoble', 'cataclysm:ignitium_ingot', 'minecraft:magma_block', 'irons_spellbooks:cinder_essence')
+  forja('hearthflame', 'mandoble', 'cataclysm:ignitium_ingot', 'minecraft:campfire', 'minecraft:blaze_rod')
+  forja('molten_edge', 'espada', 'legendary_monsters:molten_metal_ingot', 'minecraft:magma_block', 'minecraft:blaze_rod')
+  forja('emberlash', 'daga', 'born_in_chaos_v1:smoldering_infernal_ember', 'minecraft:chain', 'minecraft:blaze_rod')
+  forja('flamewind', 'guja', 'irons_spellbooks:fire_upgrade_orb', 'minecraft:blaze_rod', 'minecraft:phantom_membrane')
+
+  // ---- Hielo y mar
+  forja('icewhisper', 'mandoble', 'mowziesmobs:ice_crystal', 'minecraft:blue_ice', 'irons_spellbooks:ice_upgrade_orb')
+  forja('livyatan', 'espada', 'minecraft:heart_of_the_sea', 'minecraft:prismarine_shard', 'aquaculture:neptunium_ingot')
+  forja('chompolotl', 'espada', 'minecraft:heart_of_the_sea', 'minecraft:tropical_fish', 'minecraft:axolotl_bucket')
+
+  // ---- Tormenta y viento
+  forja('storms_edge', 'daga', 'cataclysm:essence_of_the_storm', 'minecraft:lightning_rod', 'minecraft:diamond_block')
+  forja('stormscale', 'guja', 'cataclysm:essence_of_the_storm', 'mowziesmobs:naga_fang', 'minecraft:lightning_rod')
+  forja('thunderbrand', 'mandoble', 'irons_spellbooks:lightning_upgrade_orb', 'minecraft:copper_block', 'minecraft:lightning_rod')
+  forja('tempest', 'espada', 'cataclysm:essence_of_the_storm', 'minecraft:phantom_membrane', 'irons_spellbooks:lightning_upgrade_orb')
+  forja('enigma', 'mandoble', 'irons_spellbooks:evocation_upgrade_orb', 'minecraft:phantom_membrane', 'minecraft:amethyst_block')
+  forja('whisperwind', 'espada', 'irons_spellbooks:evocation_upgrade_orb', 'minecraft:feather', 'minecraft:phantom_membrane')
+
+  // ---- Almas y muerte
+  forja('soulrender', 'mandoble', 'occultism:soul_gem', 'minecraft:soul_lantern', 'evilcraft:vengeance_essence')
+  forja('soulstealer', 'daga', 'occultism:soul_gem', 'minecraft:black_wool', 'evilcraft:vengeance_essence')
+  forja('soulstalker', 'guadana', 'occultism:soul_gem', 'minecraft:wither_rose', 'evilcraft:vengeance_essence')
+  forja('soulpyre', 'mandoble', 'occultism:soul_gem', 'minecraft:soul_campfire', 'cataclysm:ignitium_ingot')
+  forja('slumbering_lichblade', 'mandoble', 'cataclysm:witherite_ingot', 'minecraft:bone_block', 'minecraft:wither_skeleton_skull')
+  forja('wraithfang', 'daga', 'cataclysm:cursium_ingot', 'minecraft:soul_lantern', 'mowziesmobs:naga_fang')
+  forja('wraithmaw', 'mandoble', 'cataclysm:cursium_ingot', 'minecraft:soul_lantern', 'minecraft:wither_skeleton_skull')
+  forja('dreadwhisper', 'espada', 'cataclysm:cursium_ingot', 'born_in_chaos_v1:dark_metal_ingot', 'minecraft:echo_shard')
+
+  // ---- Sangre, veneno y naturaleza
+  forja('bloodwake', 'espada', 'irons_spellbooks:blood_upgrade_orb', 'irons_spellbooks:blood_vial', 'evilcraft:hardened_blood_shard')
+  forja('ribboncleaver', 'mandoble', 'irons_spellbooks:blood_upgrade_orb', 'minecraft:red_wool', 'cataclysm:monstrous_horn')
+  forja('toxic_longsword', 'espada', 'irons_spellbooks:nature_upgrade_orb', 'minecraft:fermented_spider_eye', 'mowziesmobs:naga_fang')
+  forja('bramblethorn', 'daga', 'irons_spellbooks:nature_upgrade_orb', 'minecraft:sweet_berries', 'minecraft:moss_block')
+  forja('hiveheart', 'mandoble', 'minecraft:honey_block', 'minecraft:honeycomb_block', 'irons_spellbooks:nature_upgrade_orb')
+  forja('waxweaver', 'mandoble', 'minecraft:honeycomb_block', 'minecraft:waxed_copper_block', 'irons_spellbooks:protection_upgrade_orb')
+  forja('wickpiercer', 'daga', 'irons_spellbooks:fire_upgrade_orb', 'minecraft:candle', 'minecraft:honeycomb_block')
+
+  // ---- Sombra y profundidad
+  forja('shadowsting', 'daga', 'born_in_chaos_v1:dark_metal_ingot', 'minecraft:crying_obsidian', 'minecraft:ender_eye')
+  forja('gloampiercer', 'lanza', 'born_in_chaos_v1:dark_metal_ingot', 'minecraft:echo_shard', 'irons_spellbooks:ender_upgrade_orb')
+  forja('decaying_relic', 'guadana', 'minecraft:echo_shard', 'minecraft:sculk', 'minecraft:sculk_catalyst')
+  forja('watcher_claymore', 'mandoble', 'cataclysm:witherite_ingot', 'minecraft:ender_eye', 'minecraft:echo_shard')
+  forja('watching_warglaive', 'guja', 'minecraft:ender_eye', 'minecraft:crying_obsidian', 'irons_spellbooks:blood_upgrade_orb')
+  forja('twisted_blade', 'mandoble', 'cataclysm:witherite_ingot', 'minecraft:crying_obsidian', 'irons_spellbooks:evocation_upgrade_orb')
+
+  // ---- Magia, luz y estrellas
+  forja('arcanethyst', 'mandoble', 'irons_spellbooks:arcane_ingot', 'minecraft:amethyst_block', 'irons_spellbooks:mana_upgrade_orb')
+  forja('magiblade', 'espada', 'irons_spellbooks:arcane_ingot', 'minecraft:echo_shard', 'irons_spellbooks:mana_upgrade_orb')
+  forja('magispear', 'lanza', 'irons_spellbooks:arcane_ingot', 'minecraft:echo_shard', 'irons_spellbooks:mana_upgrade_orb')
+  forja('caelestis', 'espada', 'minecraft:nether_star', 'minecraft:end_crystal', 'irons_spellbooks:ender_upgrade_orb')
+  forja('stars_edge', 'espada', 'minecraft:nether_star', 'minecraft:amethyst_block', 'irons_spellbooks:holy_upgrade_orb')
+  forja('dawnquiver', 'arco', 'irons_spellbooks:holy_upgrade_orb', 'minecraft:gold_block', 'minecraft:glowstone')
+  forja('riftmane', 'lanza', 'irons_spellbooks:ender_upgrade_orb', 'minecraft:ender_eye', 'minecraft:amethyst_block')
+  forja('dormant_relic', 'espada', 'minecraft:nether_star', 'simplyswords:runic_tablet', 'cataclysm:ancient_metal_ingot')
+})

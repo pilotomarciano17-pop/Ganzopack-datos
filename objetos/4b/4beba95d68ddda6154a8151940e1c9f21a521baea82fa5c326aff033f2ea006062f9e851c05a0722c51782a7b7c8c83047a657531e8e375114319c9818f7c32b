@@ -1,0 +1,21 @@
+{
+  PresetMetadata:{author:"GanzoCraft 3",category:"GanzoCraft 3",created:1798000000000L,description:"GanzoCraft 3 — Kael, espadachín errante. Reta a los jugadores; quien lo vence recibe su espada (una vez por jugador).",entityTypeId:"easy_npc:humanoid",modified:1798000000000L,name:"Kael",variantType:"STEVE",version:"1.0.0"},
+  data:{
+    ActionData:{ActionEventSet:{ON_INTERACTION:[{Type:"OPEN_DEFAULT_DIALOG"}]}},
+    Attributes:[{Base:60.0d,Name:"minecraft:generic.max_health"},{Base:1.0d,Name:"minecraft:generic.attack_damage"},{Base:0.3d,Name:"minecraft:generic.movement_speed"},{Base:40.0d,Name:"minecraft:generic.follow_range"}],
+    CustomName:'{"color": "#D9A441", "text": "Kael"}',
+    CustomNameVisible:1b,
+    DialogData:{DialogDataSet:[{Buttons:[{Actions:[{Type:"CLOSE_DIALOG"},{Cmd:"/ganzo_npc duelo @e[tag=ganzo_kael,sort=nearest,limit=1] @initiator",PermLevel:2,Type:"COMMAND"}],Label:"reto_b0",Name:"Acepto el duelo."},{Actions:[{Type:"CLOSE_DIALOG"}],Label:"reto_b1",Name:"Hoy no."}],Label:"reto",Name:"Kael",Priority:0,Texts:[{Text:"Llevo años recorriendo estas tierras buscando a alguien que sepa sostener un arma.\\n\\nLucha conmigo. Si me vences, mi espada es tuya. Si caes... al menos habrás aprendido algo."}]}],Type:"STANDARD"},
+    EasyNPCVersion:3,
+    EntityAttribute:{CanCloseDoor:1b,CanFloat:1b,CanOpenDoor:1b,CanPassDoor:1b,IsAttackableByPlayers:1b,IsInvulnerable:0b},
+    HandItems:[{Count:1b,id:"simplyswords:diamond_longsword"},{}],
+    Health:60.0f,
+    ObjectiveData:{ObjectiveDataSet:[{SpeedModifier:1.1d,Type:"MELEE_ATTACK"},{Type:"LOOK_AT_RESET"},{Type:"LOOK_AT_PLAYER"},{SpeedModifier:0.5d,Type:"RANDOM_STROLL_AROUND_HOME"}]},
+    PersistenceRequired:1b,
+    PresetUUID:[I;1450236071,-901247316,-1203948577,618273940],
+    SkinData:{Type:"DEFAULT"},
+    Tags:["ganzo_kael","ganzo_duelista"],
+    VariantType:"STEVE",
+    id:"easy_npc:humanoid"
+  }
+}

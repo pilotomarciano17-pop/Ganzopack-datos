@@ -1,23 +1,23 @@
 {
   "formato": 1,
   "canal": "pruebas",
-  "publicado": "2026-12-21 20:17",
+  "publicado": "2026-12-22 03:12",
   "app_minima": "0.2.1",
   "perfiles": {
     "estandar": {
-      "version": "0.3.8-prueba",
-      "manifiesto": "../manifiestos/estandar-0.3.8-prueba.json",
-      "sha256": "fa2395cf7e837c5a1762ade898f28342a97adff38eae93f75f91013df60e6c95",
-      "tamano_total": 810586872
+      "version": "0.3.9-prueba",
+      "manifiesto": "../manifiestos/estandar-0.3.9-prueba.json",
+      "sha256": "84266af36c851623d4b5222723714052c4fa810661fbc22c1c571cf947bedadd",
+      "tamano_total": 813476425
     },
     "lite": {
-      "version": "0.3.8-prueba",
-      "manifiesto": "../manifiestos/lite-0.3.8-prueba.json",
-      "sha256": "9f1d54f5cbc45ae908d06ece3cfee806d63273cebc16800ec98a3e974d8c77f7",
-      "tamano_total": 737856407
+      "version": "0.3.9-prueba",
+      "manifiesto": "../manifiestos/lite-0.3.9-prueba.json",
+      "sha256": "e725941bb3c72a88dc8288d2e6c8b69c050402ffa4ff6c3a52490d7c989955e4",
+      "tamano_total": 740746325
     }
   },
-  "notas": "Polymorph: si dos objetos tienen la misma receta, aparece un botón junto al resultado para elegir cuál fabricar.\nJEI actualizado a la 15.59 (lo necesita Polymorph).\nIncluye lo anterior: cámara normal con MCA, CustomSkinLoader 15.2 y los 45 paquetes de texturas.",
+  "notas": "IMPORTANTE si ya jugabas: en Opciones > Controles busca Simply Swords y deja SIN tecla 'Use Mainhand Weapon Ability'. Con eso vuelve a funcionar el clic derecho de las armas (gastan mana).\n43 armas unicas nuevas se pueden fabricar con el Ensamblador Mecanico de Create.\nLa llave de la tumba ya no se encanta con una perla: el teletransporte se gana con el Conocimiento de la Muerte.\nAnimaciones nuevas en tercera persona, maniqui de pruebas y mejoras de rendimiento.\nIncluye Polymorph, camara normal con MCA y CustomSkinLoader 15.2.",
   "plantilla": {
     "TLauncherAdditional.json": {
       "ruta": "../plantilla/TLauncherAdditional.json",
@@ -28,5 +28,5 @@
       "sha256": "cc24494129705625f84297928b729dfc5ecf9df6540f12fbd960a541c438d0d8"
     }
   },
-  "firma": "225a70c269675b7b87a9c0719678c262acb01cb6c37e1593dceec8e2470e5d27fada45e5c0f174865a3afb058f3c010d9c117dde70c49f096a2eca0852793b0d"
+  "firma": "e10ca1d38aa119435a10631022e85d56348aa2243441e87e4c8c3f4f5a6ffa3738ab2e5580b23c625fe3ea2b5d7c7d12e4818a517632d6b996e1a33703f86203"
 }

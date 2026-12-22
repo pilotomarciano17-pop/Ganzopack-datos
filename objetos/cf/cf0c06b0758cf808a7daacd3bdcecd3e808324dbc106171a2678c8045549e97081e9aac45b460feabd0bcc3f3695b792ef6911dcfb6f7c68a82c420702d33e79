@@ -1,0 +1,154 @@
+// priority: 0
+// GanzoCraft 3 — NPC que viajan y NPC que retan a duelo (22/12/2026)
+//
+// Se usa desde un botón de diálogo de Easy NPC (acción "Command") o a mano como administrador:
+//   /ganzo_npc lugar <nombre>              guarda el sitio donde estás (p. ej. santuario)
+//   /ganzo_npc lugares                     lista los sitios guardados
+//   /ganzo_npc viajar <npc> <lugar>        el NPC se marcha a los 5 segundos y aparece allí
+//   /ganzo_npc duelo <npc> <rival>         empieza un combate entre ese NPC y ese jugador
+//
+// <npc> se elige por etiqueta: @e[tag=ganzo_kenia,limit=1]. En un botón, el jugador es @initiator.
+// Un NPC de duelo lleva la etiqueta "ganzo_duelista": fuera del combate nadie puede hacerle daño.
+// Nunca muere: al vencerlo entrega una copia de su arma (una vez por jugador) y se cura.
+
+const GANZO_ESPERA_VIAJE = 100   // ticks (5 segundos)
+const GANZO_DISTANCIA_DUELO = 32 // bloques: si te alejas más, pierdes
+const GANZO_TIEMPO_DUELO = 3600  // ticks (3 minutos)
+const ganzoDuelos = {}           // uuid del NPC -> { rival, fin }
+
+function ganzoDecir(server, npc, texto) {
+  server.runCommandSilent('execute as ' + npc.uuid + ' at @s run tellraw @a[distance=..40] ' +
+    JSON.stringify([{ text: '<' + npc.name.string + '> ', color: 'gold' }, { text: texto, color: 'white' }]))
+}
+
+function ganzoBuscar(server, uuid) {
+  var encontrado = null
+  server.allLevels.forEach(nivel => {
+    if (!encontrado) encontrado = nivel.getEntity(UUID.fromString(uuid))
+  })
+  return encontrado
+}
+
+function ganzoFinDuelo(npc) {
+  delete ganzoDuelos[String(npc.uuid)]
+  npc.setTarget(null)
+  npc.setHealth(npc.getMaxHealth())
+}
+
+ServerEvents.loaded(event => {
+  event.server.runCommandSilent('scoreboard objectives add ganzo_maeron dummy')
+  event.server.runCommandSilent('scoreboard objectives add ganzo_kenia dummy')
+})
+
+ServerEvents.commandRegistry(event => {
+  const { commands: Commands, arguments: Arguments } = event
+
+  event.register(Commands.literal('ganzo_npc')
+    .requires(src => src.hasPermission(2))
+    .then(Commands.literal('lugares').executes(ctx => {
+      ctx.source.sendSystemMessage(Text.of('Lugares guardados: ' + ctx.source.server.persistentData.getCompound('ganzoLugares')))
+      return 1
+    }))
+    .then(Commands.literal('lugar').then(Commands.argument('nombre', Arguments.WORD.create(event)).executes(ctx => {
+      let nombre = Arguments.WORD.getResult(ctx, 'nombre')
+      let pos = ctx.source.position
+      let datos = ctx.source.server.persistentData
+      let lugares = datos.getCompound('ganzoLugares')
+      lugares.putString(nombre, ctx.source.level.dimension + ' ' + pos.x().toFixed(2) + ' ' + pos.y().toFixed(2) + ' ' + pos.z().toFixed(2))
+      datos.put('ganzoLugares', lugares)
+      ctx.source.sendSystemMessage(Text.green('Lugar "' + nombre + '" guardado.'))
+      return 1
+    })))
+    .then(Commands.literal('viajar')
+      .then(Commands.argument('npc', Arguments.ENTITY.create(event))
+        .then(Commands.argument('lugar', Arguments.WORD.create(event)).executes(ctx => {
+          let npc = Arguments.ENTITY.getResult(ctx, 'npc')
+          let lugar = Arguments.WORD.getResult(ctx, 'lugar')
+          let datos = ctx.source.server.persistentData
+          if (!datos.getCompound('ganzoLugares').contains(lugar)) {
+            ctx.source.sendSystemMessage(Text.red('No existe el lugar "' + lugar + '". Ve allí y usa /ganzo_npc lugar ' + lugar))
+            return 0
+          }
+          let viajes = datos.getCompound('ganzoViajes')
+          viajes.putString(String(npc.uuid), lugar)
+          datos.put('ganzoViajes', viajes)
+          npc.persistentData.putLong('ganzoSalida', ctx.source.server.tickCount + GANZO_ESPERA_VIAJE)
+          return 1
+        }))))
+    .then(Commands.literal('duelo')
+      .then(Commands.argument('npc', Arguments.ENTITY.create(event))
+        .then(Commands.argument('rival', Arguments.ENTITY.create(event)).executes(ctx => {
+          let npc = Arguments.ENTITY.getResult(ctx, 'npc')
+          let rival = Arguments.ENTITY.getResult(ctx, 'rival')
+          if (ganzoDuelos[String(npc.uuid)]) {
+            ganzoDecir(ctx.source.server, npc, 'Ya estoy luchando. Espera tu turno.')
+            return 0
+          }
+          npc.setHealth(npc.getMaxHealth())
+          ganzoDuelos[String(npc.uuid)] = { rival: String(rival.uuid), fin: ctx.source.server.tickCount + GANZO_TIEMPO_DUELO }
+          npc.setTarget(rival)
+          ganzoDecir(ctx.source.server, npc, '¡En guardia, ' + rival.name.string + '!')
+          return 1
+        })))))
+})
+
+// Una vez por segundo: salidas pendientes y estado de los duelos
+ServerEvents.tick(event => {
+  var server = event.server
+  if (server.tickCount % 20 !== 0) return
+
+  var viajes = server.persistentData.getCompound('ganzoViajes')
+  if (!viajes.isEmpty()) {
+    viajes.getAllKeys().toArray().forEach(id => {
+      let npc = ganzoBuscar(server, String(id))
+      if (!npc) return // su zona no está cargada: se marchará cuando lo esté
+      // Tras reiniciar el servidor el contador vuelve a cero: no esperar más de lo normal
+      let falta = npc.persistentData.getLong('ganzoSalida') - server.tickCount
+      if (falta > 0 && falta <= GANZO_ESPERA_VIAJE) return
+      let destino = String(server.persistentData.getCompound('ganzoLugares').getString(viajes.getString(id))).split(' ')
+      viajes.remove(id)
+      server.persistentData.put('ganzoViajes', viajes)
+      if (destino.length !== 4) return
+      let xyz = destino[1] + ' ' + destino[2] + ' ' + destino[3]
+      server.runCommandSilent('execute at ' + id + ' run particle minecraft:cloud ~ ~1 ~ 0.3 0.6 0.3 0.02 30')
+      server.runCommandSilent('easy_npc navigation set home ' + id + ' ' + xyz)
+      server.runCommandSilent('execute in ' + destino[0] + ' run tp ' + id + ' ' + xyz)
+    })
+  }
+
+  Object.keys(ganzoDuelos).forEach(id => {
+    let duelo = ganzoDuelos[id]
+    let npc = ganzoBuscar(server, id)
+    if (!npc) { delete ganzoDuelos[id]; return }
+    let rival = ganzoBuscar(server, duelo.rival)
+    if (!rival || !rival.isAlive() || server.tickCount > duelo.fin || npc.level !== rival.level ||
+        npc.distanceToEntity(rival) > GANZO_DISTANCIA_DUELO) {
+      ganzoDecir(server, npc, 'El duelo ha terminado. Vuelve cuando estés preparado.')
+      ganzoFinDuelo(npc)
+      return
+    }
+    npc.setTarget(rival)
+  })
+})
+
+EntityEvents.hurt(event => {
+  var npc = event.entity
+  if (!npc.tags.contains('ganzo_duelista')) return
+  var duelo = ganzoDuelos[String(npc.uuid)]
+  var atacante = event.source.actual
+  if (!duelo || !atacante || String(atacante.uuid) !== duelo.rival) { event.cancel(); return }
+  if (event.damage < npc.health) return
+
+  // Golpe final: no muere, reconoce la derrota
+  var server = npc.server
+  var marca = 'ganzo_vencio_' + String(npc.name.string).toLowerCase().replace(/[^a-z0-9]/g, '')
+  ganzoFinDuelo(npc)
+  if (atacante.isPlayer() && !atacante.tags.contains(marca)) {
+    atacante.addTag(marca)
+    atacante.give(npc.mainHandItem.copy())
+    ganzoDecir(server, npc, 'Me has vencido. Lo prometido: mi espada es tuya.')
+  } else {
+    ganzoDecir(server, npc, 'Buen combate. Hoy has sido mejor que yo.')
+  }
+  event.cancel()
+})
