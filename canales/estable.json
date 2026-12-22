@@ -1,23 +1,23 @@
 {
   "formato": 1,
   "canal": "estable",
-  "publicado": "2026-12-17 02:17",
+  "publicado": "2026-12-22 16:25",
   "app_minima": "0.2.1",
   "perfiles": {
     "estandar": {
-      "version": "0.3.1-prueba",
-      "manifiesto": "../manifiestos/estandar-0.3.1-prueba.json",
-      "sha256": "91dc58e9103528f18f7915301a8af34f9a82c44d0b9375094de27c38cb1bcd02",
-      "tamano_total": 683696126
+      "version": "0.3.12-prueba",
+      "manifiesto": "../manifiestos/estandar-0.3.12-prueba.json",
+      "sha256": "9d1f74bf3dbd5e5a51bdd39f5e557583e515257de223f4a5d8136c15f5545123",
+      "tamano_total": 842133328
     },
     "lite": {
-      "version": "0.3.1-prueba",
-      "manifiesto": "../manifiestos/lite-0.3.1-prueba.json",
-      "sha256": "ea28eeffd5826457b2f9599052457e3ff5aaf1a5421d65ee791e1c165b92faf2",
-      "tamano_total": 610966797
+      "version": "0.3.12-prueba",
+      "manifiesto": "../manifiestos/lite-0.3.12-prueba.json",
+      "sha256": "d325396f38aaf3794805636d28267455b6e78b73cb9ecb62ea775ce83de6ff94",
+      "tamano_total": 769403228
     }
   },
-  "notas": "Molde del Ganzo y progresión de armaduras, sello del Nether (se rompe con un Death Totem), Tobin el intendente, nueva entrada con la historia, Inventory HUD con armas, y mods nuevos: Diet, Domestication Innovation, TrashSlot, Fantasy's Furniture, Blur e Inventory Profiles Next.",
+  "notas": "Mods nuevos: Alex's Mobs, gansos (Untitled Duck Mod), Sawmill, maniquí de entrenamiento y Polymorph.\nPolymorph: si dos objetos tienen la misma receta, un botón te deja elegir cuál fabricar.\nAnimaciones nuevas en tercera persona y barra de objetos animada.\nLas armas especiales y las máquinas de EvilCraft se fabrican ahora con Create (mira los pasos en JEI).\nLa cámara va a la altura normal aunque tu personaje de MCA sea pequeño.\nEl juego usa menos memoria, y hay más paquetes de texturas para elegir.\nNecesaria para entrar al servidor: actualiza antes de jugar.",
   "plantilla": {
     "TLauncherAdditional.json": {
       "ruta": "../plantilla/TLauncherAdditional.json",
@@ -28,5 +28,5 @@
       "sha256": "cc24494129705625f84297928b729dfc5ecf9df6540f12fbd960a541c438d0d8"
     }
   },
-  "firma": "4992d2a158e75c9bddeb029d047c1b7ce35d7bd6c6f86b235ed350089085ee0a5b0f6a54ee1f7a70e2548f502b4b04f2cabcecb4f209930d783957e5c62f390e"
+  "firma": "b288890210aff20c764a7768828d8db7f05efad5aaf6c9f56f1261831c188f693d80b620979ab986eebeddbf1ac9208d844d032cee51f38ae3ebae42907f3706"
 }
