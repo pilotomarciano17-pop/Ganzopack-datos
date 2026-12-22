@@ -1,23 +1,23 @@
 {
   "formato": 1,
   "canal": "pruebas",
-  "publicado": "2026-12-22 11:58",
+  "publicado": "2026-12-22 13:06",
   "app_minima": "0.2.1",
   "perfiles": {
     "estandar": {
-      "version": "0.3.10-prueba",
-      "manifiesto": "../manifiestos/estandar-0.3.10-prueba.json",
-      "sha256": "0152ee58da1665f50292eda86638e71056602401c714f493fc193abcefd5d2bd",
-      "tamano_total": 815165725
+      "version": "0.3.11-prueba",
+      "manifiesto": "../manifiestos/estandar-0.3.11-prueba.json",
+      "sha256": "d7cd4d781d17dede7dac56ff06a604423575b06b4047313e8b440165b64d01f5",
+      "tamano_total": 841564263
     },
     "lite": {
-      "version": "0.3.10-prueba",
-      "manifiesto": "../manifiestos/lite-0.3.10-prueba.json",
-      "sha256": "280c55fe8cb3cc70f3a7470641dfbe6400d6dc117283ce6f44ca830bb49316b1",
-      "tamano_total": 742435625
+      "version": "0.3.11-prueba",
+      "manifiesto": "../manifiestos/lite-0.3.11-prueba.json",
+      "sha256": "2e8314de44ebfd2c96d9529a58d2148c4ae4de9e45733cad36ebf0ecce93aeb8",
+      "tamano_total": 768834163
     }
   },
-  "notas": "El juego usa alrededor de 1 GB menos de memoria en uso.\nGansos y patos nuevos (Untitled Duck Mod): el ganso se domestica, te defiende y roba objetos.\nBarra de objetos animada (Immersive Hotbar).\nLas maquinas de EvilCraft ahora se fabrican con procesos de Create (JEI muestra los pasos).\nLas llaves de tumba ya no salen encantadas por el evento de Navidad.",
+  "notas": "Alex's Mobs: decenas de criaturas nuevas (sin los animales que ya teniamos repetidos).\nAnimation Overhaul: animaciones nuevas en tercera persona (sustituye a Serious Player Animations).\nIncluye lo anterior: menos memoria, gansos, barra animada, EvilCraft con Create y llaves de tumba sin encantar.",
   "plantilla": {
     "TLauncherAdditional.json": {
       "ruta": "../plantilla/TLauncherAdditional.json",
@@ -28,5 +28,5 @@
       "sha256": "cc24494129705625f84297928b729dfc5ecf9df6540f12fbd960a541c438d0d8"
     }
   },
-  "firma": "316e4c1b29c51af40ff21d4579817c976cf7c26bcde67a5135f57df83c331615d391fa8f4898bec83d06636ecdcb55858ec742af2c9c8c3d77fc1fa05deecd0d"
+  "firma": "84b7d67739bdf30289afda3685e9f7c245873d6e4a4377aa1ddd7b38e210299c60c202a3c7ffa4509c0c780e279cec4bc37c11b895017280bbdb778125693202"
 }
