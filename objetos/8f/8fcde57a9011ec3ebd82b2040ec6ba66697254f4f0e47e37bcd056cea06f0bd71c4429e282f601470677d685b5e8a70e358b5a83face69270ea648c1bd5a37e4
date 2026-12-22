@@ -1,0 +1,79 @@
+// priority: 0
+// GanzoCraft 3 — Máquinas de EvilCraft con procesos de Create
+//
+// A propósito NO se usa el Ensamblador Mecánico (ese queda para artefactos, reliquias y armas).
+// Cada máquina sale de un proceso distinto: ensamblaje secuencial, prensa en cuenca,
+// mezclado con calor o mezclado con supercalor.
+// Las herramientas para empezar (extractor de sangre, tanque oscuro) siguen igual.
+
+ServerEvents.recipes(event => {
+  const I = id => ({ item: id })
+  const SANGRE = mb => ({ fluid: 'evilcraft:blood', amount: mb })
+  const NUCLEO = 'evilcraft:blood_infusion_core'
+
+  function quitar(nombre) { event.remove({ id: 'evilcraft:crafting/' + nombre }) }
+
+  // Cadena de montaje: cada paso es ['poner', objeto], ['llenar', fluido] o ['prensar']
+  function cadena(resultado, base, enProceso, vueltas, pasos) {
+    let sec = pasos.map(p => {
+      let ing = [I(enProceso)]
+      if (p[0] == 'poner') ing.push(I(p[1]))
+      if (p[0] == 'llenar') ing.push(p[1])
+      let tipo = p[0] == 'poner' ? 'create:deploying' : p[0] == 'llenar' ? 'create:filling' : 'create:pressing'
+      return { type: tipo, ingredients: ing, results: [I(enProceso)] }
+    })
+    event.custom({
+      type: 'create:sequenced_assembly',
+      ingredient: base, transitionalItem: I(enProceso), loops: vueltas,
+      sequence: sec, results: [I(resultado)]
+    }).id('kubejs:evilcraft/' + resultado.split(':')[1])
+  }
+
+  // Cuenca: 'compacting' = prensa, 'mixing' = mezcladora. calor: null, 'heated' o 'superheated'
+  function cuenca(proceso, resultado, objetos, sangre, calor) {
+    let ing = []
+    Object.keys(objetos).forEach(k => { for (let n = 0; n < objetos[k]; n++) ing.push(I(k)) })
+    if (sangre) ing.push(SANGRE(sangre))
+    let r = { type: 'create:' + proceso, ingredients: ing, results: [I(resultado)] }
+    if (calor) r.heatRequirement = calor
+    event.custom(r).id('kubejs:evilcraft/' + resultado.split(':')[1])
+  }
+
+  ;['blood_infusion_core', 'blood_infuser', 'blood_chest', 'colossal_blood_chest', 'spirit_furnace',
+    'spirit_reanimator', 'purifier', 'sanguinary_environmental_accumulator',
+    'exalted_crafter', 'exalted_crafter_wooden'].forEach(quitar)
+
+  // 1. Núcleo de infusión: una gema que se baña en sangre, se recubre y se prensa 4 veces
+  cadena(NUCLEO, I('evilcraft:dark_power_gem'), 'evilcraft:dark_power_gem', 4, [
+    ['llenar', SANGRE(250)], ['poner', 'evilcraft:hardened_blood_shard'], ['poner', 'create:brass_sheet'], ['prensar']])
+
+  // 2. Infusor de sangre: prensa sobre cuenca con sangre
+  cuenca('compacting', 'evilcraft:blood_infuser', { 'evilcraft:blood_infusion_core': 1, 'evilcraft:dark_brick': 2, 'create:brass_casing': 1 }, 1000, null)
+
+  // 3. Horno de espíritus: mezclado con calor
+  cuenca('mixing', 'evilcraft:spirit_furnace', { 'evilcraft:blood_infusion_core': 1, 'evilcraft:dark_blood_brick': 4, 'minecraft:blast_furnace': 1 }, 1000, 'heated')
+
+  // 4. Reanimador de espíritus: un bloque de hierro al que se le mete el alma
+  cadena('evilcraft:spirit_reanimator', I('minecraft:iron_block'), 'minecraft:iron_block', 1, [
+    ['poner', 'evilcraft:blood_infusion_core'], ['prensar'], ['poner', 'minecraft:soul_lantern'], ['poner', 'create:electron_tube'], ['llenar', SANGRE(1000)]])
+
+  // 5. Purificador: un caldero forrado y lleno de agua
+  cadena('evilcraft:purifier', I('minecraft:cauldron'), 'minecraft:cauldron', 1, [
+    ['poner', 'evilcraft:dark_block'], ['prensar'], ['poner', 'evilcraft:blood_infusion_core'], ['poner', 'create:fluid_pipe'], ['llenar', { fluid: 'minecraft:water', amount: 1000 }]])
+
+  // 6. Cofre de sangre (repara objetos)
+  cadena('evilcraft:blood_chest', I('minecraft:chest'), 'minecraft:chest', 1, [
+    ['poner', 'evilcraft:blood_infusion_core'], ['poner', 'create:brass_sheet'], ['llenar', SANGRE(1000)]])
+
+  // 7. Cofre de sangre colosal: prensa con calor
+  cuenca('compacting', 'evilcraft:colossal_blood_chest', { 'evilcraft:blood_infusion_core': 1, 'evilcraft:reinforced_undead_planks': 4, 'create:brass_casing': 1 }, 1000, 'heated')
+
+  // 8. Acumulador ambiental: el último escalón, mezclado con supercalor
+  cuenca('mixing', 'evilcraft:sanguinary_environmental_accumulator', { 'evilcraft:environmental_accumulation_core': 1, 'evilcraft:garmonbozia': 1, 'evilcraft:blood_infusion_core': 1, 'minecraft:iron_block': 2, 'create:precision_mechanism': 1 }, 1000, 'superheated')
+
+  // 9. Mesas de crafteo portátiles: la de madera se mejora hasta la buena
+  cadena('evilcraft:exalted_crafter_wooden', I('minecraft:crafting_table'), 'minecraft:crafting_table', 1, [
+    ['poner', 'minecraft:chest'], ['poner', 'evilcraft:dark_gem_crushed'], ['poner', 'create:golden_sheet'], ['prensar']])
+  cadena('evilcraft:exalted_crafter', I('evilcraft:exalted_crafter_wooden'), 'evilcraft:exalted_crafter_wooden', 2, [
+    ['poner', 'minecraft:ender_chest'], ['poner', 'create:electron_tube'], ['llenar', SANGRE(500)]])
+})

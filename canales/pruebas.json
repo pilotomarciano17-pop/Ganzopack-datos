@@ -1,23 +1,23 @@
 {
   "formato": 1,
   "canal": "pruebas",
-  "publicado": "2026-12-22 03:12",
+  "publicado": "2026-12-22 11:58",
   "app_minima": "0.2.1",
   "perfiles": {
     "estandar": {
-      "version": "0.3.9-prueba",
-      "manifiesto": "../manifiestos/estandar-0.3.9-prueba.json",
-      "sha256": "84266af36c851623d4b5222723714052c4fa810661fbc22c1c571cf947bedadd",
-      "tamano_total": 813476425
+      "version": "0.3.10-prueba",
+      "manifiesto": "../manifiestos/estandar-0.3.10-prueba.json",
+      "sha256": "0152ee58da1665f50292eda86638e71056602401c714f493fc193abcefd5d2bd",
+      "tamano_total": 815165725
     },
     "lite": {
-      "version": "0.3.9-prueba",
-      "manifiesto": "../manifiestos/lite-0.3.9-prueba.json",
-      "sha256": "e725941bb3c72a88dc8288d2e6c8b69c050402ffa4ff6c3a52490d7c989955e4",
-      "tamano_total": 740746325
+      "version": "0.3.10-prueba",
+      "manifiesto": "../manifiestos/lite-0.3.10-prueba.json",
+      "sha256": "280c55fe8cb3cc70f3a7470641dfbe6400d6dc117283ce6f44ca830bb49316b1",
+      "tamano_total": 742435625
     }
   },
-  "notas": "IMPORTANTE si ya jugabas: en Opciones > Controles busca Simply Swords y deja SIN tecla 'Use Mainhand Weapon Ability'. Con eso vuelve a funcionar el clic derecho de las armas (gastan mana).\n43 armas unicas nuevas se pueden fabricar con el Ensamblador Mecanico de Create.\nLa llave de la tumba ya no se encanta con una perla: el teletransporte se gana con el Conocimiento de la Muerte.\nAnimaciones nuevas en tercera persona, maniqui de pruebas y mejoras de rendimiento.\nIncluye Polymorph, camara normal con MCA y CustomSkinLoader 15.2.",
+  "notas": "El juego usa alrededor de 1 GB menos de memoria en uso.\nGansos y patos nuevos (Untitled Duck Mod): el ganso se domestica, te defiende y roba objetos.\nBarra de objetos animada (Immersive Hotbar).\nLas maquinas de EvilCraft ahora se fabrican con procesos de Create (JEI muestra los pasos).\nLas llaves de tumba ya no salen encantadas por el evento de Navidad.",
   "plantilla": {
     "TLauncherAdditional.json": {
       "ruta": "../plantilla/TLauncherAdditional.json",
@@ -28,5 +28,5 @@
       "sha256": "cc24494129705625f84297928b729dfc5ecf9df6540f12fbd960a541c438d0d8"
     }
   },
-  "firma": "e10ca1d38aa119435a10631022e85d56348aa2243441e87e4c8c3f4f5a6ffa3738ab2e5580b23c625fe3ea2b5d7c7d12e4818a517632d6b996e1a33703f86203"
+  "firma": "316e4c1b29c51af40ff21d4579817c976cf7c26bcde67a5135f57df83c331615d391fa8f4898bec83d06636ecdcb55858ec742af2c9c8c3d77fc1fa05deecd0d"
 }
