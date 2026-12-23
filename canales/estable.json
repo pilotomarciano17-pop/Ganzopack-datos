@@ -1,23 +1,23 @@
 {
   "formato": 1,
   "canal": "estable",
-  "publicado": "2026-12-23 15:16",
+  "publicado": "2026-12-23 15:52",
   "app_minima": "0.2.1",
   "perfiles": {
     "estandar": {
-      "version": "0.3.15-prueba",
-      "manifiesto": "../manifiestos/estandar-0.3.15-prueba.json",
-      "sha256": "a5a2de69a5d1edbfc7eb37e20f9ea0046bfc168746d4684ab47fd48d0195a446",
-      "tamano_total": 910773462
+      "version": "0.3.16-prueba",
+      "manifiesto": "../manifiestos/estandar-0.3.16-prueba.json",
+      "sha256": "49194224b7cff675066ce36016c1047407c2aafb450f7417edf53f71a55b2d1b",
+      "tamano_total": 917185378
     },
     "lite": {
-      "version": "0.3.15-prueba",
-      "manifiesto": "../manifiestos/lite-0.3.15-prueba.json",
-      "sha256": "6911b53e052b827c440839fe969c288dd5733fcf641bab523f159707730cf233",
-      "tamano_total": 838043361
+      "version": "0.3.16-prueba",
+      "manifiesto": "../manifiestos/lite-0.3.16-prueba.json",
+      "sha256": "ff13143246b05b97e199e58ef1a4c47802c637367d1e4d392bf7217217089f02",
+      "tamano_total": 844455277
     }
   },
-  "notas": "Nuevo menú principal de GanzoCraft 3, con botón para entrar directo al servidor.\nPantallas de carga nuevas, con imágenes y consejos.\nCursor propio.\nAhora ves a los demás comer los platos con animación, y esos platos lo indican en su texto.",
+  "notas": "Criaturas nuevas con Legendary Creatures: la rana guerrera de los pantanos, el espantapájaros, las setas del bosque oscuro y más.\nEs obligatorio actualizar para entrar al servidor.",
   "plantilla": {
     "TLauncherAdditional.json": {
       "ruta": "../plantilla/TLauncherAdditional.json",
@@ -28,5 +28,5 @@
       "sha256": "cc24494129705625f84297928b729dfc5ecf9df6540f12fbd960a541c438d0d8"
     }
   },
-  "firma": "ae2d00395ef003ee9bfdff819ac2646640d84f01c22e9488d5b2988bee910bbf31745c2798ae5979ca75af640b8d64fae7e6a9881a6a9620bea3cbaaa8efd709"
+  "firma": "8458b81aca2f51c2c638a157db3e270c1b70607d3dc56a07ad43bef72c793d7b733d3fd3d369df7e91c36ce08f6c4ce280497d18b06db365d0a0ee15f5980b0b"
 }
