@@ -1,23 +1,23 @@
 {
   "formato": 1,
   "canal": "pruebas",
-  "publicado": "2026-12-23 15:06",
+  "publicado": "2026-12-23 15:44",
   "app_minima": "0.2.1",
   "perfiles": {
     "estandar": {
-      "version": "0.3.15-prueba",
-      "manifiesto": "../manifiestos/estandar-0.3.15-prueba.json",
-      "sha256": "a5a2de69a5d1edbfc7eb37e20f9ea0046bfc168746d4684ab47fd48d0195a446",
-      "tamano_total": 910773462
+      "version": "0.3.16-prueba",
+      "manifiesto": "../manifiestos/estandar-0.3.16-prueba.json",
+      "sha256": "49194224b7cff675066ce36016c1047407c2aafb450f7417edf53f71a55b2d1b",
+      "tamano_total": 917185378
     },
     "lite": {
-      "version": "0.3.15-prueba",
-      "manifiesto": "../manifiestos/lite-0.3.15-prueba.json",
-      "sha256": "6911b53e052b827c440839fe969c288dd5733fcf641bab523f159707730cf233",
-      "tamano_total": 838043361
+      "version": "0.3.16-prueba",
+      "manifiesto": "../manifiestos/lite-0.3.16-prueba.json",
+      "sha256": "ff13143246b05b97e199e58ef1a4c47802c637367d1e4d392bf7217217089f02",
+      "tamano_total": 844455277
     }
   },
-  "notas": "Nuevo menú principal de GanzoCraft 3, con botón para entrar directo al servidor.\nPantallas de carga nuevas, con imágenes y consejos.\nCursor propio.\nAhora ves a los demás comer los platos con animación, y esos platos lo indican en su texto.",
+  "notas": "Criaturas nuevas con Legendary Creatures: la rana guerrera de los pantanos, el espantapájaros, las setas del bosque oscuro y más.\nEs obligatorio actualizar para entrar al servidor.",
   "plantilla": {
     "TLauncherAdditional.json": {
       "ruta": "../plantilla/TLauncherAdditional.json",
@@ -28,5 +28,5 @@
       "sha256": "cc24494129705625f84297928b729dfc5ecf9df6540f12fbd960a541c438d0d8"
     }
   },
-  "firma": "40dd8d86022fd20e4ff88e2b40bf44bbd365bb8bf9e2435bbe189a43de3d3d1a4c2c5ef1980ef006a22697bb51d0e6f5b8389ac52b24fb83f71ed3277224cd01"
+  "firma": "dee7f1fb920920589655e8c224ceb0ff1b13d3a8c45dd9798f5dc7710d4926cce914a9a09e3fe9cc745e0e6757082f3fc87f2a255e74727e537ff68b371feb09"
 }
