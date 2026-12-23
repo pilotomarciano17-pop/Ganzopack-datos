@@ -1,0 +1,7 @@
+{
+ "item": "farmersdelight:dumplings",
+ "invisible": [],
+ "sounds": {
+  "eating": "food:eat"
+ }
+}

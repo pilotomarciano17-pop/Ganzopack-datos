@@ -1,0 +1,10 @@
+{
+ "item": "farmersdelight:roasted_mutton_chops",
+ "invisible": [
+  "kuaizi"
+ ],
+ "sounds": {
+  "chop": "food:chop",
+  "frost_lamb_chop_switchin": "food:frost_lamb_chop_switchin"
+ }
+}

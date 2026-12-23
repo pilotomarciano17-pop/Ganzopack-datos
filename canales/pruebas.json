@@ -1,23 +1,23 @@
 {
   "formato": 1,
   "canal": "pruebas",
-  "publicado": "2026-12-22 13:25",
+  "publicado": "2026-12-23 13:54",
   "app_minima": "0.2.1",
   "perfiles": {
     "estandar": {
-      "version": "0.3.12-prueba",
-      "manifiesto": "../manifiestos/estandar-0.3.12-prueba.json",
-      "sha256": "9d1f74bf3dbd5e5a51bdd39f5e557583e515257de223f4a5d8136c15f5545123",
-      "tamano_total": 842133328
+      "version": "0.3.13-prueba",
+      "manifiesto": "../manifiestos/estandar-0.3.13-prueba.json",
+      "sha256": "ff46f74615c1aa58e4a1a3164ffe540b8a292fc6874b3e3b65b7bf5d2e7fd279",
+      "tamano_total": 861770619
     },
     "lite": {
-      "version": "0.3.12-prueba",
-      "manifiesto": "../manifiestos/lite-0.3.12-prueba.json",
-      "sha256": "d325396f38aaf3794805636d28267455b6e78b73cb9ecb62ea775ce83de6ff94",
-      "tamano_total": 769403228
+      "version": "0.3.13-prueba",
+      "manifiesto": "../manifiestos/lite-0.3.13-prueba.json",
+      "sha256": "e6a2599e76834ca93ed387e6d48ba7870ad3968b1dfc83d27b5930ae55d81118",
+      "tamano_total": 789040518
     }
   },
-  "notas": "Sawmill: mesa para cortar la madera de cualquier mod en escaleras, vallas, puertas y mas.\nIncluye lo anterior: Alex's Mobs, Animation Overhaul, menos memoria, gansos, barra animada y EvilCraft con Create.",
+  "notas": "Necesaria para entrar al servidor: actualiza antes de jugar.\nPesca nueva (Starcatcher + Aquaculture): Tobin vende la caña por 5 esmeraldas y cada pez se saca con un minijuego.\nCocina a mano (Hands-On Delight) y 10 platos con animación al comer (Immersive Eating).\nMapa de jugadores: elige con quién compartes tu posición y a quién quieres ver en el mapa grande (M). Al principio nadie ve a nadie.\nEl menú del mapa de jugadores se abre con F7. Si ya jugabas, busca XaeroHeadTracker en Controles y ponle F7: por defecto usa la H, que choca con otras habilidades.",
   "plantilla": {
     "TLauncherAdditional.json": {
       "ruta": "../plantilla/TLauncherAdditional.json",
@@ -28,5 +28,5 @@
       "sha256": "cc24494129705625f84297928b729dfc5ecf9df6540f12fbd960a541c438d0d8"
     }
   },
-  "firma": "b31795379079009be42a1b93b0ac64d5c47fa2c74c64d09fa1511c435036fb4be99fee634337c8318857de5988384827f9e857f92c63a70d2b1dc788524bb50c"
+  "firma": "f9712893dc1224857dd54bbe032776eb0ca06544abbd8591f8a2bdf7f2f358faf77148b4a95ef148517eafc8e8688e332891fea192deed6ef0ece685ebce7f0e"
 }

@@ -1,0 +1,11 @@
+{
+ "item": "farmersdelight:vegetable_soup",
+ "invisible": [
+  "chopsticks",
+  "right_arm"
+ ],
+ "sounds": {
+  "eating": "food:eat",
+  "soup": "food:soup"
+ }
+}

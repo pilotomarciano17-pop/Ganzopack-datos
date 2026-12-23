@@ -1,0 +1,10 @@
+{
+ "item": "farmersdelight:roast_chicken",
+ "invisible": [
+  "kuaizi"
+ ],
+ "sounds": {
+  "eating": "food:eat",
+  "soup": "food:soup"
+ }
+}

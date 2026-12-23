@@ -1,0 +1,46 @@
+// GanzoCraft: Aquaculture y Starcatcher como un solo sistema de pesca.
+// Starcatcher pone la caña y el minijuego; Aquaculture, sus peces, tesoros, filetes y neptunio (ver ganzo_pesca.jar).
+const CANAS = ['iron', 'gold', 'diamond', 'neptunium'].map(m => 'aquaculture:' + m + '_fishing_rod')
+const ANZUELOS = {
+  iron_hook: 'hook', gold_hook: 'gold_hook', diamond_hook: 'shiny_hook', light_hook: 'copper_hook', heavy_hook: 'heavy_hook',
+  double_hook: 'split_hook', redstone_hook: 'copper_hook', note_hook: 'echoing_hook', nether_star_hook: 'shiny_hook'
+}
+
+ServerEvents.recipes(event => {
+  // Ya no se fabrica el equipo de pesca duplicado
+  CANAS.forEach(c => event.remove({ output: c }))
+  Object.keys(ANZUELOS).forEach(a => event.remove({ output: 'aquaculture:' + a }))
+  ;['bobber', 'fishing_line', 'tackle_box'].forEach(x => event.remove({ output: 'aquaculture:' + x }))
+
+  // Lo que ya tenga la gente se cambia por su equivalente
+  CANAS.forEach((c, i) => event.shapeless('starcatcher:starcatcher_rod', [c]).id('ganzo:pesca/cana_' + i))
+  Object.keys(ANZUELOS).forEach(a => event.shapeless('starcatcher:' + ANZUELOS[a], ['aquaculture:' + a]).id('ganzo:pesca/' + a))
+  event.shapeless('starcatcher:bobber', ['aquaculture:bobber']).id('ganzo:pesca/flotador')
+  event.shapeless('starcatcher:tackle_box', ['aquaculture:tackle_box']).id('ganzo:pesca/caja')
+  // La granja de lombrices de Aquaculture sirve para los cebos de Starcatcher
+  event.shapeless('starcatcher:worm', ['aquaculture:worm']).id('ganzo:pesca/lombriz')
+
+  // Los peces de Starcatcher tambien se filetean, en la tabla de cortar de Farmer's Delight
+  const filetes = { common: 1, uncommon: 2, rare: 3, epic: 4 }
+  Object.keys(filetes).forEach(r => event.custom({
+    type: 'farmersdelight:cutting',
+    ingredients: [{ tag: 'ganzo:filetear_' + r }],
+    tool: { tag: 'forge:tools/knives' },
+    result: [{ item: 'aquaculture:fish_fillet_raw', count: filetes[r] }]
+  }).id('ganzo:pesca/filetes_' + r))
+})
+
+ServerEvents.tags('item', event => {
+  // Solo peces propios de Starcatcher: los de Aquaculture ya tienen su receta segun el tamano
+  ;['common', 'uncommon', 'rare', 'epic'].forEach(r => {
+    event.get('starcatcher:' + r + '_fishes').getObjectIds().forEach(id => {
+      if (String(id).startsWith('starcatcher:')) event.add('ganzo:filetear_' + r, id)
+    })
+  })
+})
+
+// Las canas viejas ya no lanzan: asi nadie pesca fuera del minijuego por error
+CANAS.forEach(c => ItemEvents.rightClicked(c, event => {
+  event.player.displayClientMessage(Text.gold('Pon esta caña en la mesa de crafteo: se convierte en una caña de Starcatcher.'), true)
+  event.cancel()
+}))

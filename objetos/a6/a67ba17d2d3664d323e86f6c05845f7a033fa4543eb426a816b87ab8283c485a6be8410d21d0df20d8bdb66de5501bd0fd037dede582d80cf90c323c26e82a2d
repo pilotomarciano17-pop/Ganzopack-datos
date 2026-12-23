@@ -1,0 +1,8 @@
+{
+ "item": "farmersdelight:fruit_salad",
+ "invisible": [],
+ "sounds": {
+  "eating": "food:eat",
+  "xigua": "food:xigua"
+ }
+}
