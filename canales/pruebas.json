@@ -1,23 +1,23 @@
 {
   "formato": 1,
   "canal": "pruebas",
-  "publicado": "2026-12-23 13:54",
+  "publicado": "2026-12-23 14:09",
   "app_minima": "0.2.1",
   "perfiles": {
     "estandar": {
-      "version": "0.3.13-prueba",
-      "manifiesto": "../manifiestos/estandar-0.3.13-prueba.json",
-      "sha256": "ff46f74615c1aa58e4a1a3164ffe540b8a292fc6874b3e3b65b7bf5d2e7fd279",
+      "version": "0.3.14-prueba",
+      "manifiesto": "../manifiestos/estandar-0.3.14-prueba.json",
+      "sha256": "7055987b584d0977e408c55337b8d51ce3c407f46f2ca272806bff84e64d0d33",
       "tamano_total": 861770619
     },
     "lite": {
-      "version": "0.3.13-prueba",
-      "manifiesto": "../manifiestos/lite-0.3.13-prueba.json",
-      "sha256": "e6a2599e76834ca93ed387e6d48ba7870ad3968b1dfc83d27b5930ae55d81118",
+      "version": "0.3.14-prueba",
+      "manifiesto": "../manifiestos/lite-0.3.14-prueba.json",
+      "sha256": "114c9581eb590f32d4e89b48ed0af76a1493098a0ac381cc2aa5854b01e150bd",
       "tamano_total": 789040518
     }
   },
-  "notas": "Necesaria para entrar al servidor: actualiza antes de jugar.\nPesca nueva (Starcatcher + Aquaculture): Tobin vende la caña por 5 esmeraldas y cada pez se saca con un minijuego.\nCocina a mano (Hands-On Delight) y 10 platos con animación al comer (Immersive Eating).\nMapa de jugadores: elige con quién compartes tu posición y a quién quieres ver en el mapa grande (M). Al principio nadie ve a nadie.\nEl menú del mapa de jugadores se abre con F7. Si ya jugabas, busca XaeroHeadTracker en Controles y ponle F7: por defecto usa la H, que choca con otras habilidades.",
+  "notas": "Corrige un aviso de error que podía salir al abrir el juego con la 0.3.13.\nNecesaria para entrar al servidor: actualiza antes de jugar.\nPesca nueva (Starcatcher + Aquaculture): Tobin vende la caña por 5 esmeraldas y cada pez se saca con un minijuego.\nCocina a mano (Hands-On Delight) y 10 platos con animación al comer (Immersive Eating).\nMapa de jugadores: elige con quién compartes tu posición y a quién quieres ver en el mapa grande (M). Al principio nadie ve a nadie.\nEl menú del mapa de jugadores se abre con F7. Si ya jugabas, busca XaeroHeadTracker en Controles y ponle F7: por defecto usa la H, que choca con otras habilidades.",
   "plantilla": {
     "TLauncherAdditional.json": {
       "ruta": "../plantilla/TLauncherAdditional.json",
@@ -28,5 +28,5 @@
       "sha256": "cc24494129705625f84297928b729dfc5ecf9df6540f12fbd960a541c438d0d8"
     }
   },
-  "firma": "f9712893dc1224857dd54bbe032776eb0ca06544abbd8591f8a2bdf7f2f358faf77148b4a95ef148517eafc8e8688e332891fea192deed6ef0ece685ebce7f0e"
+  "firma": "0b40e777bfe13fac468bedb525a4d64fa8835fe837199a0f2c9fda4d786226a885a6e3e450f21c869a80ece107c8004ca635263361b7e8e0468b27460b0d2804"
 }
