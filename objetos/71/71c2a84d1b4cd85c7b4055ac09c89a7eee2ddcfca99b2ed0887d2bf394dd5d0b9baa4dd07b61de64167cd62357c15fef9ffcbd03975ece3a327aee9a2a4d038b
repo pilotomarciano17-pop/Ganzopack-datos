@@ -1,0 +1,103 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = generic_dirt_message_screen
+  render_custom_elements_behind_vanilla = true
+  last_edited_time = 1797970000000
+  is_enabled = true
+  randommode = false
+  randomgroup = 1
+  randomonlyfirsttime = false
+  layout_index = 0
+}
+
+menu_background {
+  background_type = glsl
+  instance_identifier = ganzo0042-0000
+  show_background = true
+  inline_shader_source = vec3 at(int k,vec2 q){ if(k==0) return texture(iChannel0,q).rgb; if(k==1) return texture(iChannel1,q).rgb; if(k==2) return texture(iChannel2,q).rgb; return texture(iChannel3,q).rgb; }%%!serialized_property_newline!%%vec3 foto(float n,vec2 u,float ed){ float i=mod(n,27.0); float k=floor(i/8.0); float j=i-k*8.0; float z=1.0-0.006*ed; vec2 q=(u-vec2(0.5,0.35))*z+vec2(0.5,0.35); q=clamp(q,0.003,0.997); vec2 c=vec2(mod(j,2.0),floor(j/2.0)); return at(int(k+0.5),(c+q)/vec2(2.0,4.0)); }%%!serialized_property_newline!%%void mainImage(out vec4 col,in vec2 fc){ if(iChannelResolution[0].x<1.0||iChannelResolution[1].x<1.0||iChannelResolution[2].x<1.0||iChannelResolution[3].x<1.0){ col=vec4(0.0706,0.0706,0.0706,1.0); return; }%%!serialized_property_newline!%%vec2 r=iResolution.xy,u=fc/r; u.y=1.0-u.y; vec3 fin=vec3(0.0706);%%!serialized_property_newline!%%float alto=0.70,a=r.x/(r.y*alto),b=1440.0/567.0; vec2 q=vec2(u.x,u.y/alto);%%!serialized_property_newline!%%if(a>b){ q.y=(q.y-0.35)*b/a+0.35; } else { q.x=(q.x-0.5)*a/b+0.5; }%%!serialized_property_newline!%%float T=9.0,t=mod(iDate.w,86400.0),n=floor(t/T),e=t-n*T;%%!serialized_property_newline!%%vec3 c=foto(n,q,e); c=mix(c,foto(n+1.0,q,e-T),smoothstep(T-1.0,T,e));%%!serialized_property_newline!%%float f=smoothstep(0.34,0.69,u.y); f=f*f*(3.0-2.0*f)*0.6+f*0.4; float v=1.0-0.30*pow(abs(u.x-0.5)*2.0,3.0);%%!serialized_property_newline!%%col=vec4(mix(c*v,fin,f),1.0);%%!serialized_property_newline!%%}
+  compile_mode = shadertoy
+  show_compile_errors = false
+  opacity_multiplier = 1.0
+  time_scale = 1.0
+  ichannel_0_source = [source:local]/config/fancymenu/assets/ganzo_carrusel_1.jpg
+  image_ichannel0_input = resource0
+  ichannel_1_source = [source:local]/config/fancymenu/assets/ganzo_carrusel_2.jpg
+  image_ichannel1_input = resource1
+  ichannel_2_source = [source:local]/config/fancymenu/assets/ganzo_carrusel_3.jpg
+  image_ichannel2_input = resource2
+  ichannel_3_source = [source:local]/config/fancymenu/assets/ganzo_carrusel_4.jpg
+  image_ichannel3_input = resource3
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = true
+}
+
+customization {
+  action = setscale
+  scale = 3
+}
+
+customization {
+  action = autoscale
+  basewidth = 1920
+  baseheight = 1080
+}
+
+element {
+  element_type = text_v2
+  instance_identifier = ganzo0039-0000
+  anchor_point = bottom-centered
+  x = -293
+  y = -78
+  width = 583
+  height = 16
+  source = {"placeholder":"vanillabuttonlabel","values":{"locator":"generic_dirt_message_screen:message"}}
+  source_mode = direct
+  shadow = true
+  scale = 1.4
+  base_color = #FFFFFF
+  text_alignment = left
+  interactable = false
+  enable_scrolling = false
+  auto_line_wrapping = true
+}
+
+element {
+  element_type = image
+  instance_identifier = ganzo0040-0000
+  anchor_point = bottom-centered
+  x = -290
+  y = -60
+  width = 580
+  height = 14
+  source = [source:local]/config/fancymenu/assets/ganzo_barra_larga.apng
+}
+
+element {
+  element_type = text_v2
+  instance_identifier = ganzo0041-0000
+  anchor_point = bottom-centered
+  x = -290
+  y = -30
+  width = 580
+  height = 24
+  source = ^^^%n%{"placeholder":"json","values":{"source":"/config/fancymenu/assets/ganzo_carrusel.json","json_path":"$.t[{"placeholder":"calc","values":{"decimal":"false","expression":"floor(({"placeholder":"realtimehour","values":{"timezone":"system"}}*3600+{"placeholder":"realtimeminute","values":{"timezone":"system"}}*60+{"placeholder":"realtimesecond","values":{"timezone":"system"}})/9)%81"}}]"}}%n%^^^
+  source_mode = direct
+  shadow = true
+  scale = 1.0
+  base_color = #FFFF9A
+  text_alignment = center
+  interactable = false
+  enable_scrolling = false
+  auto_line_wrapping = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = message
+  is_hidden = true
+}
+

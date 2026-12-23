@@ -1,0 +1,36 @@
+// requires: food
+// requires: playeranimator
+// Mueve los brazos y la cabeza de quien come un plato con Immersive Eating, para que
+// lo vean los demas. Ese mod solo actua en primera persona; en F5 se come de la forma
+// normal, que ya tiene su propio gesto en el pack.
+const GanzoAcceso = Java.loadClass('dev.kosmx.playerAnim.minecraftApi.PlayerAnimationAccess')
+const GanzoRegistro = Java.loadClass('dev.kosmx.playerAnim.minecraftApi.PlayerAnimationRegistry')
+const GanzoCapa = Java.loadClass('dev.kosmx.playerAnim.api.layered.ModifierLayer')
+const GanzoReproduce = Java.loadClass('dev.kosmx.playerAnim.api.layered.KeyframeAnimationPlayer')
+const GANZO_BEBER = ['glow_berry_custard', 'wisp_custard', 'apple_cider', 'lightspores_juice', 'nightspores_juice']
+const ganzoAvisos = {}
+const ganzoCapas = {}
+
+function ganzoPon(j, id, plato) {
+  let c = ganzoCapas[id]
+  // al morir o cambiar de dimension el jugador es otro objeto y necesita capa nueva
+  if (!c || c.jugador != j) {
+    if (plato == '') return
+    c = { jugador: j, plato: '', capa: new GanzoCapa() }
+    GanzoAcceso.getPlayerAnimLayer(j).addAnimLayer(1500, c.capa)
+    ganzoCapas[id] = c
+  }
+  if (c.plato == plato) return
+  c.plato = plato
+  if (plato == '') { c.capa.setAnimation(null); return }
+  let nombre = GANZO_BEBER.indexOf(plato.split(':')[1]) >= 0 ? 'ganzo:ganzo_beber' : 'ganzo:ganzo_comer'
+  let anim = GanzoRegistro.getAnimation(new ResourceLocation(nombre))
+  if (anim) c.capa.setAnimation(new GanzoReproduce(anim))
+}
+NetworkEvents.dataReceived('ganzo_comer', event => {
+  ganzoAvisos[String(event.data.getString('quien'))] = String(event.data.getString('plato'))
+})
+ClientEvents.tick(event => {
+  if (!Client.level) return
+  Client.level.players.forEach(j => { let id = String(j.uuid); ganzoPon(j, id, ganzoAvisos[id] || '') })
+})

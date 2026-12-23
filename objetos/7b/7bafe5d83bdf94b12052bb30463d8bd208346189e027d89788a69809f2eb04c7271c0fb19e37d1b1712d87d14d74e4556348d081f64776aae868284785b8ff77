@@ -1,0 +1,33 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = title_screen
+  render_custom_elements_behind_vanilla = true
+  last_edited_time = 1797970000000
+  is_enabled = true
+  randommode = false
+  randomgroup = 1
+  randomonlyfirsttime = false
+  layout_index = 0
+}
+
+menu_background {
+  background_type = glsl
+  instance_identifier = ganzo0010-0000
+  show_background = true
+  inline_shader_source = float h1(float n){ return fract(sin(n*127.1)*43758.5453); }%%!serialized_property_newline!%%float h2(vec2 p){ return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453); }%%!serialized_property_newline!%%float no(vec2 p){ vec2 i=floor(p),f=fract(p); f=f*f*(3.0-2.0*f); return mix(mix(h2(i),h2(i+vec2(1.0,0.0)),f.x),mix(h2(i+vec2(0.0,1.0)),h2(i+vec2(1.0,1.0)),f.x),f.y); }%%!serialized_property_newline!%%float fb(vec2 p){ return no(p)*0.55+no(p*2.1+7.3)*0.3+no(p*4.3+1.7)*0.15; }%%!serialized_property_newline!%%float n1(float x,float s){ float i=floor(x),f=fract(x); return mix(h1(i+s),h1(i+1.0+s),f)-0.5; }%%!serialized_property_newline!%%float cam(float y,float s){ return n1(y*7.0,s)*0.16+n1(y*19.0,s+31.0)*0.06+n1(y*47.0,s+77.0)*0.022; }%%!serialized_property_newline!%%vec3 cielo(vec2 q){ q=1.0-abs(1.0-abs(q)); return texture(iChannel1,clamp(q,0.002,0.998)).rgb; }%%!serialized_property_newline!%%float lluvia(vec2 p,float e,float v,float t){ p.x+=p.y*0.12; p*=vec2(e,e*0.06); float c=floor(p.x); p.y-=t*v*(0.8+0.4*h1(c)); p.y+=h1(c+3.0)*20.0; float k=step(0.72,h2(vec2(c,floor(p.y)))); vec2 f=fract(p); return k*smoothstep(0.5,0.0,abs(f.x-0.5)*3.2)*smoothstep(0.0,0.55,f.y)*smoothstep(1.0,0.75,f.y); }%%!serialized_property_newline!%%void mainImage(out vec4 col,in vec2 fc){ if(iChannelResolution[0].x<1.0||iChannelResolution[1].x<1.0){ col=vec4(0.0706,0.0706,0.0706,1.0); return; }%%!serialized_property_newline!%%float t=mod(iTime,3600.0); vec2 r=iResolution.xy; float a=r.x/r.y,b=16.0/9.0; vec2 u=fc/r; u.y=1.0-u.y;%%!serialized_property_newline!%%vec2 q=u; if(a>b){ q.y=(u.y-0.5)*b/a+0.5; } else { q.x=(u.x-0.5)*a/b+0.5; }%%!serialized_property_newline!%%float al=clamp((0.46-q.y)/0.40,0.0,1.0); vec2 d=vec2(0.075,-0.012)*al;%%!serialized_property_newline!%%float ph=t/16.0,f0=fract(ph),f1=fract(ph+0.5); vec2 w=(vec2(fb(q*5.0+t*0.03),fb(q*5.0+9.0-t*0.03))-0.5)*0.02*al;%%!serialized_property_newline!%%vec3 s=mix(cielo(q-d*(f0-0.5)+w),cielo(q-d*(f1-0.5)+w),abs(f0-0.5)*2.0);%%!serialized_property_newline!%%float nb=fb(vec2(q.x*4.0-t*0.05,q.y*9.0+t*0.008)); s*=mix(1.0,0.72+0.56*nb,al);%%!serialized_property_newline!%%float T=5.5,ce=floor(t/T),lo=t-ce*T,ini=0.4+h1(ce+5.0)*3.0,e=lo-ini;%%!serialized_property_newline!%%float fl=0.0; if(e>0.0){ fl=exp(-e*5.0)*(0.65+0.35*sin(e*55.0))+0.8*step(0.22,e)*exp(-(e-0.22)*7.0); }%%!serialized_property_newline!%%float bx=h1(ce+11.0); bx=bx<0.5?0.04+bx*0.62:0.66+(bx-0.5)*0.62; float fin=0.30+0.16*h1(ce+17.0),y0=0.07;%%!serialized_property_newline!%%float yy=(q.y-y0),x=q.x-bx-cam(q.y,ce*3.0)+cam(y0,ce*3.0); float dentro=smoothstep(0.0,0.02,yy)*smoothstep(fin,fin-0.06,q.y);%%!serialized_property_newline!%%float dd=abs(x)*b; float ra=(0.0011/(dd+0.0006)+0.010/(dd+0.035)*0.55)*dentro;%%!serialized_property_newline!%%float yb=y0+0.09+0.05*h1(ce+23.0),sg=h1(ce+29.0)<0.5?-1.0:1.0; float xb=q.x-bx-cam(yb,ce*3.0)+cam(y0,ce*3.0)-sg*(q.y-yb)*0.55-(cam(q.y,ce*5.0+50.0)-cam(yb,ce*5.0+50.0))*0.7;%%!serialized_property_newline!%%float db=abs(xb)*b; ra+=0.0005/(db+0.0007)*smoothstep(yb,yb+0.005,q.y)*smoothstep(yb+0.17,yb+0.05,q.y);%%!serialized_property_newline!%%float halo=exp(-length((q-vec2(bx,0.13))*vec2(b,1.5))*4.0);%%!serialized_property_newline!%%s+=s*fl*(0.35+2.2*halo)+vec3(0.25,0.55,0.75)*fl*halo*0.30*al; s+=vec3(0.70,0.90,1.0)*ra*fl*1.5;%%!serialized_property_newline!%%vec4 c=texture(iChannel0,q); vec3 k=c.rgb*(1.0+fl*vec3(0.45,0.65,0.80)*(0.5+halo*1.5)); vec3 o=mix(s,k,c.a);%%!serialized_property_newline!%%vec2 p=vec2(u.x*a,u.y); o+=vec3(0.55,0.72,0.85)*(lluvia(p,95.0,2.6,t)*0.13+lluvia(p+3.7,55.0,2.1,t)*0.10)*(1.0+fl);%%!serialized_property_newline!%%col=vec4(o,1.0);%%!serialized_property_newline!%%}
+  compile_mode = shadertoy
+  show_compile_errors = false
+  opacity_multiplier = 1.0
+  time_scale = 1.0
+  ichannel_0_source = [source:local]/config/fancymenu/assets/ganzo_tormenta_castillo.png
+  image_ichannel0_input = resource0
+  ichannel_1_source = [source:local]/config/fancymenu/assets/ganzo_tormenta_cielo.jpg
+  image_ichannel1_input = resource1
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = true
+}
+

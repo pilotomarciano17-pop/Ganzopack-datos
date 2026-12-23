@@ -1,0 +1,45 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = disconnected_screen
+  render_custom_elements_behind_vanilla = true
+  last_edited_time = 1797970000000
+  is_enabled = true
+  randommode = false
+  randomgroup = 1
+  randomonlyfirsttime = false
+  layout_index = 0
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = true
+}
+
+customization {
+  action = setscale
+  scale = 3
+}
+
+customization {
+  action = autoscale
+  basewidth = 1920
+  baseheight = 1080
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = back_to_menu_button
+  anchor_point = mid-centered
+  x = -100
+  y = 40
+  width = 200
+  height = 20
+  backgroundnormal = [source:local]/config/fancymenu/assets/ganzo_boton.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/ganzo_boton_sel.png
+  nine_slice_custom_background = true
+  nine_slice_border_x = 4
+  nine_slice_border_y = 4
+  restartbackgroundanimations = true
+}
+

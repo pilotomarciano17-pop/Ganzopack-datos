@@ -1,0 +1,24 @@
+// requires: food
+// Avisa a los jugadores cercanos cuando alguien come un plato de Immersive Eating,
+// para que lo vean en tercera persona. No cambia nada del plato ni del hambre.
+const GanzoComiendo = Java.loadClass('org.toame.food.network.ServerAnimationManager')
+const ganzoEstado = {}
+const ganzoAvisa = (jugador, plato) => {
+  const datos = { quien: String(jugador.uuid), plato: plato }
+  jugador.server.players.forEach(p => {
+    if (p.level == jugador.level && p.distanceToSqr(jugador) < 9216) p.sendData('ganzo_comer', datos)
+  })
+}
+PlayerEvents.tick(event => {
+  const j = event.player
+  if (j.age % 4 != 0) return
+  const estado = GanzoComiendo.get(j)
+  const plato = estado ? String(estado.stack().id) : ''
+  const id = String(j.uuid)
+  const antes = ganzoEstado[id] || ''
+  // se repite cada 2 s para quien se acerque a mitad de la comida
+  if (plato == antes && (plato == '' || j.age % 40 != 0)) return
+  ganzoEstado[id] = plato
+  ganzoAvisa(j, plato)
+})
+PlayerEvents.loggedOut(event => { delete ganzoEstado[String(event.player.uuid)] })

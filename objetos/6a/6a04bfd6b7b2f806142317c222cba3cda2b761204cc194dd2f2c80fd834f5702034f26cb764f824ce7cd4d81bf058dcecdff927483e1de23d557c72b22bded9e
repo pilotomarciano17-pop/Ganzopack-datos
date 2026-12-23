@@ -1,0 +1,76 @@
+{
+ "format_version": "1.8.0",
+ "animations": {
+  "ganzo_beber": {
+   "loop": true,
+   "animation_length": 2.4,
+   "bones": {
+    "right_arm": {
+     "rotation": {
+      "0.0": {
+       "vector": [
+        -55,
+        -22,
+        0
+       ]
+      },
+      "0.7": {
+       "vector": [
+        -98,
+        -28,
+        0
+       ]
+      },
+      "1.6": {
+       "vector": [
+        -104,
+        -28,
+        0
+       ]
+      },
+      "2.4": {
+       "vector": [
+        -55,
+        -22,
+        0
+       ]
+      }
+     }
+    },
+    "head": {
+     "rotation": {
+      "0.0": {
+       "vector": [
+        6,
+        0,
+        0
+       ]
+      },
+      "0.7": {
+       "vector": [
+        -6,
+        0,
+        0
+       ]
+      },
+      "1.6": {
+       "vector": [
+        -14,
+        0,
+        0
+       ]
+      },
+      "2.4": {
+       "vector": [
+        6,
+        0,
+        0
+       ]
+      }
+     }
+    }
+   }
+  }
+ },
+ "geckolib_format_version": 2
+}

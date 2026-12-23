@@ -1,0 +1,5 @@
+// Aviso en el texto de los platos con animacion.
+global.ganzoPlatos = ["aquaculture:sushi", "farmersdelight:stuffed_potato", "farmersdelight:vegetable_soup", "farmersdelight:bacon_and_eggs", "farmersdelight:honey_glazed_ham", "farmersdelight:dumplings", "farmersdelight:beef_stew", "farmersdelight:fruit_salad", "farmersdelight:roasted_mutton_chops", "farmersdelight:roast_chicken"]
+ItemEvents.tooltip(event => {
+  event.add(global.ganzoPlatos, Text.gold('✦ Plato con animación'))
+})
