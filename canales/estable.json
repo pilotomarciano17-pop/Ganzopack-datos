@@ -1,23 +1,23 @@
 {
   "formato": 1,
   "canal": "estable",
-  "publicado": "2026-12-23 14:12",
+  "publicado": "2026-12-23 15:16",
   "app_minima": "0.2.1",
   "perfiles": {
     "estandar": {
-      "version": "0.3.14-prueba",
-      "manifiesto": "../manifiestos/estandar-0.3.14-prueba.json",
-      "sha256": "7055987b584d0977e408c55337b8d51ce3c407f46f2ca272806bff84e64d0d33",
-      "tamano_total": 861770619
+      "version": "0.3.15-prueba",
+      "manifiesto": "../manifiestos/estandar-0.3.15-prueba.json",
+      "sha256": "a5a2de69a5d1edbfc7eb37e20f9ea0046bfc168746d4684ab47fd48d0195a446",
+      "tamano_total": 910773462
     },
     "lite": {
-      "version": "0.3.14-prueba",
-      "manifiesto": "../manifiestos/lite-0.3.14-prueba.json",
-      "sha256": "114c9581eb590f32d4e89b48ed0af76a1493098a0ac381cc2aa5854b01e150bd",
-      "tamano_total": 789040518
+      "version": "0.3.15-prueba",
+      "manifiesto": "../manifiestos/lite-0.3.15-prueba.json",
+      "sha256": "6911b53e052b827c440839fe969c288dd5733fcf641bab523f159707730cf233",
+      "tamano_total": 838043361
     }
   },
-  "notas": "Corrige un aviso de error que podía salir al abrir el juego con la 0.3.13.\nNecesaria para entrar al servidor: actualiza antes de jugar.\nPesca nueva (Starcatcher + Aquaculture): Tobin vende la caña por 5 esmeraldas y cada pez se saca con un minijuego.\nCocina a mano (Hands-On Delight) y 10 platos con animación al comer (Immersive Eating).\nMapa de jugadores: elige con quién compartes tu posición y a quién quieres ver en el mapa grande (M). Al principio nadie ve a nadie.\nEl menú del mapa de jugadores se abre con F7. Si ya jugabas, busca XaeroHeadTracker en Controles y ponle F7: por defecto usa la H, que choca con otras habilidades.",
+  "notas": "Nuevo menú principal de GanzoCraft 3, con botón para entrar directo al servidor.\nPantallas de carga nuevas, con imágenes y consejos.\nCursor propio.\nAhora ves a los demás comer los platos con animación, y esos platos lo indican en su texto.",
   "plantilla": {
     "TLauncherAdditional.json": {
       "ruta": "../plantilla/TLauncherAdditional.json",
@@ -28,5 +28,5 @@
       "sha256": "cc24494129705625f84297928b729dfc5ecf9df6540f12fbd960a541c438d0d8"
     }
   },
-  "firma": "e77c4152872966f0bbf7bf23148b149d6c1f4743e787075ce9fc4245257ec2a562ec5e38dfe3f4702b941ea8da947e5be85019fcf473f8125db8ff0d8312100b"
+  "firma": "ae2d00395ef003ee9bfdff819ac2646640d84f01c22e9488d5b2988bee910bbf31745c2798ae5979ca75af640b8d64fae7e6a9881a6a9620bea3cbaaa8efd709"
 }
